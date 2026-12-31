@@ -22,7 +22,11 @@ ai-signal-studio/
 │   ├── generate_sfx.py        # Synthesize royalty-free UI SFX
 │   ├── build_captions.py      # Build timed captions HTML
 │   ├── render_episode.py      # Reusable 9:16 renderer (Pillow + edge-tts + ASS + FFmpeg)
+│   ├── meta_publish.py        # Meta Graph API v27.0 publisher (FB Reels & IG Reels)
 │   └── youtube_upload.py      # YouTube Data API v3 uploader
+├── .github/workflows/
+│   ├── render-episode.yml     # Render HyperFrames episodes from any device
+│   └── publish-meta.yml       # Render & publish (or dry-run) Meta Reels via secrets
 ├── style-reference/       # Visual & motion references
 ├── raw-videos/            # Raw screen recordings / demos (git-ignored)
 ├── export/                # Final rendered 1080x1920 MP4s (git-ignored)
@@ -59,3 +63,37 @@ python3 scripts/render_episode.py --episode episodes/ep-02-ai-skill-stack-2027 -
 # Fast layout preview (storyboard PNGs, contact sheet & covers only)
 python3 scripts/render_episode.py --episode episodes/ep-02-ai-skill-stack-2027 --storyboard-only
 ```
+
+## Publishing to Facebook & Instagram Reels (`scripts/meta_publish.py`)
+
+Uses Meta Graph API **`v27.0`** with resumable binary uploads to `rupload.facebook.com` (or hosted HTTPS `--video-url`).
+
+### Required Secrets (GitHub Actions or local env / `.secrets/meta.json`)
+
+- **`META_PAGE_ACCESS_TOKEN`** *(required)* — Long-lived Page access token with `pages_show_list`, `pages_read_engagement`, `pages_manage_posts` (plus `instagram_basic` & `instagram_content_publish` for Instagram Reels).
+- **`FB_PAGE_ID`** *(optional)* — Defaults to `61598492241675` (`AI Signal Studio`).
+- **`IG_USER_ID`** *(optional)* — Auto-discovered from the linked Facebook Page if omitted.
+- **`IG_ACCESS_TOKEN`** *(optional)* — Separate Instagram token if not using the Page token.
+- **`META_GRAPH_API_VERSION`** *(optional repo variable)* — Defaults to `v27.0`.
+
+### Local Commands
+
+```bash
+# Verify Page token & auto-discover linked Instagram Business ID
+python3 scripts/meta_publish.py --check-auth
+
+# Dry-run validate MP4 specs & captions (no API calls)
+python3 scripts/meta_publish.py \
+  --video episodes/ep-02-ai-skill-stack-2027/output/india/episode_02_india.mp4 \
+  --caption "India is adopting AI faster than the global average (WEF 2027)." \
+  --platforms both --dry-run
+
+# Save Facebook Reel as DRAFT (or pass --fb-state PUBLISHED)
+python3 scripts/meta_publish.py \
+  --video episodes/ep-02-ai-skill-stack-2027/output/india/episode_02_india.mp4 \
+  --title "India's 28% AI Jobs Headline Explained" \
+  --caption-file path/to/caption.txt \
+  --platforms fb --fb-state DRAFT
+```
+
+Or trigger **Actions → Publish Meta Reels** (`.github/workflows/publish-meta.yml`) from any device (`dry_run` defaults to `true`, `fb_state` defaults to `DRAFT`).

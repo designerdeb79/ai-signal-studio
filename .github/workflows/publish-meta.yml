@@ -1,0 +1,175 @@
+name: Publish Meta Reels
+
+on:
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: "Episode path (e.g. episodes/ep-02-ai-skill-stack-2027 or ep01)"
+        required: true
+        default: "episodes/ep-02-ai-skill-stack-2027"
+        type: string
+      variant:
+        description: "Variant for episodes/* render-spec.json (india, global, or none for ep01)"
+        required: false
+        default: "india"
+        type: choice
+        options:
+          - india
+          - global
+          - none
+      platforms:
+        description: "Target Meta platforms"
+        required: true
+        default: "both"
+        type: choice
+        options:
+          - both
+          - fb
+          - ig
+      title:
+        description: "Optional Facebook Reel title"
+        required: false
+        default: ""
+        type: string
+      caption:
+        description: "Reel caption & hashtags (leave empty for dry-run placeholder)"
+        required: false
+        default: ""
+        type: string
+      video_url:
+        description: "Optional public HTTPS MP4 URL (skips rendering when set)"
+        required: false
+        default: ""
+        type: string
+      fb_state:
+        description: "Facebook Reel state"
+        required: true
+        default: "DRAFT"
+        type: choice
+        options:
+          - DRAFT
+          - PUBLISHED
+      dry_run:
+        description: "Validate video specs & metadata without calling Meta APIs"
+        required: true
+        default: true
+        type: boolean
+
+concurrency:
+  group: publish-meta-${{ inputs.episode }}-${{ inputs.variant }}
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Setup Node.js (for HyperFrames episodes)
+        if: ${{ inputs.video_url == '' }}
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install Python dependencies
+        run: pip install --no-cache-dir pillow edge-tts
+
+      - name: Resolve or render MP4
+        id: media
+        env:
+          INPUT_EPISODE: ${{ inputs.episode }}
+          INPUT_VARIANT: ${{ inputs.variant }}
+          INPUT_VIDEO_URL: ${{ inputs.video_url }}
+        run: |
+          if [ -n "$INPUT_VIDEO_URL" ]; then
+            echo "Using hosted video_url; skipping local render."
+            echo "mode=url" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+
+          if [ -f "$INPUT_EPISODE/render-spec.json" ]; then
+            if [ "$INPUT_VARIANT" = "none" ]; then
+              echo "Error: select variant 'india' or 'global' for $INPUT_EPISODE"
+              exit 1
+            fi
+            sudo apt-get update -qq
+            sudo apt-get install -y -qq ffmpeg espeak-ng fonts-inter fonts-dejavu-core
+            python3 scripts/render_episode.py --episode "$INPUT_EPISODE" --variant "$INPUT_VARIANT"
+            MP4_PATH=$(ls "$INPUT_EPISODE/output/$INPUT_VARIANT"/episode_*.mp4 | head -n 1)
+            if [ -z "$MP4_PATH" ] || [ ! -f "$MP4_PATH" ]; then
+              echo "Error: rendered MP4 not found under $INPUT_EPISODE/output/$INPUT_VARIANT/"
+              exit 1
+            fi
+            echo "mode=file" >> "$GITHUB_OUTPUT"
+            echo "video_path=$MP4_PATH" >> "$GITHUB_OUTPUT"
+          elif [ -f "$INPUT_EPISODE/index.html" ]; then
+            sudo apt-get update -qq
+            sudo apt-get install -y -qq ffmpeg
+            npm install -g hyperframes@0.10.60
+            hyperframes telemetry disable || true
+            mkdir -p export
+            (cd "$INPUT_EPISODE" && hyperframes check && hyperframes render --no-browser-gpu --quality looks --output "../export/${INPUT_EPISODE}.mp4")
+            echo "mode=file" >> "$GITHUB_OUTPUT"
+            echo "video_path=export/${INPUT_EPISODE}.mp4" >> "$GITHUB_OUTPUT"
+          else
+            echo "Error: neither render-spec.json nor index.html found in $INPUT_EPISODE"
+            exit 1
+          fi
+
+      - name: Publish (or dry-run) to Meta Reels
+        env:
+          META_PAGE_ACCESS_TOKEN: ${{ secrets.META_PAGE_ACCESS_TOKEN }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          META_GRAPH_API_VERSION: ${{ vars.META_GRAPH_API_VERSION || 'v27.0' }}
+          INPUT_PLATFORMS: ${{ inputs.platforms }}
+          INPUT_TITLE: ${{ inputs.title }}
+          INPUT_CAPTION: ${{ inputs.caption }}
+          INPUT_VIDEO_URL: ${{ inputs.video_url }}
+          INPUT_FB_STATE: ${{ inputs.fb_state }}
+          INPUT_DRY_RUN: ${{ inputs.dry_run }}
+          VIDEO_MODE: ${{ steps.media.outputs.mode }}
+          VIDEO_PATH: ${{ steps.media.outputs.video_path }}
+        run: |
+          mkdir -p export
+          ARGS=(
+            scripts/meta_publish.py
+            --platforms "$INPUT_PLATFORMS"
+            --fb-state "$INPUT_FB_STATE"
+            --result-out export/meta-publish-result.json
+          )
+
+          if [ "$VIDEO_MODE" = "url" ]; then
+            ARGS+=(--video-url "$INPUT_VIDEO_URL")
+          else
+            ARGS+=(--video "$VIDEO_PATH")
+          fi
+
+          if [ -n "$INPUT_TITLE" ]; then
+            ARGS+=(--title "$INPUT_TITLE")
+          fi
+
+          if [ -n "$INPUT_CAPTION" ]; then
+            ARGS+=(--caption "$INPUT_CAPTION")
+          fi
+
+          if [ "$INPUT_DRY_RUN" = "true" ]; then
+            ARGS+=(--dry-run)
+          fi
+
+          python3 "${ARGS[@]}"
+
+      - name: Upload publish result artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: meta-publish-result-${{ inputs.variant }}
+          path: export/meta-publish-result.json
+          retention-days: 14
