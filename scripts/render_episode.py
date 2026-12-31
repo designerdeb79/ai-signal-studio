@@ -1162,8 +1162,8 @@ def render_variant(
         return
 
     # 2. Per-scene TTS synthesis
-    voice = variant.get("tts_voice", "en-US-AndrewNeural")
-    rate = variant.get("tts_rate", "+4%")
+    voice = variant.get("tts_voice", "en-IN-PrabhatNeural")
+    rate = variant.get("tts_rate", "+14%")
     scene_durs: list[float] = []
     scene_wavs: list[Path] = []
     all_words: list[dict[str, Any]] = []

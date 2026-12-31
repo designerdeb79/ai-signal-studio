@@ -6,8 +6,8 @@
       "id": "global",
       "badge": "GLOBAL",
       "accent": "cyan",
-      "tts_voice": "en-US-AndrewNeural",
-      "tts_rate": "+4%",
+      "tts_voice": "en-IN-PrabhatNeural",
+      "tts_rate": "+14%",
       "cover": {
         "backdrop": "assets/backdrops/scene_01_hook.jpg",
         "hero_metric": "99%",

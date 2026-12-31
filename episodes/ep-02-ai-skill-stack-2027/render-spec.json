@@ -6,8 +6,8 @@
       "id": "global",
       "badge": "GLOBAL",
       "accent": "cyan",
-      "tts_voice": "en-US-AndrewNeural",
-      "tts_rate": "+4%",
+      "tts_voice": "en-IN-PrabhatNeural",
+      "tts_rate": "+28%",
       "cover": {
         "backdrop": "assets/backdrops/scene_01_hook.jpg",
         "hero_metric": "93%",
@@ -155,7 +155,7 @@
       "id": "india",
       "badge": "INDIA EDITION",
       "accent": "amber",
-      "tts_voice": "en-IN-NeerjaExpressiveNeural",
+      "tts_voice": "en-IN-PrabhatNeural",
       "tts_rate": "+28%",
       "cover": {
         "backdrop": "assets/backdrops/scene_01_hook.jpg",

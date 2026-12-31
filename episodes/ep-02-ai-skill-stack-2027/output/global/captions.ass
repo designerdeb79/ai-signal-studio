@@ -10,145 +10,145 @@ Style: Cap,Inter Display,58,&H00F8FAFC,&H00F8FAFC,&H00070C18,&HB4070C18,-1,0,0,0
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.20,0:00:00.55,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}Stop{\c&H00F8FAFC\fscx100\fscy100} trying to become
-Dialogue: 0,0:00:00.55,0:00:00.76,Cap,,0,0,0,,Stop {\c&H00F8BD38\fscx106\fscy106}trying{\c&H00F8FAFC\fscx100\fscy100} to become
-Dialogue: 0,0:00:00.76,0:00:00.84,Cap,,0,0,0,,Stop trying {\c&H00F8BD38\fscx106\fscy106}to{\c&H00F8FAFC\fscx100\fscy100} become
-Dialogue: 0,0:00:00.84,0:00:01.09,Cap,,0,0,0,,Stop trying to {\c&H00F8BD38\fscx106\fscy106}become{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:01.10,0:00:01.25,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}an{\c&H00F8FAFC\fscx100\fscy100} AI engineer in 2027
-Dialogue: 0,0:00:01.25,0:00:01.58,Cap,,0,0,0,,an {\c&H00F8BD38\fscx106\fscy106}AI{\c&H00F8FAFC\fscx100\fscy100} engineer in 2027
-Dialogue: 0,0:00:01.58,0:00:02.18,Cap,,0,0,0,,an AI {\c&H00F8BD38\fscx106\fscy106}engineer{\c&H00F8FAFC\fscx100\fscy100} in 2027
-Dialogue: 0,0:00:02.18,0:00:03.18,Cap,,0,0,0,,an AI engineer {\c&H00F8BD38\fscx106\fscy106}in 2027{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:03.93,0:00:04.21,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}Here's{\c&H00F8FAFC\fscx100\fscy100} why Pure AI
-Dialogue: 0,0:00:04.21,0:00:04.83,Cap,,0,0,0,,Here's {\c&H00F8BD38\fscx106\fscy106}why{\c&H00F8FAFC\fscx100\fscy100} Pure AI
-Dialogue: 0,0:00:04.83,0:00:05.12,Cap,,0,0,0,,Here's why {\c&H00F8BD38\fscx106\fscy106}Pure{\c&H00F8FAFC\fscx100\fscy100} AI
-Dialogue: 0,0:00:05.12,0:00:05.41,Cap,,0,0,0,,Here's why Pure {\c&H00F8BD38\fscx106\fscy106}AI{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:05.42,0:00:05.74,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}job{\c&H00F8FAFC\fscx100\fscy100} titles make up
-Dialogue: 0,0:00:05.74,0:00:06.14,Cap,,0,0,0,,job {\c&H00F8BD38\fscx106\fscy106}titles{\c&H00F8FAFC\fscx100\fscy100} make up
-Dialogue: 0,0:00:06.14,0:00:06.36,Cap,,0,0,0,,job titles {\c&H00F8BD38\fscx106\fscy106}make{\c&H00F8FAFC\fscx100\fscy100} up
-Dialogue: 0,0:00:06.36,0:00:06.54,Cap,,0,0,0,,job titles make {\c&H00F8BD38\fscx106\fscy106}up{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:06.47,0:00:06.73,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}less{\c&H00F8FAFC\fscx100\fscy100} than one percent
-Dialogue: 0,0:00:06.73,0:00:06.89,Cap,,0,0,0,,less {\c&H00F8BD38\fscx106\fscy106}than{\c&H00F8FAFC\fscx100\fscy100} one percent
-Dialogue: 0,0:00:06.89,0:00:07.04,Cap,,0,0,0,,less than {\c&H00F8BD38\fscx106\fscy106}one{\c&H00F8FAFC\fscx100\fscy100} percent
-Dialogue: 0,0:00:07.04,0:00:07.37,Cap,,0,0,0,,less than one {\c&H00F8BD38\fscx106\fscy106}percent{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:07.38,0:00:07.45,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}of{\c&H00F8FAFC\fscx100\fscy100} postings Ninety-three
-Dialogue: 0,0:00:07.45,0:00:08.43,Cap,,0,0,0,,of {\c&H00F8BD38\fscx106\fscy106}postings{\c&H00F8FAFC\fscx100\fscy100} Ninety-three
-Dialogue: 0,0:00:08.43,0:00:08.94,Cap,,0,0,0,,of postings {\c&H00F8BD38\fscx106\fscy106}Ninety-three{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:08.95,0:00:09.31,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}percent{\c&H00F8FAFC\fscx100\fscy100} of AI adoption
-Dialogue: 0,0:00:09.31,0:00:09.42,Cap,,0,0,0,,percent {\c&H00F8BD38\fscx106\fscy106}of{\c&H00F8FAFC\fscx100\fscy100} AI adoption
-Dialogue: 0,0:00:09.42,0:00:09.72,Cap,,0,0,0,,percent of {\c&H00F8BD38\fscx106\fscy106}AI{\c&H00F8FAFC\fscx100\fscy100} adoption
-Dialogue: 0,0:00:09.72,0:00:10.25,Cap,,0,0,0,,percent of AI {\c&H00F8BD38\fscx106\fscy106}adoption{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:10.26,0:00:10.40,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}is{\c&H00F8FAFC\fscx100\fscy100} happening inside
-Dialogue: 0,0:00:10.40,0:00:10.82,Cap,,0,0,0,,is {\c&H00F8BD38\fscx106\fscy106}happening{\c&H00F8FAFC\fscx100\fscy100} inside
-Dialogue: 0,0:00:10.82,0:00:11.20,Cap,,0,0,0,,is happening {\c&H00F8BD38\fscx106\fscy106}inside{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:11.21,0:00:11.69,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}existing{\c&H00F8FAFC\fscx100\fscy100} jobs adding AI
-Dialogue: 0,0:00:11.69,0:00:12.13,Cap,,0,0,0,,existing {\c&H00F8BD38\fscx106\fscy106}jobs{\c&H00F8FAFC\fscx100\fscy100} adding AI
-Dialogue: 0,0:00:12.13,0:00:12.38,Cap,,0,0,0,,existing jobs {\c&H00F8BD38\fscx106\fscy106}adding{\c&H00F8FAFC\fscx100\fscy100} AI
-Dialogue: 0,0:00:12.38,0:00:12.63,Cap,,0,0,0,,existing jobs adding {\c&H00F8BD38\fscx106\fscy106}AI{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:12.64,0:00:13.95,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}skills{\c&H00F8FAFC\fscx100\fscy100} And the paycheck
-Dialogue: 0,0:00:13.95,0:00:14.13,Cap,,0,0,0,,skills {\c&H00F8BD38\fscx106\fscy106}And{\c&H00F8FAFC\fscx100\fscy100} the paycheck
-Dialogue: 0,0:00:14.13,0:00:14.22,Cap,,0,0,0,,skills And {\c&H00F8BD38\fscx106\fscy106}the{\c&H00F8FAFC\fscx100\fscy100} paycheck
-Dialogue: 0,0:00:14.22,0:00:14.71,Cap,,0,0,0,,skills And the {\c&H00F8BD38\fscx106\fscy106}paycheck{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:14.72,0:00:15.05,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}gap{\c&H00F8FAFC\fscx100\fscy100} is exploding
-Dialogue: 0,0:00:15.05,0:00:15.15,Cap,,0,0,0,,gap {\c&H00F8BD38\fscx106\fscy106}is{\c&H00F8FAFC\fscx100\fscy100} exploding
-Dialogue: 0,0:00:15.15,0:00:15.66,Cap,,0,0,0,,gap is {\c&H00F8BD38\fscx106\fscy106}exploding{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:16.01,0:00:16.44,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}According{\c&H00F8FAFC\fscx100\fscy100} to PwC jobs
-Dialogue: 0,0:00:16.44,0:00:16.51,Cap,,0,0,0,,According {\c&H00F8BD38\fscx106\fscy106}to{\c&H00F8FAFC\fscx100\fscy100} PwC jobs
-Dialogue: 0,0:00:16.51,0:00:17.70,Cap,,0,0,0,,According to {\c&H00F8BD38\fscx106\fscy106}PwC{\c&H00F8FAFC\fscx100\fscy100} jobs
-Dialogue: 0,0:00:17.70,0:00:18.01,Cap,,0,0,0,,According to PwC {\c&H00F8BD38\fscx106\fscy106}jobs{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:18.02,0:00:18.35,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}needing{\c&H00F8FAFC\fscx100\fscy100} AI skills grew
-Dialogue: 0,0:00:18.35,0:00:18.63,Cap,,0,0,0,,needing {\c&H00F8BD38\fscx106\fscy106}AI{\c&H00F8FAFC\fscx100\fscy100} skills grew
-Dialogue: 0,0:00:18.63,0:00:19.06,Cap,,0,0,0,,needing AI {\c&H00F8BD38\fscx106\fscy106}skills{\c&H00F8FAFC\fscx100\fscy100} grew
-Dialogue: 0,0:00:19.06,0:00:19.24,Cap,,0,0,0,,needing AI skills {\c&H00F8BD38\fscx106\fscy106}grew{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:19.24,0:00:19.67,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}nearly{\c&H00F8FAFC\fscx100\fscy100} eight times
-Dialogue: 0,0:00:19.67,0:00:19.86,Cap,,0,0,0,,nearly {\c&H00F8BD38\fscx106\fscy106}eight{\c&H00F8FAFC\fscx100\fscy100} times
-Dialogue: 0,0:00:19.86,0:00:20.22,Cap,,0,0,0,,nearly eight {\c&H00F8BD38\fscx106\fscy106}times{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:20.24,0:00:20.67,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}faster{\c&H00F8FAFC\fscx100\fscy100} than the market
-Dialogue: 0,0:00:20.67,0:00:20.79,Cap,,0,0,0,,faster {\c&H00F8BD38\fscx106\fscy106}than{\c&H00F8FAFC\fscx100\fscy100} the market
-Dialogue: 0,0:00:20.79,0:00:20.86,Cap,,0,0,0,,faster than {\c&H00F8BD38\fscx106\fscy106}the{\c&H00F8FAFC\fscx100\fscy100} market
-Dialogue: 0,0:00:20.86,0:00:21.25,Cap,,0,0,0,,faster than the {\c&H00F8BD38\fscx106\fscy106}market{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:21.65,0:00:21.74,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}and{\c&H00F8FAFC\fscx100\fscy100} pay a sixty-two
-Dialogue: 0,0:00:21.74,0:00:21.95,Cap,,0,0,0,,and {\c&H00F8BD38\fscx106\fscy106}pay{\c&H00F8FAFC\fscx100\fscy100} a sixty-two
-Dialogue: 0,0:00:21.95,0:00:22.03,Cap,,0,0,0,,and pay {\c&H00F8BD38\fscx106\fscy106}a{\c&H00F8FAFC\fscx100\fscy100} sixty-two
-Dialogue: 0,0:00:22.03,0:00:22.60,Cap,,0,0,0,,and pay a {\c&H00F8BD38\fscx106\fscy106}sixty-two{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:22.62,0:00:23.02,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}percent{\c&H00F8FAFC\fscx100\fscy100} average wage
-Dialogue: 0,0:00:23.02,0:00:23.35,Cap,,0,0,0,,percent {\c&H00F8BD38\fscx106\fscy106}average{\c&H00F8FAFC\fscx100\fscy100} wage
-Dialogue: 0,0:00:23.35,0:00:23.61,Cap,,0,0,0,,percent average {\c&H00F8BD38\fscx106\fscy106}wage{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:23.63,0:00:24.81,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}premium{\c&H00F8FAFC\fscx100\fscy100} Even entry-level
-Dialogue: 0,0:00:24.81,0:00:25.12,Cap,,0,0,0,,premium {\c&H00F8BD38\fscx106\fscy106}Even{\c&H00F8FAFC\fscx100\fscy100} entry-level
-Dialogue: 0,0:00:25.12,0:00:25.62,Cap,,0,0,0,,premium Even {\c&H00F8BD38\fscx106\fscy106}entry-level{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:25.63,0:00:25.89,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}roles{\c&H00F8FAFC\fscx100\fscy100} changed AI-exposed
-Dialogue: 0,0:00:25.89,0:00:26.73,Cap,,0,0,0,,roles {\c&H00F8BD38\fscx106\fscy106}changed{\c&H00F8FAFC\fscx100\fscy100} AI-exposed
-Dialogue: 0,0:00:26.73,0:00:27.57,Cap,,0,0,0,,roles changed {\c&H00F8BD38\fscx106\fscy106}AI-exposed{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:27.59,0:00:27.90,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}junior{\c&H00F8FAFC\fscx100\fscy100} jobs are seven
-Dialogue: 0,0:00:27.90,0:00:28.28,Cap,,0,0,0,,junior {\c&H00F8BD38\fscx106\fscy106}jobs{\c&H00F8FAFC\fscx100\fscy100} are seven
-Dialogue: 0,0:00:28.28,0:00:28.43,Cap,,0,0,0,,junior jobs {\c&H00F8BD38\fscx106\fscy106}are{\c&H00F8FAFC\fscx100\fscy100} seven
-Dialogue: 0,0:00:28.43,0:00:28.78,Cap,,0,0,0,,junior jobs are {\c&H00F8BD38\fscx106\fscy106}seven{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:28.79,0:00:29.15,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}times{\c&H00F8FAFC\fscx100\fscy100} more likely to
-Dialogue: 0,0:00:29.15,0:00:29.35,Cap,,0,0,0,,times {\c&H00F8BD38\fscx106\fscy106}more{\c&H00F8FAFC\fscx100\fscy100} likely to
-Dialogue: 0,0:00:29.35,0:00:29.71,Cap,,0,0,0,,times more {\c&H00F8BD38\fscx106\fscy106}likely{\c&H00F8FAFC\fscx100\fscy100} to
-Dialogue: 0,0:00:29.71,0:00:29.89,Cap,,0,0,0,,times more likely {\c&H00F8BD38\fscx106\fscy106}to{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:29.80,0:00:30.17,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}demand{\c&H00F8FAFC\fscx100\fscy100} senior human
-Dialogue: 0,0:00:30.17,0:00:30.51,Cap,,0,0,0,,demand {\c&H00F8BD38\fscx106\fscy106}senior{\c&H00F8FAFC\fscx100\fscy100} human
-Dialogue: 0,0:00:30.51,0:00:30.81,Cap,,0,0,0,,demand senior {\c&H00F8BD38\fscx106\fscy106}human{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:30.82,0:00:31.22,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}skills{\c&H00F8FAFC\fscx100\fscy100} like judgment and
-Dialogue: 0,0:00:31.22,0:00:31.37,Cap,,0,0,0,,skills {\c&H00F8BD38\fscx106\fscy106}like{\c&H00F8FAFC\fscx100\fscy100} judgment and
-Dialogue: 0,0:00:31.37,0:00:31.84,Cap,,0,0,0,,skills like {\c&H00F8BD38\fscx106\fscy106}judgment{\c&H00F8FAFC\fscx100\fscy100} and
-Dialogue: 0,0:00:31.84,0:00:32.02,Cap,,0,0,0,,skills like judgment {\c&H00F8BD38\fscx106\fscy106}and{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:31.96,0:00:32.86,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}leadership{\c&H00F8FAFC\fscx100\fscy100} Meanwhile
-Dialogue: 0,0:00:32.86,0:00:33.49,Cap,,0,0,0,,leadership {\c&H00F8BD38\fscx106\fscy106}Meanwhile{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:33.73,0:00:34.23,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}postings{\c&H00F8FAFC\fscx100\fscy100} mentioning
-Dialogue: 0,0:00:34.23,0:00:34.73,Cap,,0,0,0,,postings {\c&H00F8BD38\fscx106\fscy106}mentioning{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:34.75,0:00:35.33,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}basic{\c&H00F8FAFC\fscx100\fscy100} ChatGPT actually
-Dialogue: 0,0:00:35.33,0:00:36.54,Cap,,0,0,0,,basic {\c&H00F8BD38\fscx106\fscy106}ChatGPT{\c&H00F8FAFC\fscx100\fscy100} actually
-Dialogue: 0,0:00:36.54,0:00:36.94,Cap,,0,0,0,,basic ChatGPT {\c&H00F8BD38\fscx106\fscy106}actually{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:36.95,0:00:38.14,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}dropped{\c&H00F8FAFC\fscx100\fscy100} So build this
-Dialogue: 0,0:00:38.14,0:00:38.41,Cap,,0,0,0,,dropped {\c&H00F8BD38\fscx106\fscy106}So{\c&H00F8FAFC\fscx100\fscy100} build this
-Dialogue: 0,0:00:38.41,0:00:38.67,Cap,,0,0,0,,dropped So {\c&H00F8BD38\fscx106\fscy106}build{\c&H00F8FAFC\fscx100\fscy100} this
-Dialogue: 0,0:00:38.67,0:00:38.85,Cap,,0,0,0,,dropped So build {\c&H00F8BD38\fscx106\fscy106}this{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:38.83,0:00:39.32,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}three-part{\c&H00F8FAFC\fscx100\fscy100} stack instead
-Dialogue: 0,0:00:39.32,0:00:39.69,Cap,,0,0,0,,three-part {\c&H00F8BD38\fscx106\fscy106}stack{\c&H00F8FAFC\fscx100\fscy100} instead
-Dialogue: 0,0:00:39.69,0:00:40.19,Cap,,0,0,0,,three-part stack {\c&H00F8BD38\fscx106\fscy106}instead{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:40.53,0:00:41.28,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}One{\c&H00F8FAFC\fscx100\fscy100} AI literacy now
-Dialogue: 0,0:00:41.28,0:00:41.51,Cap,,0,0,0,,One {\c&H00F8BD38\fscx106\fscy106}AI{\c&H00F8FAFC\fscx100\fscy100} literacy now
-Dialogue: 0,0:00:41.51,0:00:42.31,Cap,,0,0,0,,One AI {\c&H00F8BD38\fscx106\fscy106}literacy{\c&H00F8FAFC\fscx100\fscy100} now
-Dialogue: 0,0:00:42.31,0:00:42.49,Cap,,0,0,0,,One AI literacy {\c&H00F8BD38\fscx106\fscy106}now{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:42.46,0:00:42.94,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}employers'{\c&H00F8FAFC\fscx100\fscy100} number-one
-Dialogue: 0,0:00:42.94,0:00:43.39,Cap,,0,0,0,,employers' {\c&H00F8BD38\fscx106\fscy106}number-one{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:43.41,0:00:44.15,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}skill{\c&H00F8FAFC\fscx100\fscy100} Two workflow
-Dialogue: 0,0:00:44.15,0:00:44.81,Cap,,0,0,0,,skill {\c&H00F8BD38\fscx106\fscy106}Two{\c&H00F8FAFC\fscx100\fscy100} workflow
-Dialogue: 0,0:00:44.81,0:00:45.20,Cap,,0,0,0,,skill Two {\c&H00F8BD38\fscx106\fscy106}workflow{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:45.21,0:00:45.95,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}automation{\c&H00F8FAFC\fscx100\fscy100} agentic AI
-Dialogue: 0,0:00:45.95,0:00:46.32,Cap,,0,0,0,,automation {\c&H00F8BD38\fscx106\fscy106}agentic{\c&H00F8FAFC\fscx100\fscy100} AI
-Dialogue: 0,0:00:46.32,0:00:46.53,Cap,,0,0,0,,automation agentic {\c&H00F8BD38\fscx106\fscy106}AI{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:46.54,0:00:46.89,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}demand{\c&H00F8FAFC\fscx100\fscy100} jumped over
-Dialogue: 0,0:00:46.89,0:00:47.12,Cap,,0,0,0,,demand {\c&H00F8BD38\fscx106\fscy106}jumped{\c&H00F8FAFC\fscx100\fscy100} over
-Dialogue: 0,0:00:47.12,0:00:47.30,Cap,,0,0,0,,demand jumped {\c&H00F8BD38\fscx106\fscy106}over{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:47.31,0:00:47.72,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}two-eighty{\c&H00F8FAFC\fscx100\fscy100} percent Three
-Dialogue: 0,0:00:47.72,0:00:48.53,Cap,,0,0,0,,two-eighty {\c&H00F8BD38\fscx106\fscy106}percent{\c&H00F8FAFC\fscx100\fscy100} Three
-Dialogue: 0,0:00:48.53,0:00:48.95,Cap,,0,0,0,,two-eighty percent {\c&H00F8BD38\fscx106\fscy106}Three{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:49.32,0:00:49.57,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}human{\c&H00F8FAFC\fscx100\fscy100} judgment because
-Dialogue: 0,0:00:49.57,0:00:50.33,Cap,,0,0,0,,human {\c&H00F8BD38\fscx106\fscy106}judgment{\c&H00F8FAFC\fscx100\fscy100} because
-Dialogue: 0,0:00:50.33,0:00:50.61,Cap,,0,0,0,,human judgment {\c&H00F8BD38\fscx106\fscy106}because{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:50.62,0:00:50.94,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}seven{\c&H00F8FAFC\fscx100\fscy100} of the top
-Dialogue: 0,0:00:50.94,0:00:51.03,Cap,,0,0,0,,seven {\c&H00F8BD38\fscx106\fscy106}of{\c&H00F8FAFC\fscx100\fscy100} the top
-Dialogue: 0,0:00:51.03,0:00:51.11,Cap,,0,0,0,,seven of {\c&H00F8BD38\fscx106\fscy106}the{\c&H00F8FAFC\fscx100\fscy100} top
-Dialogue: 0,0:00:51.11,0:00:51.38,Cap,,0,0,0,,seven of the {\c&H00F8BD38\fscx106\fscy106}top{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:51.39,0:00:51.59,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}ten{\c&H00F8FAFC\fscx100\fscy100} skills aren't
-Dialogue: 0,0:00:51.59,0:00:52.01,Cap,,0,0,0,,ten {\c&H00F8BD38\fscx106\fscy106}skills{\c&H00F8FAFC\fscx100\fscy100} aren't
-Dialogue: 0,0:00:52.01,0:00:52.19,Cap,,0,0,0,,ten skills {\c&H00F8BD38\fscx106\fscy106}aren't{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:52.20,0:00:53.44,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}technical{\c&H00F8FAFC\fscx100\fscy100} Don't switch
-Dialogue: 0,0:00:53.44,0:00:53.72,Cap,,0,0,0,,technical {\c&H00F8BD38\fscx106\fscy106}Don't{\c&H00F8FAFC\fscx100\fscy100} switch
-Dialogue: 0,0:00:53.72,0:00:53.98,Cap,,0,0,0,,technical Don't {\c&H00F8BD38\fscx106\fscy106}switch{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:54.00,0:00:54.88,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}careers{\c&H00F8FAFC\fscx100\fscy100} Upgrade yours
-Dialogue: 0,0:00:54.88,0:00:55.33,Cap,,0,0,0,,careers {\c&H00F8BD38\fscx106\fscy106}Upgrade{\c&H00F8FAFC\fscx100\fscy100} yours
-Dialogue: 0,0:00:55.33,0:00:55.63,Cap,,0,0,0,,careers Upgrade {\c&H00F8BD38\fscx106\fscy106}yours{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:55.92,0:00:56.19,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}save{\c&H00F8FAFC\fscx100\fscy100} this checklist for
-Dialogue: 0,0:00:56.19,0:00:56.35,Cap,,0,0,0,,save {\c&H00F8BD38\fscx106\fscy106}this{\c&H00F8FAFC\fscx100\fscy100} checklist for
-Dialogue: 0,0:00:56.35,0:00:56.84,Cap,,0,0,0,,save this {\c&H00F8BD38\fscx106\fscy106}checklist{\c&H00F8FAFC\fscx100\fscy100} for
-Dialogue: 0,0:00:56.84,0:00:57.02,Cap,,0,0,0,,save this checklist {\c&H00F8BD38\fscx106\fscy106}for{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:56.98,0:00:58.20,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}twenty-twenty-seven{\c&H00F8FAFC\fscx100\fscy100} and
-Dialogue: 0,0:00:58.20,0:00:58.38,Cap,,0,0,0,,twenty-twenty-seven {\c&H00F8BD38\fscx106\fscy106}and{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:58.27,0:00:58.72,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}follow{\c&H00F8FAFC\fscx100\fscy100} for Episode Three
-Dialogue: 0,0:00:58.72,0:00:58.89,Cap,,0,0,0,,follow {\c&H00F8BD38\fscx106\fscy106}for{\c&H00F8FAFC\fscx100\fscy100} Episode Three
-Dialogue: 0,0:00:58.89,0:00:59.36,Cap,,0,0,0,,follow for {\c&H00F8BD38\fscx106\fscy106}Episode{\c&H00F8FAFC\fscx100\fscy100} Three
-Dialogue: 0,0:00:59.36,0:00:59.70,Cap,,0,0,0,,follow for Episode {\c&H00F8BD38\fscx106\fscy106}Three{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:00.19,0:00:00.53,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}Stop{\c&H00F8FAFC\fscx100\fscy100} trying to become
+Dialogue: 0,0:00:00.53,0:00:00.78,Cap,,0,0,0,,Stop {\c&H00F8BD38\fscx106\fscy106}trying{\c&H00F8FAFC\fscx100\fscy100} to become
+Dialogue: 0,0:00:00.78,0:00:00.85,Cap,,0,0,0,,Stop trying {\c&H00F8BD38\fscx106\fscy106}to{\c&H00F8FAFC\fscx100\fscy100} become
+Dialogue: 0,0:00:00.85,0:00:01.23,Cap,,0,0,0,,Stop trying to {\c&H00F8BD38\fscx106\fscy106}become{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:01.29,0:00:01.55,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}an{\c&H00F8FAFC\fscx100\fscy100} AI engineer in 2027
+Dialogue: 0,0:00:01.55,0:00:01.92,Cap,,0,0,0,,an {\c&H00F8BD38\fscx106\fscy106}AI{\c&H00F8FAFC\fscx100\fscy100} engineer in 2027
+Dialogue: 0,0:00:01.92,0:00:02.60,Cap,,0,0,0,,an AI {\c&H00F8BD38\fscx106\fscy106}engineer{\c&H00F8FAFC\fscx100\fscy100} in 2027
+Dialogue: 0,0:00:02.60,0:00:04.04,Cap,,0,0,0,,an AI engineer {\c&H00F8BD38\fscx106\fscy106}in 2027{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:05.12,0:00:05.42,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}Here's{\c&H00F8FAFC\fscx100\fscy100} why Pure AI
+Dialogue: 0,0:00:05.42,0:00:06.37,Cap,,0,0,0,,Here's {\c&H00F8BD38\fscx106\fscy106}why{\c&H00F8FAFC\fscx100\fscy100} Pure AI
+Dialogue: 0,0:00:06.37,0:00:06.69,Cap,,0,0,0,,Here's why {\c&H00F8BD38\fscx106\fscy106}Pure{\c&H00F8FAFC\fscx100\fscy100} AI
+Dialogue: 0,0:00:06.69,0:00:06.93,Cap,,0,0,0,,Here's why Pure {\c&H00F8BD38\fscx106\fscy106}AI{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:06.93,0:00:07.22,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}job{\c&H00F8FAFC\fscx100\fscy100} titles make up
+Dialogue: 0,0:00:07.22,0:00:07.65,Cap,,0,0,0,,job {\c&H00F8BD38\fscx106\fscy106}titles{\c&H00F8FAFC\fscx100\fscy100} make up
+Dialogue: 0,0:00:07.65,0:00:07.89,Cap,,0,0,0,,job titles {\c&H00F8BD38\fscx106\fscy106}make{\c&H00F8FAFC\fscx100\fscy100} up
+Dialogue: 0,0:00:07.89,0:00:08.07,Cap,,0,0,0,,job titles make {\c&H00F8BD38\fscx106\fscy106}up{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:08.06,0:00:08.32,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}less{\c&H00F8FAFC\fscx100\fscy100} than one percent
+Dialogue: 0,0:00:08.32,0:00:08.60,Cap,,0,0,0,,less {\c&H00F8BD38\fscx106\fscy106}than{\c&H00F8FAFC\fscx100\fscy100} one percent
+Dialogue: 0,0:00:08.60,0:00:08.82,Cap,,0,0,0,,less than {\c&H00F8BD38\fscx106\fscy106}one{\c&H00F8FAFC\fscx100\fscy100} percent
+Dialogue: 0,0:00:08.82,0:00:09.23,Cap,,0,0,0,,less than one {\c&H00F8BD38\fscx106\fscy106}percent{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:09.29,0:00:09.45,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}of{\c&H00F8FAFC\fscx100\fscy100} postings Ninety-three
+Dialogue: 0,0:00:09.45,0:00:10.63,Cap,,0,0,0,,of {\c&H00F8BD38\fscx106\fscy106}postings{\c&H00F8FAFC\fscx100\fscy100} Ninety-three
+Dialogue: 0,0:00:10.63,0:00:11.11,Cap,,0,0,0,,of postings {\c&H00F8BD38\fscx106\fscy106}Ninety-three{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:11.16,0:00:11.59,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}percent{\c&H00F8FAFC\fscx100\fscy100} of AI adoption
+Dialogue: 0,0:00:11.59,0:00:11.83,Cap,,0,0,0,,percent {\c&H00F8BD38\fscx106\fscy106}of{\c&H00F8FAFC\fscx100\fscy100} AI adoption
+Dialogue: 0,0:00:11.83,0:00:12.11,Cap,,0,0,0,,percent of {\c&H00F8BD38\fscx106\fscy106}AI{\c&H00F8FAFC\fscx100\fscy100} adoption
+Dialogue: 0,0:00:12.11,0:00:12.62,Cap,,0,0,0,,percent of AI {\c&H00F8BD38\fscx106\fscy106}adoption{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:12.76,0:00:12.90,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}is{\c&H00F8FAFC\fscx100\fscy100} happening inside
+Dialogue: 0,0:00:12.90,0:00:13.34,Cap,,0,0,0,,is {\c&H00F8BD38\fscx106\fscy106}happening{\c&H00F8FAFC\fscx100\fscy100} inside
+Dialogue: 0,0:00:13.34,0:00:13.75,Cap,,0,0,0,,is happening {\c&H00F8BD38\fscx106\fscy106}inside{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:13.81,0:00:14.28,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}existing{\c&H00F8FAFC\fscx100\fscy100} jobs adding AI
+Dialogue: 0,0:00:14.28,0:00:14.71,Cap,,0,0,0,,existing {\c&H00F8BD38\fscx106\fscy106}jobs{\c&H00F8FAFC\fscx100\fscy100} adding AI
+Dialogue: 0,0:00:14.71,0:00:15.05,Cap,,0,0,0,,existing jobs {\c&H00F8BD38\fscx106\fscy106}adding{\c&H00F8FAFC\fscx100\fscy100} AI
+Dialogue: 0,0:00:15.05,0:00:15.30,Cap,,0,0,0,,existing jobs adding {\c&H00F8BD38\fscx106\fscy106}AI{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:15.30,0:00:16.80,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}skills{\c&H00F8FAFC\fscx100\fscy100} And the paycheck
+Dialogue: 0,0:00:16.80,0:00:16.98,Cap,,0,0,0,,skills {\c&H00F8BD38\fscx106\fscy106}And{\c&H00F8FAFC\fscx100\fscy100} the paycheck
+Dialogue: 0,0:00:16.98,0:00:17.10,Cap,,0,0,0,,skills And {\c&H00F8BD38\fscx106\fscy106}the{\c&H00F8FAFC\fscx100\fscy100} paycheck
+Dialogue: 0,0:00:17.10,0:00:17.47,Cap,,0,0,0,,skills And the {\c&H00F8BD38\fscx106\fscy106}paycheck{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:17.47,0:00:17.77,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}gap{\c&H00F8FAFC\fscx100\fscy100} is exploding
+Dialogue: 0,0:00:17.77,0:00:17.93,Cap,,0,0,0,,gap {\c&H00F8BD38\fscx106\fscy106}is{\c&H00F8FAFC\fscx100\fscy100} exploding
+Dialogue: 0,0:00:17.93,0:00:18.43,Cap,,0,0,0,,gap is {\c&H00F8BD38\fscx106\fscy106}exploding{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:19.12,0:00:19.53,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}According{\c&H00F8FAFC\fscx100\fscy100} to PwC jobs
+Dialogue: 0,0:00:19.53,0:00:19.62,Cap,,0,0,0,,According {\c&H00F8BD38\fscx106\fscy106}to{\c&H00F8FAFC\fscx100\fscy100} PwC jobs
+Dialogue: 0,0:00:19.62,0:00:20.55,Cap,,0,0,0,,According to {\c&H00F8BD38\fscx106\fscy106}PwC{\c&H00F8FAFC\fscx100\fscy100} jobs
+Dialogue: 0,0:00:20.55,0:00:20.88,Cap,,0,0,0,,According to PwC {\c&H00F8BD38\fscx106\fscy106}jobs{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:20.89,0:00:21.31,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}needing{\c&H00F8FAFC\fscx100\fscy100} AI skills grew
+Dialogue: 0,0:00:21.31,0:00:21.57,Cap,,0,0,0,,needing {\c&H00F8BD38\fscx106\fscy106}AI{\c&H00F8FAFC\fscx100\fscy100} skills grew
+Dialogue: 0,0:00:21.57,0:00:21.96,Cap,,0,0,0,,needing AI {\c&H00F8BD38\fscx106\fscy106}skills{\c&H00F8FAFC\fscx100\fscy100} grew
+Dialogue: 0,0:00:21.96,0:00:22.17,Cap,,0,0,0,,needing AI skills {\c&H00F8BD38\fscx106\fscy106}grew{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:22.17,0:00:22.64,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}nearly{\c&H00F8FAFC\fscx100\fscy100} eight times
+Dialogue: 0,0:00:22.64,0:00:22.84,Cap,,0,0,0,,nearly {\c&H00F8BD38\fscx106\fscy106}eight{\c&H00F8FAFC\fscx100\fscy100} times
+Dialogue: 0,0:00:22.84,0:00:23.17,Cap,,0,0,0,,nearly eight {\c&H00F8BD38\fscx106\fscy106}times{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:23.20,0:00:23.59,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}faster{\c&H00F8FAFC\fscx100\fscy100} than the market
+Dialogue: 0,0:00:23.59,0:00:23.80,Cap,,0,0,0,,faster {\c&H00F8BD38\fscx106\fscy106}than{\c&H00F8FAFC\fscx100\fscy100} the market
+Dialogue: 0,0:00:23.80,0:00:23.91,Cap,,0,0,0,,faster than {\c&H00F8BD38\fscx106\fscy106}the{\c&H00F8FAFC\fscx100\fscy100} market
+Dialogue: 0,0:00:23.91,0:00:24.32,Cap,,0,0,0,,faster than the {\c&H00F8BD38\fscx106\fscy106}market{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:24.49,0:00:24.67,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}and{\c&H00F8FAFC\fscx100\fscy100} pay a sixty-two
+Dialogue: 0,0:00:24.67,0:00:24.89,Cap,,0,0,0,,and {\c&H00F8BD38\fscx106\fscy106}pay{\c&H00F8FAFC\fscx100\fscy100} a sixty-two
+Dialogue: 0,0:00:24.89,0:00:24.97,Cap,,0,0,0,,and pay {\c&H00F8BD38\fscx106\fscy106}a{\c&H00F8FAFC\fscx100\fscy100} sixty-two
+Dialogue: 0,0:00:24.97,0:00:25.39,Cap,,0,0,0,,and pay a {\c&H00F8BD38\fscx106\fscy106}sixty-two{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:25.42,0:00:25.85,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}percent{\c&H00F8FAFC\fscx100\fscy100} average wage
+Dialogue: 0,0:00:25.85,0:00:26.28,Cap,,0,0,0,,percent {\c&H00F8BD38\fscx106\fscy106}average{\c&H00F8FAFC\fscx100\fscy100} wage
+Dialogue: 0,0:00:26.28,0:00:26.56,Cap,,0,0,0,,percent average {\c&H00F8BD38\fscx106\fscy106}wage{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:26.56,0:00:28.09,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}premium{\c&H00F8FAFC\fscx100\fscy100} Even entry-level
+Dialogue: 0,0:00:28.09,0:00:28.40,Cap,,0,0,0,,premium {\c&H00F8BD38\fscx106\fscy106}Even{\c&H00F8FAFC\fscx100\fscy100} entry-level
+Dialogue: 0,0:00:28.40,0:00:28.95,Cap,,0,0,0,,premium Even {\c&H00F8BD38\fscx106\fscy106}entry-level{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:28.95,0:00:29.27,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}roles{\c&H00F8FAFC\fscx100\fscy100} changed AI-exposed
+Dialogue: 0,0:00:29.27,0:00:30.40,Cap,,0,0,0,,roles {\c&H00F8BD38\fscx106\fscy106}changed{\c&H00F8FAFC\fscx100\fscy100} AI-exposed
+Dialogue: 0,0:00:30.40,0:00:31.06,Cap,,0,0,0,,roles changed {\c&H00F8BD38\fscx106\fscy106}AI-exposed{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:31.12,0:00:31.48,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}junior{\c&H00F8FAFC\fscx100\fscy100} jobs are seven
+Dialogue: 0,0:00:31.48,0:00:31.88,Cap,,0,0,0,,junior {\c&H00F8BD38\fscx106\fscy106}jobs{\c&H00F8FAFC\fscx100\fscy100} are seven
+Dialogue: 0,0:00:31.88,0:00:32.05,Cap,,0,0,0,,junior jobs {\c&H00F8BD38\fscx106\fscy106}are{\c&H00F8FAFC\fscx100\fscy100} seven
+Dialogue: 0,0:00:32.05,0:00:32.37,Cap,,0,0,0,,junior jobs are {\c&H00F8BD38\fscx106\fscy106}seven{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:32.37,0:00:32.79,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}times{\c&H00F8FAFC\fscx100\fscy100} more likely to
+Dialogue: 0,0:00:32.79,0:00:33.05,Cap,,0,0,0,,times {\c&H00F8BD38\fscx106\fscy106}more{\c&H00F8FAFC\fscx100\fscy100} likely to
+Dialogue: 0,0:00:33.05,0:00:33.41,Cap,,0,0,0,,times more {\c&H00F8BD38\fscx106\fscy106}likely{\c&H00F8FAFC\fscx100\fscy100} to
+Dialogue: 0,0:00:33.41,0:00:33.59,Cap,,0,0,0,,times more likely {\c&H00F8BD38\fscx106\fscy106}to{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:33.51,0:00:33.88,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}demand{\c&H00F8FAFC\fscx100\fscy100} senior human
+Dialogue: 0,0:00:33.88,0:00:34.27,Cap,,0,0,0,,demand {\c&H00F8BD38\fscx106\fscy106}senior{\c&H00F8FAFC\fscx100\fscy100} human
+Dialogue: 0,0:00:34.27,0:00:34.58,Cap,,0,0,0,,demand senior {\c&H00F8BD38\fscx106\fscy106}human{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:34.58,0:00:34.96,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}skills{\c&H00F8FAFC\fscx100\fscy100} like judgment and
+Dialogue: 0,0:00:34.96,0:00:35.21,Cap,,0,0,0,,skills {\c&H00F8BD38\fscx106\fscy106}like{\c&H00F8FAFC\fscx100\fscy100} judgment and
+Dialogue: 0,0:00:35.21,0:00:35.71,Cap,,0,0,0,,skills like {\c&H00F8BD38\fscx106\fscy106}judgment{\c&H00F8FAFC\fscx100\fscy100} and
+Dialogue: 0,0:00:35.71,0:00:35.93,Cap,,0,0,0,,skills like judgment {\c&H00F8BD38\fscx106\fscy106}and{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:35.93,0:00:37.13,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}leadership{\c&H00F8FAFC\fscx100\fscy100} Meanwhile
+Dialogue: 0,0:00:37.13,0:00:37.67,Cap,,0,0,0,,leadership {\c&H00F8BD38\fscx106\fscy106}Meanwhile{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:37.85,0:00:38.25,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}postings{\c&H00F8FAFC\fscx100\fscy100} mentioning
+Dialogue: 0,0:00:38.25,0:00:38.69,Cap,,0,0,0,,postings {\c&H00F8BD38\fscx106\fscy106}mentioning{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:38.69,0:00:39.12,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}basic{\c&H00F8FAFC\fscx100\fscy100} ChatGPT actually
+Dialogue: 0,0:00:39.12,0:00:39.88,Cap,,0,0,0,,basic {\c&H00F8BD38\fscx106\fscy106}ChatGPT{\c&H00F8FAFC\fscx100\fscy100} actually
+Dialogue: 0,0:00:39.88,0:00:40.27,Cap,,0,0,0,,basic ChatGPT {\c&H00F8BD38\fscx106\fscy106}actually{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:40.27,0:00:41.73,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}dropped{\c&H00F8FAFC\fscx100\fscy100} So build this
+Dialogue: 0,0:00:41.73,0:00:41.93,Cap,,0,0,0,,dropped {\c&H00F8BD38\fscx106\fscy106}So{\c&H00F8FAFC\fscx100\fscy100} build this
+Dialogue: 0,0:00:41.93,0:00:42.22,Cap,,0,0,0,,dropped So {\c&H00F8BD38\fscx106\fscy106}build{\c&H00F8FAFC\fscx100\fscy100} this
+Dialogue: 0,0:00:42.22,0:00:42.46,Cap,,0,0,0,,dropped So build {\c&H00F8BD38\fscx106\fscy106}this{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:42.46,0:00:42.94,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}three-part{\c&H00F8FAFC\fscx100\fscy100} stack instead
+Dialogue: 0,0:00:42.94,0:00:43.32,Cap,,0,0,0,,three-part {\c&H00F8BD38\fscx106\fscy106}stack{\c&H00F8FAFC\fscx100\fscy100} instead
+Dialogue: 0,0:00:43.32,0:00:43.72,Cap,,0,0,0,,three-part stack {\c&H00F8BD38\fscx106\fscy106}instead{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:44.42,0:00:44.85,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}One{\c&H00F8FAFC\fscx100\fscy100} AI literacy now
+Dialogue: 0,0:00:44.85,0:00:45.14,Cap,,0,0,0,,One {\c&H00F8BD38\fscx106\fscy106}AI{\c&H00F8FAFC\fscx100\fscy100} literacy now
+Dialogue: 0,0:00:45.14,0:00:45.95,Cap,,0,0,0,,One AI {\c&H00F8BD38\fscx106\fscy106}literacy{\c&H00F8FAFC\fscx100\fscy100} now
+Dialogue: 0,0:00:45.95,0:00:46.18,Cap,,0,0,0,,One AI literacy {\c&H00F8BD38\fscx106\fscy106}now{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:46.22,0:00:46.76,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}employers'{\c&H00F8FAFC\fscx100\fscy100} number-one
+Dialogue: 0,0:00:46.76,0:00:47.25,Cap,,0,0,0,,employers' {\c&H00F8BD38\fscx106\fscy106}number-one{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:47.25,0:00:48.27,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}skill{\c&H00F8FAFC\fscx100\fscy100} Two workflow
+Dialogue: 0,0:00:48.27,0:00:48.56,Cap,,0,0,0,,skill {\c&H00F8BD38\fscx106\fscy106}Two{\c&H00F8FAFC\fscx100\fscy100} workflow
+Dialogue: 0,0:00:48.56,0:00:49.05,Cap,,0,0,0,,skill Two {\c&H00F8BD38\fscx106\fscy106}workflow{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:49.09,0:00:49.80,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}automation{\c&H00F8FAFC\fscx100\fscy100} agentic AI
+Dialogue: 0,0:00:49.80,0:00:50.27,Cap,,0,0,0,,automation {\c&H00F8BD38\fscx106\fscy106}agentic{\c&H00F8FAFC\fscx100\fscy100} AI
+Dialogue: 0,0:00:50.27,0:00:50.51,Cap,,0,0,0,,automation agentic {\c&H00F8BD38\fscx106\fscy106}AI{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:50.51,0:00:50.92,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}demand{\c&H00F8FAFC\fscx100\fscy100} jumped over
+Dialogue: 0,0:00:50.92,0:00:51.28,Cap,,0,0,0,,demand {\c&H00F8BD38\fscx106\fscy106}jumped{\c&H00F8FAFC\fscx100\fscy100} over
+Dialogue: 0,0:00:51.28,0:00:51.55,Cap,,0,0,0,,demand jumped {\c&H00F8BD38\fscx106\fscy106}over{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:51.55,0:00:51.92,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}two-eighty{\c&H00F8FAFC\fscx100\fscy100} percent Three
+Dialogue: 0,0:00:51.92,0:00:53.02,Cap,,0,0,0,,two-eighty {\c&H00F8BD38\fscx106\fscy106}percent{\c&H00F8FAFC\fscx100\fscy100} Three
+Dialogue: 0,0:00:53.02,0:00:53.28,Cap,,0,0,0,,two-eighty percent {\c&H00F8BD38\fscx106\fscy106}Three{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:53.45,0:00:53.81,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}human{\c&H00F8FAFC\fscx100\fscy100} judgment because
+Dialogue: 0,0:00:53.81,0:00:54.47,Cap,,0,0,0,,human {\c&H00F8BD38\fscx106\fscy106}judgment{\c&H00F8FAFC\fscx100\fscy100} because
+Dialogue: 0,0:00:54.47,0:00:54.82,Cap,,0,0,0,,human judgment {\c&H00F8BD38\fscx106\fscy106}because{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:54.85,0:00:55.18,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}seven{\c&H00F8FAFC\fscx100\fscy100} of the top
+Dialogue: 0,0:00:55.18,0:00:55.28,Cap,,0,0,0,,seven {\c&H00F8BD38\fscx106\fscy106}of{\c&H00F8FAFC\fscx100\fscy100} the top
+Dialogue: 0,0:00:55.28,0:00:55.37,Cap,,0,0,0,,seven of {\c&H00F8BD38\fscx106\fscy106}the{\c&H00F8FAFC\fscx100\fscy100} top
+Dialogue: 0,0:00:55.37,0:00:55.67,Cap,,0,0,0,,seven of the {\c&H00F8BD38\fscx106\fscy106}top{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:55.69,0:00:55.87,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}ten{\c&H00F8FAFC\fscx100\fscy100} skills aren't
+Dialogue: 0,0:00:55.87,0:00:56.30,Cap,,0,0,0,,ten {\c&H00F8BD38\fscx106\fscy106}skills{\c&H00F8FAFC\fscx100\fscy100} aren't
+Dialogue: 0,0:00:56.30,0:00:56.58,Cap,,0,0,0,,ten skills {\c&H00F8BD38\fscx106\fscy106}aren't{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:56.59,0:00:58.11,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}technical{\c&H00F8FAFC\fscx100\fscy100} Don't switch
+Dialogue: 0,0:00:58.11,0:00:58.37,Cap,,0,0,0,,technical {\c&H00F8BD38\fscx106\fscy106}Don't{\c&H00F8FAFC\fscx100\fscy100} switch
+Dialogue: 0,0:00:58.37,0:00:58.68,Cap,,0,0,0,,technical Don't {\c&H00F8BD38\fscx106\fscy106}switch{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:58.70,0:00:59.85,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}careers{\c&H00F8FAFC\fscx100\fscy100} Upgrade yours
+Dialogue: 0,0:00:59.85,0:01:00.22,Cap,,0,0,0,,careers {\c&H00F8BD38\fscx106\fscy106}Upgrade{\c&H00F8FAFC\fscx100\fscy100} yours
+Dialogue: 0,0:01:00.22,0:01:00.56,Cap,,0,0,0,,careers Upgrade {\c&H00F8BD38\fscx106\fscy106}yours{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:01:00.63,0:01:00.93,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}save{\c&H00F8FAFC\fscx100\fscy100} this checklist for
+Dialogue: 0,0:01:00.93,0:01:01.14,Cap,,0,0,0,,save {\c&H00F8BD38\fscx106\fscy106}this{\c&H00F8FAFC\fscx100\fscy100} checklist for
+Dialogue: 0,0:01:01.14,0:01:01.57,Cap,,0,0,0,,save this {\c&H00F8BD38\fscx106\fscy106}checklist{\c&H00F8FAFC\fscx100\fscy100} for
+Dialogue: 0,0:01:01.57,0:01:01.77,Cap,,0,0,0,,save this checklist {\c&H00F8BD38\fscx106\fscy106}for{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:01:01.77,0:01:02.93,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}twenty-twenty-seven{\c&H00F8FAFC\fscx100\fscy100} and
+Dialogue: 0,0:01:02.93,0:01:03.11,Cap,,0,0,0,,twenty-twenty-seven {\c&H00F8BD38\fscx106\fscy106}and{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:01:03.09,0:01:03.41,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}follow{\c&H00F8FAFC\fscx100\fscy100} for Episode Three
+Dialogue: 0,0:01:03.41,0:01:03.70,Cap,,0,0,0,,follow {\c&H00F8BD38\fscx106\fscy106}for{\c&H00F8FAFC\fscx100\fscy100} Episode Three
+Dialogue: 0,0:01:03.70,0:01:04.14,Cap,,0,0,0,,follow for {\c&H00F8BD38\fscx106\fscy106}Episode{\c&H00F8FAFC\fscx100\fscy100} Three
+Dialogue: 0,0:01:04.14,0:01:04.43,Cap,,0,0,0,,follow for Episode {\c&H00F8BD38\fscx106\fscy106}Three{\c&H00F8FAFC\fscx100\fscy100}

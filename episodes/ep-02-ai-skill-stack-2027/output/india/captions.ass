@@ -11,146 +11,146 @@ Style: Cap,Inter Display,58,&H00F8FAFC,&H00F8FAFC,&H00070C18,&HB4070C18,-1,0,0,0
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Dialogue: 0,0:00:00.19,0:00:00.48,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}Stop{\c&H00F8FAFC\fscx100\fscy100} panicking over
-Dialogue: 0,0:00:00.48,0:00:00.93,Cap,,0,0,0,,Stop {\c&H000B9EF5\fscx106\fscy106}panicking{\c&H00F8FAFC\fscx100\fscy100} over
-Dialogue: 0,0:00:00.93,0:00:01.19,Cap,,0,0,0,,Stop panicking {\c&H000B9EF5\fscx106\fscy106}over{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:01.20,0:00:01.55,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}India's{\c&H00F8FAFC\fscx100\fscy100} twenty-eight
-Dialogue: 0,0:00:01.55,0:00:01.96,Cap,,0,0,0,,India's {\c&H000B9EF5\fscx106\fscy106}twenty-eight{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:01.97,0:00:02.36,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}percent{\c&H00F8FAFC\fscx100\fscy100} AI jobs headline
-Dialogue: 0,0:00:02.36,0:00:02.69,Cap,,0,0,0,,percent {\c&H000B9EF5\fscx106\fscy106}AI{\c&H00F8FAFC\fscx100\fscy100} jobs headline
-Dialogue: 0,0:00:02.69,0:00:02.99,Cap,,0,0,0,,percent AI {\c&H000B9EF5\fscx106\fscy106}jobs{\c&H00F8FAFC\fscx100\fscy100} headline
-Dialogue: 0,0:00:02.99,0:00:03.46,Cap,,0,0,0,,percent AI jobs {\c&H000B9EF5\fscx106\fscy106}headline{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:04.59,0:00:04.87,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}Here's{\c&H00F8FAFC\fscx100\fscy100} what the new
-Dialogue: 0,0:00:04.87,0:00:05.05,Cap,,0,0,0,,Here's {\c&H000B9EF5\fscx106\fscy106}what{\c&H00F8FAFC\fscx100\fscy100} the new
-Dialogue: 0,0:00:05.05,0:00:05.13,Cap,,0,0,0,,Here's what {\c&H000B9EF5\fscx106\fscy106}the{\c&H00F8FAFC\fscx100\fscy100} new
-Dialogue: 0,0:00:05.13,0:00:05.33,Cap,,0,0,0,,Here's what the {\c&H000B9EF5\fscx106\fscy106}new{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:05.34,0:00:05.97,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}WEF{\c&H00F8FAFC\fscx100\fscy100} report actually says
-Dialogue: 0,0:00:05.97,0:00:06.39,Cap,,0,0,0,,WEF {\c&H000B9EF5\fscx106\fscy106}report{\c&H00F8FAFC\fscx100\fscy100} actually says
-Dialogue: 0,0:00:06.39,0:00:06.75,Cap,,0,0,0,,WEF report {\c&H000B9EF5\fscx106\fscy106}actually{\c&H00F8FAFC\fscx100\fscy100} says
-Dialogue: 0,0:00:06.75,0:00:07.09,Cap,,0,0,0,,WEF report actually {\c&H000B9EF5\fscx106\fscy106}says{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:07.80,0:00:08.17,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}Eighty-two{\c&H00F8FAFC\fscx100\fscy100} percent of
-Dialogue: 0,0:00:08.17,0:00:08.52,Cap,,0,0,0,,Eighty-two {\c&H000B9EF5\fscx106\fscy106}percent{\c&H00F8FAFC\fscx100\fscy100} of
-Dialogue: 0,0:00:08.52,0:00:08.70,Cap,,0,0,0,,Eighty-two percent {\c&H000B9EF5\fscx106\fscy106}of{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:08.64,0:00:08.94,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}Indian{\c&H00F8FAFC\fscx100\fscy100} employers say AI
-Dialogue: 0,0:00:08.94,0:00:09.42,Cap,,0,0,0,,Indian {\c&H000B9EF5\fscx106\fscy106}employers{\c&H00F8FAFC\fscx100\fscy100} say AI
-Dialogue: 0,0:00:09.42,0:00:09.68,Cap,,0,0,0,,Indian employers {\c&H000B9EF5\fscx106\fscy106}say{\c&H00F8FAFC\fscx100\fscy100} AI
-Dialogue: 0,0:00:09.68,0:00:10.13,Cap,,0,0,0,,Indian employers say {\c&H000B9EF5\fscx106\fscy106}AI{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:10.14,0:00:10.28,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}is{\c&H00F8FAFC\fscx100\fscy100} transforming business
-Dialogue: 0,0:00:10.28,0:00:10.80,Cap,,0,0,0,,is {\c&H000B9EF5\fscx106\fscy106}transforming{\c&H00F8FAFC\fscx100\fscy100} business
-Dialogue: 0,0:00:10.80,0:00:11.22,Cap,,0,0,0,,is transforming {\c&H000B9EF5\fscx106\fscy106}business{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:11.33,0:00:11.73,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}twenty-two{\c&H00F8FAFC\fscx100\fscy100} points above
-Dialogue: 0,0:00:11.73,0:00:12.09,Cap,,0,0,0,,twenty-two {\c&H000B9EF5\fscx106\fscy106}points{\c&H00F8FAFC\fscx100\fscy100} above
-Dialogue: 0,0:00:12.09,0:00:12.37,Cap,,0,0,0,,twenty-two points {\c&H000B9EF5\fscx106\fscy106}above{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:12.38,0:00:12.47,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}the{\c&H00F8FAFC\fscx100\fscy100} global average And
-Dialogue: 0,0:00:12.47,0:00:12.79,Cap,,0,0,0,,the {\c&H000B9EF5\fscx106\fscy106}global{\c&H00F8FAFC\fscx100\fscy100} average And
-Dialogue: 0,0:00:12.79,0:00:13.96,Cap,,0,0,0,,the global {\c&H000B9EF5\fscx106\fscy106}average{\c&H00F8FAFC\fscx100\fscy100} And
-Dialogue: 0,0:00:13.96,0:00:14.14,Cap,,0,0,0,,the global average {\c&H000B9EF5\fscx106\fscy106}And{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:14.11,0:00:14.51,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}twenty-eight{\c&H00F8FAFC\fscx100\fscy100} percent
-Dialogue: 0,0:00:14.51,0:00:14.85,Cap,,0,0,0,,twenty-eight {\c&H000B9EF5\fscx106\fscy106}percent{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:14.86,0:00:15.13,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}means{\c&H00F8FAFC\fscx100\fscy100} churn not pure
-Dialogue: 0,0:00:15.13,0:00:15.61,Cap,,0,0,0,,means {\c&H000B9EF5\fscx106\fscy106}churn{\c&H00F8FAFC\fscx100\fscy100} not pure
-Dialogue: 0,0:00:15.61,0:00:15.88,Cap,,0,0,0,,means churn {\c&H000B9EF5\fscx106\fscy106}not{\c&H00F8FAFC\fscx100\fscy100} pure
-Dialogue: 0,0:00:15.88,0:00:16.10,Cap,,0,0,0,,means churn not {\c&H000B9EF5\fscx106\fscy106}pure{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:16.11,0:00:17.66,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}losses{\c&H00F8FAFC\fscx100\fscy100} Yes routine roles
-Dialogue: 0,0:00:17.66,0:00:18.18,Cap,,0,0,0,,losses {\c&H000B9EF5\fscx106\fscy106}Yes{\c&H00F8FAFC\fscx100\fscy100} routine roles
-Dialogue: 0,0:00:18.18,0:00:18.52,Cap,,0,0,0,,losses Yes {\c&H000B9EF5\fscx106\fscy106}routine{\c&H00F8FAFC\fscx100\fscy100} roles
-Dialogue: 0,0:00:18.52,0:00:18.77,Cap,,0,0,0,,losses Yes routine {\c&H000B9EF5\fscx106\fscy106}roles{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:18.78,0:00:19.33,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}shrink{\c&H00F8FAFC\fscx100\fscy100} data entry drops
-Dialogue: 0,0:00:19.33,0:00:19.72,Cap,,0,0,0,,shrink {\c&H000B9EF5\fscx106\fscy106}data{\c&H00F8FAFC\fscx100\fscy100} entry drops
-Dialogue: 0,0:00:19.72,0:00:20.00,Cap,,0,0,0,,shrink data {\c&H000B9EF5\fscx106\fscy106}entry{\c&H00F8FAFC\fscx100\fscy100} drops
-Dialogue: 0,0:00:20.00,0:00:20.34,Cap,,0,0,0,,shrink data entry {\c&H000B9EF5\fscx106\fscy106}drops{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:20.35,0:00:20.84,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}thirty-five{\c&H00F8FAFC\fscx100\fscy100} percent But
-Dialogue: 0,0:00:20.84,0:00:22.00,Cap,,0,0,0,,thirty-five {\c&H000B9EF5\fscx106\fscy106}percent{\c&H00F8FAFC\fscx100\fscy100} But
-Dialogue: 0,0:00:22.00,0:00:22.23,Cap,,0,0,0,,thirty-five percent {\c&H000B9EF5\fscx106\fscy106}But{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:22.24,0:00:22.70,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}AI{\c&H00F8FAFC\fscx100\fscy100} and ML roles
-Dialogue: 0,0:00:22.70,0:00:22.88,Cap,,0,0,0,,AI {\c&H000B9EF5\fscx106\fscy106}and{\c&H00F8FAFC\fscx100\fscy100} ML roles
-Dialogue: 0,0:00:22.88,0:00:23.12,Cap,,0,0,0,,AI and {\c&H000B9EF5\fscx106\fscy106}ML{\c&H00F8FAFC\fscx100\fscy100} roles
-Dialogue: 0,0:00:23.12,0:00:23.43,Cap,,0,0,0,,AI and ML {\c&H000B9EF5\fscx106\fscy106}roles{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:23.44,0:00:23.70,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}jump{\c&H00F8FAFC\fscx100\fscy100} sixty percent sales
-Dialogue: 0,0:00:23.70,0:00:24.03,Cap,,0,0,0,,jump {\c&H000B9EF5\fscx106\fscy106}sixty{\c&H00F8FAFC\fscx100\fscy100} percent sales
-Dialogue: 0,0:00:24.03,0:00:24.65,Cap,,0,0,0,,jump sixty {\c&H000B9EF5\fscx106\fscy106}percent{\c&H00F8FAFC\fscx100\fscy100} sales
-Dialogue: 0,0:00:24.65,0:00:24.99,Cap,,0,0,0,,jump sixty percent {\c&H000B9EF5\fscx106\fscy106}sales{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:25.00,0:00:25.37,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}rises{\c&H00F8FAFC\fscx100\fscy100} fifteen and HR
-Dialogue: 0,0:00:25.37,0:00:26.09,Cap,,0,0,0,,rises {\c&H000B9EF5\fscx106\fscy106}fifteen{\c&H00F8FAFC\fscx100\fscy100} and HR
-Dialogue: 0,0:00:26.09,0:00:26.22,Cap,,0,0,0,,rises fifteen {\c&H000B9EF5\fscx106\fscy106}and{\c&H00F8FAFC\fscx100\fscy100} HR
-Dialogue: 0,0:00:26.22,0:00:26.48,Cap,,0,0,0,,rises fifteen and {\c&H000B9EF5\fscx106\fscy106}HR{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:26.49,0:00:26.89,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}grows{\c&H00F8FAFC\fscx100\fscy100} eight Here's the
-Dialogue: 0,0:00:26.89,0:00:28.31,Cap,,0,0,0,,grows {\c&H000B9EF5\fscx106\fscy106}eight{\c&H00F8FAFC\fscx100\fscy100} Here's the
-Dialogue: 0,0:00:28.31,0:00:28.59,Cap,,0,0,0,,grows eight {\c&H000B9EF5\fscx106\fscy106}Here's{\c&H00F8FAFC\fscx100\fscy100} the
-Dialogue: 0,0:00:28.59,0:00:28.77,Cap,,0,0,0,,grows eight Here's {\c&H000B9EF5\fscx106\fscy106}the{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:28.67,0:00:28.88,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}real{\c&H00F8FAFC\fscx100\fscy100} twist Only
-Dialogue: 0,0:00:28.88,0:00:29.97,Cap,,0,0,0,,real {\c&H000B9EF5\fscx106\fscy106}twist{\c&H00F8FAFC\fscx100\fscy100} Only
-Dialogue: 0,0:00:29.97,0:00:30.24,Cap,,0,0,0,,real twist {\c&H000B9EF5\fscx106\fscy106}Only{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:30.25,0:00:30.76,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}forty-five{\c&H00F8FAFC\fscx100\fscy100} percent of
-Dialogue: 0,0:00:30.76,0:00:31.12,Cap,,0,0,0,,forty-five {\c&H000B9EF5\fscx106\fscy106}percent{\c&H00F8FAFC\fscx100\fscy100} of
-Dialogue: 0,0:00:31.12,0:00:31.30,Cap,,0,0,0,,forty-five percent {\c&H000B9EF5\fscx106\fscy106}of{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:31.25,0:00:31.57,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}Indian{\c&H00F8FAFC\fscx100\fscy100} employers expect
-Dialogue: 0,0:00:31.57,0:00:32.10,Cap,,0,0,0,,Indian {\c&H000B9EF5\fscx106\fscy106}employers{\c&H00F8FAFC\fscx100\fscy100} expect
-Dialogue: 0,0:00:32.10,0:00:32.45,Cap,,0,0,0,,Indian employers {\c&H000B9EF5\fscx106\fscy106}expect{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:32.46,0:00:32.77,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}bigger{\c&H00F8FAFC\fscx100\fscy100} teams yet sixty
-Dialogue: 0,0:00:32.77,0:00:33.30,Cap,,0,0,0,,bigger {\c&H000B9EF5\fscx106\fscy106}teams{\c&H00F8FAFC\fscx100\fscy100} yet sixty
-Dialogue: 0,0:00:33.30,0:00:33.49,Cap,,0,0,0,,bigger teams {\c&H000B9EF5\fscx106\fscy106}yet{\c&H00F8FAFC\fscx100\fscy100} sixty
-Dialogue: 0,0:00:33.49,0:00:33.80,Cap,,0,0,0,,bigger teams yet {\c&H000B9EF5\fscx106\fscy106}sixty{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:33.81,0:00:34.12,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}percent{\c&H00F8FAFC\fscx100\fscy100} plan to upskill
-Dialogue: 0,0:00:34.12,0:00:34.38,Cap,,0,0,0,,percent {\c&H000B9EF5\fscx106\fscy106}plan{\c&H00F8FAFC\fscx100\fscy100} to upskill
-Dialogue: 0,0:00:34.38,0:00:34.49,Cap,,0,0,0,,percent plan {\c&H000B9EF5\fscx106\fscy106}to{\c&H00F8FAFC\fscx100\fscy100} upskill
-Dialogue: 0,0:00:34.49,0:00:34.92,Cap,,0,0,0,,percent plan to {\c&H000B9EF5\fscx106\fscy106}upskill{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:34.92,0:00:35.10,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}or{\c&H00F8FAFC\fscx100\fscy100} redeploy staff
-Dialogue: 0,0:00:35.10,0:00:35.57,Cap,,0,0,0,,or {\c&H000B9EF5\fscx106\fscy106}redeploy{\c&H00F8FAFC\fscx100\fscy100} staff
-Dialogue: 0,0:00:35.57,0:00:35.90,Cap,,0,0,0,,or redeploy {\c&H000B9EF5\fscx106\fscy106}staff{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:36.64,0:00:37.06,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}Companies{\c&H00F8FAFC\fscx100\fscy100} are upgrading
-Dialogue: 0,0:00:37.06,0:00:37.17,Cap,,0,0,0,,Companies {\c&H000B9EF5\fscx106\fscy106}are{\c&H00F8FAFC\fscx100\fscy100} upgrading
-Dialogue: 0,0:00:37.17,0:00:37.59,Cap,,0,0,0,,Companies are {\c&H000B9EF5\fscx106\fscy106}upgrading{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:37.60,0:00:37.90,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}current{\c&H00F8FAFC\fscx100\fscy100} people not just
-Dialogue: 0,0:00:37.90,0:00:38.46,Cap,,0,0,0,,current {\c&H000B9EF5\fscx106\fscy106}people{\c&H00F8FAFC\fscx100\fscy100} not just
-Dialogue: 0,0:00:38.46,0:00:38.68,Cap,,0,0,0,,current people {\c&H000B9EF5\fscx106\fscy106}not{\c&H00F8FAFC\fscx100\fscy100} just
-Dialogue: 0,0:00:38.68,0:00:38.93,Cap,,0,0,0,,current people not {\c&H000B9EF5\fscx106\fscy106}just{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:38.94,0:00:39.26,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}hiring{\c&H00F8FAFC\fscx100\fscy100} fresh So build
-Dialogue: 0,0:00:39.26,0:00:40.80,Cap,,0,0,0,,hiring {\c&H000B9EF5\fscx106\fscy106}fresh{\c&H00F8FAFC\fscx100\fscy100} So build
-Dialogue: 0,0:00:40.80,0:00:41.04,Cap,,0,0,0,,hiring fresh {\c&H000B9EF5\fscx106\fscy106}So{\c&H00F8FAFC\fscx100\fscy100} build
-Dialogue: 0,0:00:41.04,0:00:41.26,Cap,,0,0,0,,hiring fresh So {\c&H000B9EF5\fscx106\fscy106}build{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:41.27,0:00:41.63,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}India's{\c&H00F8FAFC\fscx100\fscy100} three-part stack
-Dialogue: 0,0:00:41.63,0:00:42.08,Cap,,0,0,0,,India's {\c&H000B9EF5\fscx106\fscy106}three-part{\c&H00F8FAFC\fscx100\fscy100} stack
-Dialogue: 0,0:00:42.08,0:00:42.35,Cap,,0,0,0,,India's three-part {\c&H000B9EF5\fscx106\fscy106}stack{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:42.36,0:00:43.42,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}now{\c&H00F8FAFC\fscx100\fscy100} One AI literacy
-Dialogue: 0,0:00:43.42,0:00:43.93,Cap,,0,0,0,,now {\c&H000B9EF5\fscx106\fscy106}One{\c&H00F8FAFC\fscx100\fscy100} AI literacy
-Dialogue: 0,0:00:43.93,0:00:44.22,Cap,,0,0,0,,now One {\c&H000B9EF5\fscx106\fscy106}AI{\c&H00F8FAFC\fscx100\fscy100} literacy
-Dialogue: 0,0:00:44.22,0:00:44.78,Cap,,0,0,0,,now One AI {\c&H000B9EF5\fscx106\fscy106}literacy{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:44.93,0:00:45.43,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}seventy-two{\c&H00F8FAFC\fscx100\fscy100} percent call
-Dialogue: 0,0:00:45.43,0:00:45.78,Cap,,0,0,0,,seventy-two {\c&H000B9EF5\fscx106\fscy106}percent{\c&H00F8FAFC\fscx100\fscy100} call
-Dialogue: 0,0:00:45.78,0:00:45.96,Cap,,0,0,0,,seventy-two percent {\c&H000B9EF5\fscx106\fscy106}call{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:45.97,0:00:46.08,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}it{\c&H00F8FAFC\fscx100\fscy100} core today Two
-Dialogue: 0,0:00:46.08,0:00:46.28,Cap,,0,0,0,,it {\c&H000B9EF5\fscx106\fscy106}core{\c&H00F8FAFC\fscx100\fscy100} today Two
-Dialogue: 0,0:00:46.28,0:00:47.32,Cap,,0,0,0,,it core {\c&H000B9EF5\fscx106\fscy106}today{\c&H00F8FAFC\fscx100\fscy100} Two
-Dialogue: 0,0:00:47.32,0:00:47.59,Cap,,0,0,0,,it core today {\c&H000B9EF5\fscx106\fscy106}Two{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:47.75,0:00:48.51,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}automation{\c&H00F8FAFC\fscx100\fscy100} data and
-Dialogue: 0,0:00:48.51,0:00:49.21,Cap,,0,0,0,,automation {\c&H000B9EF5\fscx106\fscy106}data{\c&H00F8FAFC\fscx100\fscy100} and
-Dialogue: 0,0:00:49.21,0:00:49.39,Cap,,0,0,0,,automation data {\c&H000B9EF5\fscx106\fscy106}and{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:49.38,0:00:51.00,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}cybersecurity{\c&H00F8FAFC\fscx100\fscy100} Three
-Dialogue: 0,0:00:51.00,0:00:51.33,Cap,,0,0,0,,cybersecurity {\c&H000B9EF5\fscx106\fscy106}Three{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:51.49,0:00:52.00,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}agility{\c&H00F8FAFC\fscx100\fscy100} and resilience
-Dialogue: 0,0:00:52.00,0:00:52.13,Cap,,0,0,0,,agility {\c&H000B9EF5\fscx106\fscy106}and{\c&H00F8FAFC\fscx100\fscy100} resilience
-Dialogue: 0,0:00:52.13,0:00:52.64,Cap,,0,0,0,,agility and {\c&H000B9EF5\fscx106\fscy106}resilience{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:52.72,0:00:53.27,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}sixty-nine{\c&H00F8FAFC\fscx100\fscy100} percent
-Dialogue: 0,0:00:53.27,0:00:53.59,Cap,,0,0,0,,sixty-nine {\c&H000B9EF5\fscx106\fscy106}percent{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:53.60,0:00:53.92,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}demand{\c&H00F8FAFC\fscx100\fscy100} it versus
-Dialogue: 0,0:00:53.92,0:00:54.29,Cap,,0,0,0,,demand {\c&H000B9EF5\fscx106\fscy106}it{\c&H00F8FAFC\fscx100\fscy100} versus
-Dialogue: 0,0:00:54.29,0:00:54.68,Cap,,0,0,0,,demand it {\c&H000B9EF5\fscx106\fscy106}versus{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:54.69,0:00:55.24,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}forty-six{\c&H00F8FAFC\fscx100\fscy100} globally
-Dialogue: 0,0:00:55.24,0:00:55.70,Cap,,0,0,0,,forty-six {\c&H000B9EF5\fscx106\fscy106}globally{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:56.82,0:00:57.19,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}Thirteen{\c&H00F8FAFC\fscx100\fscy100} percent risk
-Dialogue: 0,0:00:57.19,0:00:57.55,Cap,,0,0,0,,Thirteen {\c&H000B9EF5\fscx106\fscy106}percent{\c&H00F8FAFC\fscx100\fscy100} risk
-Dialogue: 0,0:00:57.55,0:00:57.79,Cap,,0,0,0,,Thirteen percent {\c&H000B9EF5\fscx106\fscy106}risk{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:57.80,0:00:58.12,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}missing{\c&H00F8FAFC\fscx100\fscy100} training don't
-Dialogue: 0,0:00:58.12,0:00:58.68,Cap,,0,0,0,,missing {\c&H000B9EF5\fscx106\fscy106}training{\c&H00F8FAFC\fscx100\fscy100} don't
-Dialogue: 0,0:00:58.68,0:00:59.01,Cap,,0,0,0,,missing training {\c&H000B9EF5\fscx106\fscy106}don't{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:00:59.02,0:00:59.16,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}be{\c&H00F8FAFC\fscx100\fscy100} one Save this
-Dialogue: 0,0:00:59.16,0:01:00.19,Cap,,0,0,0,,be {\c&H000B9EF5\fscx106\fscy106}one{\c&H00F8FAFC\fscx100\fscy100} Save this
-Dialogue: 0,0:01:00.19,0:01:00.51,Cap,,0,0,0,,be one {\c&H000B9EF5\fscx106\fscy106}Save{\c&H00F8FAFC\fscx100\fscy100} this
-Dialogue: 0,0:01:00.51,0:01:00.69,Cap,,0,0,0,,be one Save {\c&H000B9EF5\fscx106\fscy106}this{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:01:00.68,0:01:00.79,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}for{\c&H00F8FAFC\fscx100\fscy100} twenty-twenty-seven
-Dialogue: 0,0:01:00.79,0:01:01.69,Cap,,0,0,0,,for {\c&H000B9EF5\fscx106\fscy106}twenty-twenty-seven{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:01:01.89,0:01:02.05,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}and{\c&H00F8FAFC\fscx100\fscy100} follow for Episode
-Dialogue: 0,0:01:02.05,0:01:02.37,Cap,,0,0,0,,and {\c&H000B9EF5\fscx106\fscy106}follow{\c&H00F8FAFC\fscx100\fscy100} for Episode
-Dialogue: 0,0:01:02.37,0:01:02.56,Cap,,0,0,0,,and follow {\c&H000B9EF5\fscx106\fscy106}for{\c&H00F8FAFC\fscx100\fscy100} Episode
-Dialogue: 0,0:01:02.56,0:01:02.92,Cap,,0,0,0,,and follow for {\c&H000B9EF5\fscx106\fscy106}Episode{\c&H00F8FAFC\fscx100\fscy100}
-Dialogue: 0,0:01:02.93,0:01:03.25,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}Three{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:00.48,0:00:00.97,Cap,,0,0,0,,Stop {\c&H000B9EF5\fscx106\fscy106}panicking{\c&H00F8FAFC\fscx100\fscy100} over
+Dialogue: 0,0:00:00.97,0:00:01.20,Cap,,0,0,0,,Stop panicking {\c&H000B9EF5\fscx106\fscy106}over{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:01.27,0:00:01.66,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}India's{\c&H00F8FAFC\fscx100\fscy100} twenty-eight
+Dialogue: 0,0:00:01.66,0:00:02.09,Cap,,0,0,0,,India's {\c&H000B9EF5\fscx106\fscy106}twenty-eight{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:02.09,0:00:02.59,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}percent{\c&H00F8FAFC\fscx100\fscy100} AI jobs headline
+Dialogue: 0,0:00:02.59,0:00:02.85,Cap,,0,0,0,,percent {\c&H000B9EF5\fscx106\fscy106}AI{\c&H00F8FAFC\fscx100\fscy100} jobs headline
+Dialogue: 0,0:00:02.85,0:00:03.19,Cap,,0,0,0,,percent AI {\c&H000B9EF5\fscx106\fscy106}jobs{\c&H00F8FAFC\fscx100\fscy100} headline
+Dialogue: 0,0:00:03.19,0:00:03.67,Cap,,0,0,0,,percent AI jobs {\c&H000B9EF5\fscx106\fscy106}headline{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:04.74,0:00:05.10,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}Here's{\c&H00F8FAFC\fscx100\fscy100} what the new
+Dialogue: 0,0:00:05.10,0:00:05.35,Cap,,0,0,0,,Here's {\c&H000B9EF5\fscx106\fscy106}what{\c&H00F8FAFC\fscx100\fscy100} the new
+Dialogue: 0,0:00:05.35,0:00:05.49,Cap,,0,0,0,,Here's what {\c&H000B9EF5\fscx106\fscy106}the{\c&H00F8FAFC\fscx100\fscy100} new
+Dialogue: 0,0:00:05.49,0:00:05.69,Cap,,0,0,0,,Here's what the {\c&H000B9EF5\fscx106\fscy106}new{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:05.69,0:00:06.20,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}WEF{\c&H00F8FAFC\fscx100\fscy100} report actually says
+Dialogue: 0,0:00:06.20,0:00:06.63,Cap,,0,0,0,,WEF {\c&H000B9EF5\fscx106\fscy106}report{\c&H00F8FAFC\fscx100\fscy100} actually says
+Dialogue: 0,0:00:06.63,0:00:07.02,Cap,,0,0,0,,WEF report {\c&H000B9EF5\fscx106\fscy106}actually{\c&H00F8FAFC\fscx100\fscy100} says
+Dialogue: 0,0:00:07.02,0:00:07.37,Cap,,0,0,0,,WEF report actually {\c&H000B9EF5\fscx106\fscy106}says{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:08.05,0:00:08.39,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}Eighty-two{\c&H00F8FAFC\fscx100\fscy100} percent of
+Dialogue: 0,0:00:08.39,0:00:08.83,Cap,,0,0,0,,Eighty-two {\c&H000B9EF5\fscx106\fscy106}percent{\c&H00F8FAFC\fscx100\fscy100} of
+Dialogue: 0,0:00:08.83,0:00:09.01,Cap,,0,0,0,,Eighty-two percent {\c&H000B9EF5\fscx106\fscy106}of{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:09.04,0:00:09.42,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}Indian{\c&H00F8FAFC\fscx100\fscy100} employers say AI
+Dialogue: 0,0:00:09.42,0:00:10.11,Cap,,0,0,0,,Indian {\c&H000B9EF5\fscx106\fscy106}employers{\c&H00F8FAFC\fscx100\fscy100} say AI
+Dialogue: 0,0:00:10.11,0:00:10.39,Cap,,0,0,0,,Indian employers {\c&H000B9EF5\fscx106\fscy106}say{\c&H00F8FAFC\fscx100\fscy100} AI
+Dialogue: 0,0:00:10.39,0:00:10.79,Cap,,0,0,0,,Indian employers say {\c&H000B9EF5\fscx106\fscy106}AI{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:10.92,0:00:11.08,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}is{\c&H00F8FAFC\fscx100\fscy100} transforming business
+Dialogue: 0,0:00:11.08,0:00:11.75,Cap,,0,0,0,,is {\c&H000B9EF5\fscx106\fscy106}transforming{\c&H00F8FAFC\fscx100\fscy100} business
+Dialogue: 0,0:00:11.75,0:00:12.16,Cap,,0,0,0,,is transforming {\c&H000B9EF5\fscx106\fscy106}business{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:12.36,0:00:12.72,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}twenty-two{\c&H00F8FAFC\fscx100\fscy100} points above
+Dialogue: 0,0:00:12.72,0:00:13.09,Cap,,0,0,0,,twenty-two {\c&H000B9EF5\fscx106\fscy106}points{\c&H00F8FAFC\fscx100\fscy100} above
+Dialogue: 0,0:00:13.09,0:00:13.37,Cap,,0,0,0,,twenty-two points {\c&H000B9EF5\fscx106\fscy106}above{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:13.37,0:00:13.47,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}the{\c&H00F8FAFC\fscx100\fscy100} global average And
+Dialogue: 0,0:00:13.47,0:00:13.86,Cap,,0,0,0,,the {\c&H000B9EF5\fscx106\fscy106}global{\c&H00F8FAFC\fscx100\fscy100} average And
+Dialogue: 0,0:00:13.86,0:00:15.00,Cap,,0,0,0,,the global {\c&H000B9EF5\fscx106\fscy106}average{\c&H00F8FAFC\fscx100\fscy100} And
+Dialogue: 0,0:00:15.00,0:00:15.20,Cap,,0,0,0,,the global average {\c&H000B9EF5\fscx106\fscy106}And{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:15.25,0:00:15.73,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}twenty-eight{\c&H00F8FAFC\fscx100\fscy100} percent
+Dialogue: 0,0:00:15.73,0:00:16.12,Cap,,0,0,0,,twenty-eight {\c&H000B9EF5\fscx106\fscy106}percent{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:16.16,0:00:16.48,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}means{\c&H00F8FAFC\fscx100\fscy100} churn not pure
+Dialogue: 0,0:00:16.48,0:00:17.05,Cap,,0,0,0,,means {\c&H000B9EF5\fscx106\fscy106}churn{\c&H00F8FAFC\fscx100\fscy100} not pure
+Dialogue: 0,0:00:17.05,0:00:17.28,Cap,,0,0,0,,means churn {\c&H000B9EF5\fscx106\fscy106}not{\c&H00F8FAFC\fscx100\fscy100} pure
+Dialogue: 0,0:00:17.28,0:00:17.57,Cap,,0,0,0,,means churn not {\c&H000B9EF5\fscx106\fscy106}pure{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:17.57,0:00:19.13,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}losses{\c&H00F8FAFC\fscx100\fscy100} Yes routine roles
+Dialogue: 0,0:00:19.13,0:00:19.62,Cap,,0,0,0,,losses {\c&H000B9EF5\fscx106\fscy106}Yes{\c&H00F8FAFC\fscx100\fscy100} routine roles
+Dialogue: 0,0:00:19.62,0:00:20.02,Cap,,0,0,0,,losses Yes {\c&H000B9EF5\fscx106\fscy106}routine{\c&H00F8FAFC\fscx100\fscy100} roles
+Dialogue: 0,0:00:20.02,0:00:20.35,Cap,,0,0,0,,losses Yes routine {\c&H000B9EF5\fscx106\fscy106}roles{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:20.38,0:00:20.83,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}shrink{\c&H00F8FAFC\fscx100\fscy100} data entry drops
+Dialogue: 0,0:00:20.83,0:00:21.25,Cap,,0,0,0,,shrink {\c&H000B9EF5\fscx106\fscy106}data{\c&H00F8FAFC\fscx100\fscy100} entry drops
+Dialogue: 0,0:00:21.25,0:00:21.53,Cap,,0,0,0,,shrink data {\c&H000B9EF5\fscx106\fscy106}entry{\c&H00F8FAFC\fscx100\fscy100} drops
+Dialogue: 0,0:00:21.53,0:00:21.89,Cap,,0,0,0,,shrink data entry {\c&H000B9EF5\fscx106\fscy106}drops{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:21.93,0:00:22.45,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}thirty-five{\c&H00F8FAFC\fscx100\fscy100} percent But
+Dialogue: 0,0:00:22.45,0:00:23.56,Cap,,0,0,0,,thirty-five {\c&H000B9EF5\fscx106\fscy106}percent{\c&H00F8FAFC\fscx100\fscy100} But
+Dialogue: 0,0:00:23.56,0:00:23.74,Cap,,0,0,0,,thirty-five percent {\c&H000B9EF5\fscx106\fscy106}But{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:23.79,0:00:24.13,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}AI{\c&H00F8FAFC\fscx100\fscy100} and ML roles
+Dialogue: 0,0:00:24.13,0:00:24.42,Cap,,0,0,0,,AI {\c&H000B9EF5\fscx106\fscy106}and{\c&H00F8FAFC\fscx100\fscy100} ML roles
+Dialogue: 0,0:00:24.42,0:00:24.68,Cap,,0,0,0,,AI and {\c&H000B9EF5\fscx106\fscy106}ML{\c&H00F8FAFC\fscx100\fscy100} roles
+Dialogue: 0,0:00:24.68,0:00:24.98,Cap,,0,0,0,,AI and ML {\c&H000B9EF5\fscx106\fscy106}roles{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:25.01,0:00:25.30,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}jump{\c&H00F8FAFC\fscx100\fscy100} sixty percent sales
+Dialogue: 0,0:00:25.30,0:00:25.66,Cap,,0,0,0,,jump {\c&H000B9EF5\fscx106\fscy106}sixty{\c&H00F8FAFC\fscx100\fscy100} percent sales
+Dialogue: 0,0:00:25.66,0:00:26.35,Cap,,0,0,0,,jump sixty {\c&H000B9EF5\fscx106\fscy106}percent{\c&H00F8FAFC\fscx100\fscy100} sales
+Dialogue: 0,0:00:26.35,0:00:26.71,Cap,,0,0,0,,jump sixty percent {\c&H000B9EF5\fscx106\fscy106}sales{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:26.75,0:00:27.16,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}rises{\c&H00F8FAFC\fscx100\fscy100} fifteen and HR
+Dialogue: 0,0:00:27.16,0:00:27.80,Cap,,0,0,0,,rises {\c&H000B9EF5\fscx106\fscy106}fifteen{\c&H00F8FAFC\fscx100\fscy100} and HR
+Dialogue: 0,0:00:27.80,0:00:28.04,Cap,,0,0,0,,rises fifteen {\c&H000B9EF5\fscx106\fscy106}and{\c&H00F8FAFC\fscx100\fscy100} HR
+Dialogue: 0,0:00:28.04,0:00:28.39,Cap,,0,0,0,,rises fifteen and {\c&H000B9EF5\fscx106\fscy106}HR{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:28.39,0:00:28.75,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}grows{\c&H00F8FAFC\fscx100\fscy100} eight Here's the
+Dialogue: 0,0:00:28.75,0:00:30.11,Cap,,0,0,0,,grows {\c&H000B9EF5\fscx106\fscy106}eight{\c&H00F8FAFC\fscx100\fscy100} Here's the
+Dialogue: 0,0:00:30.11,0:00:30.40,Cap,,0,0,0,,grows eight {\c&H000B9EF5\fscx106\fscy106}Here's{\c&H00F8FAFC\fscx100\fscy100} the
+Dialogue: 0,0:00:30.40,0:00:30.58,Cap,,0,0,0,,grows eight Here's {\c&H000B9EF5\fscx106\fscy106}the{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:30.52,0:00:30.82,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}real{\c&H00F8FAFC\fscx100\fscy100} twist Only
+Dialogue: 0,0:00:30.82,0:00:31.82,Cap,,0,0,0,,real {\c&H000B9EF5\fscx106\fscy106}twist{\c&H00F8FAFC\fscx100\fscy100} Only
+Dialogue: 0,0:00:31.82,0:00:32.10,Cap,,0,0,0,,real twist {\c&H000B9EF5\fscx106\fscy106}Only{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:32.10,0:00:32.65,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}forty-five{\c&H00F8FAFC\fscx100\fscy100} percent of
+Dialogue: 0,0:00:32.65,0:00:33.12,Cap,,0,0,0,,forty-five {\c&H000B9EF5\fscx106\fscy106}percent{\c&H00F8FAFC\fscx100\fscy100} of
+Dialogue: 0,0:00:33.12,0:00:33.30,Cap,,0,0,0,,forty-five percent {\c&H000B9EF5\fscx106\fscy106}of{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:33.34,0:00:33.72,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}Indian{\c&H00F8FAFC\fscx100\fscy100} employers expect
+Dialogue: 0,0:00:33.72,0:00:34.27,Cap,,0,0,0,,Indian {\c&H000B9EF5\fscx106\fscy106}employers{\c&H00F8FAFC\fscx100\fscy100} expect
+Dialogue: 0,0:00:34.27,0:00:34.64,Cap,,0,0,0,,Indian employers {\c&H000B9EF5\fscx106\fscy106}expect{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:34.66,0:00:34.95,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}bigger{\c&H00F8FAFC\fscx100\fscy100} teams yet sixty
+Dialogue: 0,0:00:34.95,0:00:35.46,Cap,,0,0,0,,bigger {\c&H000B9EF5\fscx106\fscy106}teams{\c&H00F8FAFC\fscx100\fscy100} yet sixty
+Dialogue: 0,0:00:35.46,0:00:35.68,Cap,,0,0,0,,bigger teams {\c&H000B9EF5\fscx106\fscy106}yet{\c&H00F8FAFC\fscx100\fscy100} sixty
+Dialogue: 0,0:00:35.68,0:00:36.00,Cap,,0,0,0,,bigger teams yet {\c&H000B9EF5\fscx106\fscy106}sixty{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:36.04,0:00:36.38,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}percent{\c&H00F8FAFC\fscx100\fscy100} plan to upskill
+Dialogue: 0,0:00:36.38,0:00:36.72,Cap,,0,0,0,,percent {\c&H000B9EF5\fscx106\fscy106}plan{\c&H00F8FAFC\fscx100\fscy100} to upskill
+Dialogue: 0,0:00:36.72,0:00:36.83,Cap,,0,0,0,,percent plan {\c&H000B9EF5\fscx106\fscy106}to{\c&H00F8FAFC\fscx100\fscy100} upskill
+Dialogue: 0,0:00:36.83,0:00:37.23,Cap,,0,0,0,,percent plan to {\c&H000B9EF5\fscx106\fscy106}upskill{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:37.30,0:00:37.46,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}or{\c&H00F8FAFC\fscx100\fscy100} redeploy staff
+Dialogue: 0,0:00:37.46,0:00:37.94,Cap,,0,0,0,,or {\c&H000B9EF5\fscx106\fscy106}redeploy{\c&H00F8FAFC\fscx100\fscy100} staff
+Dialogue: 0,0:00:37.94,0:00:38.30,Cap,,0,0,0,,or redeploy {\c&H000B9EF5\fscx106\fscy106}staff{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:38.96,0:00:39.47,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}Companies{\c&H00F8FAFC\fscx100\fscy100} are upgrading
+Dialogue: 0,0:00:39.47,0:00:39.69,Cap,,0,0,0,,Companies {\c&H000B9EF5\fscx106\fscy106}are{\c&H00F8FAFC\fscx100\fscy100} upgrading
+Dialogue: 0,0:00:39.69,0:00:40.14,Cap,,0,0,0,,Companies are {\c&H000B9EF5\fscx106\fscy106}upgrading{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:40.15,0:00:40.43,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}current{\c&H00F8FAFC\fscx100\fscy100} people not just
+Dialogue: 0,0:00:40.43,0:00:40.99,Cap,,0,0,0,,current {\c&H000B9EF5\fscx106\fscy106}people{\c&H00F8FAFC\fscx100\fscy100} not just
+Dialogue: 0,0:00:40.99,0:00:41.27,Cap,,0,0,0,,current people {\c&H000B9EF5\fscx106\fscy106}not{\c&H00F8FAFC\fscx100\fscy100} just
+Dialogue: 0,0:00:41.27,0:00:41.57,Cap,,0,0,0,,current people not {\c&H000B9EF5\fscx106\fscy106}just{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:41.57,0:00:41.88,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}hiring{\c&H00F8FAFC\fscx100\fscy100} fresh So build
+Dialogue: 0,0:00:41.88,0:00:43.34,Cap,,0,0,0,,hiring {\c&H000B9EF5\fscx106\fscy106}fresh{\c&H00F8FAFC\fscx100\fscy100} So build
+Dialogue: 0,0:00:43.34,0:00:43.54,Cap,,0,0,0,,hiring fresh {\c&H000B9EF5\fscx106\fscy106}So{\c&H00F8FAFC\fscx100\fscy100} build
+Dialogue: 0,0:00:43.54,0:00:43.80,Cap,,0,0,0,,hiring fresh So {\c&H000B9EF5\fscx106\fscy106}build{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:43.86,0:00:44.25,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}India's{\c&H00F8FAFC\fscx100\fscy100} three-part stack
+Dialogue: 0,0:00:44.25,0:00:44.71,Cap,,0,0,0,,India's {\c&H000B9EF5\fscx106\fscy106}three-part{\c&H00F8FAFC\fscx100\fscy100} stack
+Dialogue: 0,0:00:44.71,0:00:45.02,Cap,,0,0,0,,India's three-part {\c&H000B9EF5\fscx106\fscy106}stack{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:45.02,0:00:45.94,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}now{\c&H00F8FAFC\fscx100\fscy100} One AI literacy
+Dialogue: 0,0:00:45.94,0:00:46.38,Cap,,0,0,0,,now {\c&H000B9EF5\fscx106\fscy106}One{\c&H00F8FAFC\fscx100\fscy100} AI literacy
+Dialogue: 0,0:00:46.38,0:00:46.67,Cap,,0,0,0,,now One {\c&H000B9EF5\fscx106\fscy106}AI{\c&H00F8FAFC\fscx100\fscy100} literacy
+Dialogue: 0,0:00:46.67,0:00:47.18,Cap,,0,0,0,,now One AI {\c&H000B9EF5\fscx106\fscy106}literacy{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:47.38,0:00:47.89,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}seventy-two{\c&H00F8FAFC\fscx100\fscy100} percent call
+Dialogue: 0,0:00:47.89,0:00:48.26,Cap,,0,0,0,,seventy-two {\c&H000B9EF5\fscx106\fscy106}percent{\c&H00F8FAFC\fscx100\fscy100} call
+Dialogue: 0,0:00:48.26,0:00:48.53,Cap,,0,0,0,,seventy-two percent {\c&H000B9EF5\fscx106\fscy106}call{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:48.53,0:00:48.64,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}it{\c&H00F8FAFC\fscx100\fscy100} core today Two
+Dialogue: 0,0:00:48.64,0:00:48.88,Cap,,0,0,0,,it {\c&H000B9EF5\fscx106\fscy106}core{\c&H00F8FAFC\fscx100\fscy100} today Two
+Dialogue: 0,0:00:48.88,0:00:49.86,Cap,,0,0,0,,it core {\c&H000B9EF5\fscx106\fscy106}today{\c&H00F8FAFC\fscx100\fscy100} Two
+Dialogue: 0,0:00:49.86,0:00:50.04,Cap,,0,0,0,,it core today {\c&H000B9EF5\fscx106\fscy106}Two{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:50.14,0:00:50.81,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}automation{\c&H00F8FAFC\fscx100\fscy100} data and
+Dialogue: 0,0:00:50.81,0:00:51.41,Cap,,0,0,0,,automation {\c&H000B9EF5\fscx106\fscy106}data{\c&H00F8FAFC\fscx100\fscy100} and
+Dialogue: 0,0:00:51.41,0:00:51.59,Cap,,0,0,0,,automation data {\c&H000B9EF5\fscx106\fscy106}and{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:51.56,0:00:53.09,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}cybersecurity{\c&H00F8FAFC\fscx100\fscy100} Three
+Dialogue: 0,0:00:53.09,0:00:53.34,Cap,,0,0,0,,cybersecurity {\c&H000B9EF5\fscx106\fscy106}Three{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:53.47,0:00:54.01,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}agility{\c&H00F8FAFC\fscx100\fscy100} and resilience
+Dialogue: 0,0:00:54.01,0:00:54.25,Cap,,0,0,0,,agility {\c&H000B9EF5\fscx106\fscy106}and{\c&H00F8FAFC\fscx100\fscy100} resilience
+Dialogue: 0,0:00:54.25,0:00:54.79,Cap,,0,0,0,,agility and {\c&H000B9EF5\fscx106\fscy106}resilience{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:55.02,0:00:55.58,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}sixty-nine{\c&H00F8FAFC\fscx100\fscy100} percent
+Dialogue: 0,0:00:55.58,0:00:55.96,Cap,,0,0,0,,sixty-nine {\c&H000B9EF5\fscx106\fscy106}percent{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:56.02,0:00:56.40,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}demand{\c&H00F8FAFC\fscx100\fscy100} it versus
+Dialogue: 0,0:00:56.40,0:00:56.80,Cap,,0,0,0,,demand {\c&H000B9EF5\fscx106\fscy106}it{\c&H00F8FAFC\fscx100\fscy100} versus
+Dialogue: 0,0:00:56.80,0:00:57.24,Cap,,0,0,0,,demand it {\c&H000B9EF5\fscx106\fscy106}versus{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:57.25,0:00:57.77,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}forty-six{\c&H00F8FAFC\fscx100\fscy100} globally
+Dialogue: 0,0:00:57.77,0:00:58.19,Cap,,0,0,0,,forty-six {\c&H000B9EF5\fscx106\fscy106}globally{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:59.31,0:00:59.73,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}Thirteen{\c&H00F8FAFC\fscx100\fscy100} percent risk
+Dialogue: 0,0:00:59.73,0:01:00.19,Cap,,0,0,0,,Thirteen {\c&H000B9EF5\fscx106\fscy106}percent{\c&H00F8FAFC\fscx100\fscy100} risk
+Dialogue: 0,0:01:00.19,0:01:00.48,Cap,,0,0,0,,Thirteen percent {\c&H000B9EF5\fscx106\fscy106}risk{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:01:00.53,0:01:00.88,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}missing{\c&H00F8FAFC\fscx100\fscy100} training don't
+Dialogue: 0,0:01:00.88,0:01:01.41,Cap,,0,0,0,,missing {\c&H000B9EF5\fscx106\fscy106}training{\c&H00F8FAFC\fscx100\fscy100} don't
+Dialogue: 0,0:01:01.41,0:01:01.71,Cap,,0,0,0,,missing training {\c&H000B9EF5\fscx106\fscy106}don't{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:01:01.71,0:01:01.87,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}be{\c&H00F8FAFC\fscx100\fscy100} one Save this
+Dialogue: 0,0:01:01.87,0:01:02.83,Cap,,0,0,0,,be {\c&H000B9EF5\fscx106\fscy106}one{\c&H00F8FAFC\fscx100\fscy100} Save this
+Dialogue: 0,0:01:02.83,0:01:03.12,Cap,,0,0,0,,be one {\c&H000B9EF5\fscx106\fscy106}Save{\c&H00F8FAFC\fscx100\fscy100} this
+Dialogue: 0,0:01:03.12,0:01:03.36,Cap,,0,0,0,,be one Save {\c&H000B9EF5\fscx106\fscy106}this{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:01:03.36,0:01:03.57,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}for{\c&H00F8FAFC\fscx100\fscy100} twenty-twenty-seven
+Dialogue: 0,0:01:03.57,0:01:04.48,Cap,,0,0,0,,for {\c&H000B9EF5\fscx106\fscy106}twenty-twenty-seven{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:01:04.75,0:01:04.91,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}and{\c&H00F8FAFC\fscx100\fscy100} follow for Episode
+Dialogue: 0,0:01:04.91,0:01:05.23,Cap,,0,0,0,,and {\c&H000B9EF5\fscx106\fscy106}follow{\c&H00F8FAFC\fscx100\fscy100} for Episode
+Dialogue: 0,0:01:05.23,0:01:05.52,Cap,,0,0,0,,and follow {\c&H000B9EF5\fscx106\fscy106}for{\c&H00F8FAFC\fscx100\fscy100} Episode
+Dialogue: 0,0:01:05.52,0:01:05.92,Cap,,0,0,0,,and follow for {\c&H000B9EF5\fscx106\fscy106}Episode{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:01:05.97,0:01:06.26,Cap,,0,0,0,,{\c&H000B9EF5\fscx106\fscy106}Three{\c&H00F8FAFC\fscx100\fscy100}
