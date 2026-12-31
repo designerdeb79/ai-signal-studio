@@ -1,0 +1,316 @@
+{
+  "brand": "AI SIGNAL STUDIO",
+  "episode_number": "02",
+  "variants": [
+    {
+      "id": "global",
+      "badge": "GLOBAL",
+      "accent": "cyan",
+      "tts_voice": "en-US-AndrewNeural",
+      "tts_rate": "+4%",
+      "cover": {
+        "backdrop": "assets/backdrops/scene_01_hook.jpg",
+        "hero_metric": "93%",
+        "title": "AI HIRING ISN'T\nFOR \"AI ENGINEERS\"",
+        "subtitle": "The 2027 Skill Stack Behind +62% Pay",
+        "pill": "2027 CAREER PLAYBOOK"
+      },
+      "scenes": [
+        {
+          "id": "hook",
+          "layout": "hero_strike",
+          "backdrop": "assets/backdrops/scene_01_hook.jpg",
+          "kicker": "2027 CAREER RESET",
+          "eyebrow": "STOP CHASING",
+          "strike_text": "\"AI ENGINEER\"\nJOB TITLES",
+          "sub_headline": "Learn the skill stack that actually pays.",
+          "badge": "EP 02 · CAREER & UPSKILLING",
+          "vo": "Stop trying to become an \"AI engineer\" in 2027."
+        },
+        {
+          "id": "reality",
+          "layout": "split_compare",
+          "backdrop": "assets/backdrops/scene_02_reality.jpg",
+          "title": "Where AI Hiring\nActually Lives",
+          "items": [
+            {
+              "stat": "0.3%",
+              "label": "Pure AI Job Titles",
+              "detail": "Just 7% of all AI adoption in Q1 2026 postings.",
+              "pct": 0.04,
+              "color": "coral",
+              "highlight": false
+            },
+            {
+              "stat": "93%",
+              "label": "Existing Roles\nAdding AI",
+              "detail": "Marketing, dev, finance, ops & design roles.",
+              "pct": 0.93,
+              "color": "cyan",
+              "highlight": true
+            }
+          ],
+          "callout": "Don't switch careers. Upgrade yours.",
+          "source": "SOURCE: LIGHTCAST · AUG 2026",
+          "vo": "Here's why. Pure AI job titles make up less than one percent of postings. Ninety-three percent of AI adoption is happening inside existing jobs adding AI skills."
+        },
+        {
+          "id": "proof",
+          "layout": "bar_compare",
+          "backdrop": "assets/backdrops/scene_03_proof.jpg",
+          "title": "The AI Paycheck Gap\nIs Exploding",
+          "hero_stat": {
+            "value": "+62%",
+            "label": "Average AI Wage\nPremium",
+            "sub": "Up from 57% last year",
+            "color": "emerald"
+          },
+          "chart_label": "Job Posting Growth Rate (PwC 2026)",
+          "bars": [
+            {
+              "label": "Jobs Needing AI Skills",
+              "value_text": "+69%",
+              "pct": 0.92,
+              "color": "cyan"
+            },
+            {
+              "label": "Overall Job Market",
+              "value_text": "+9%",
+              "pct": 0.14,
+              "color": "dim"
+            }
+          ],
+          "source": "SOURCE: PwC GLOBAL AI JOBS BAROMETER · 1B+ ADS",
+          "vo": "And the paycheck gap is exploding. According to PwC, jobs needing AI skills grew nearly eight times faster than the market—and pay a sixty-two percent average wage premium."
+        },
+        {
+          "id": "shift",
+          "layout": "dual_panel",
+          "backdrop": "assets/backdrops/scene_04_shift.jpg",
+          "title": "The Bar Just Moved\nTwice as Fast",
+          "panels": [
+            {
+              "tag": "Entry-Level Shift · US",
+              "headline": "7× SENIOR\nHUMAN SKILLS",
+              "sub": "AI-exposed junior roles demand judgment & leadership (+35% growth vs -10%).",
+              "color": "amber"
+            },
+            {
+              "tag": "Prompting Signal",
+              "headline": "\"CHATGPT\" ADS\nDROPPED ↓",
+              "sub": "Basic chatbot mentions fell YoY while agentic AI jumped >280%.",
+              "color": "coral"
+            }
+          ],
+          "source": "SOURCE: PwC (JUN 2026) · LIGHTCAST (AUG 2026)",
+          "vo": "Even entry-level roles changed. AI-exposed junior jobs are seven times more likely to demand senior human skills like judgment and leadership. Meanwhile, postings mentioning basic \"ChatGPT\" actually dropped."
+        },
+        {
+          "id": "stack",
+          "layout": "skill_stack",
+          "backdrop": "assets/backdrops/scene_05_stack.jpg",
+          "kicker": "THE PLAYBOOK",
+          "title": "2027 Skill Stack",
+          "items": [
+            {
+              "title": "AI Literacy",
+              "desc": "Evaluate outputs, limits & reliability.",
+              "metric": "#1 CORE",
+              "color": "cyan"
+            },
+            {
+              "title": "Agentic Workflows",
+              "desc": "Automate real tasks in your current role.",
+              "metric": "+280% YoY",
+              "color": "violet"
+            },
+            {
+              "title": "Human Judgment",
+              "desc": "7 of top 10 core skills aren't technical.",
+              "metric": "7 / 10",
+              "color": "emerald"
+            }
+          ],
+          "source": "SOURCE: WEF FUTURE OF JOBS 2027 · LIGHTCAST",
+          "vo": "So build this three-part stack instead. One: AI literacy, now employers' number-one skill. Two: workflow automation—agentic AI demand jumped over two-eighty percent. Three: human judgment, because seven of the top ten skills aren't technical."
+        },
+        {
+          "id": "cta",
+          "layout": "cta_card",
+          "backdrop": "assets/backdrops/scene_06_cta.jpg",
+          "kicker": "AI SIGNAL STUDIO · EP 02",
+          "headline": "UPGRADE\nYOUR ROLE",
+          "checklist": [
+            "AI Literacy (#1 core skill)",
+            "Agentic workflow automation",
+            "Human judgment & ownership"
+          ],
+          "primary_cta": "SAVE FOR 2027",
+          "secondary_cta": "Follow for Episode 03 →",
+          "vo": "Don't switch careers. Upgrade yours—save this checklist for twenty-twenty-seven, and follow for Episode Three."
+        }
+      ]
+    },
+    {
+      "id": "india",
+      "badge": "INDIA EDITION",
+      "accent": "amber",
+      "tts_voice": "en-IN-NeerjaExpressiveNeural",
+      "tts_rate": "+28%",
+      "cover": {
+        "backdrop": "assets/backdrops/scene_01_hook.jpg",
+        "hero_metric": "82%",
+        "title": "INDIA'S AI SHIFT\nIS 22 PTS FASTER",
+        "subtitle": "Real WEF 2027 Numbers + Skill Stack",
+        "pill": "INDIA · 2027 PLAYBOOK"
+      },
+      "scenes": [
+        {
+          "id": "hook",
+          "layout": "hero_strike",
+          "backdrop": "assets/backdrops/scene_01_hook.jpg",
+          "kicker": "WEF 2027 · INDIA PROFILE",
+          "eyebrow": "DON'T PANIC OVER",
+          "strike_text": "28% \"JOBS LOST\"\nHEADLINES",
+          "sub_headline": "That's churn — new + shifted roles.",
+          "badge": "EP 02 · INDIA EDITION",
+          "vo": "Stop panicking over India's twenty-eight percent AI jobs headline."
+        },
+        {
+          "id": "reality",
+          "layout": "split_compare",
+          "backdrop": "assets/backdrops/scene_02_reality.jpg",
+          "title": "India vs. Global\nAI Speed",
+          "items": [
+            {
+              "stat": "82%",
+              "label": "India Employers\nDriven by AI",
+              "detail": "Generative & agentic AI transforming business.",
+              "pct": 0.82,
+              "color": "amber",
+              "highlight": true
+            },
+            {
+              "stat": "60%",
+              "label": "Global Average\n(WEF 2027)",
+              "detail": "India is +22 pts ahead; 28% churn vs 23%.",
+              "pct": 0.60,
+              "color": "cyan",
+              "highlight": false
+            }
+          ],
+          "callout": "28% = Created + Shifted (not losses)",
+          "source": "SOURCE: WEF 2027 INDIA PROFILE · CII PARTNER",
+          "vo": "Here's what the new WEF report actually says. Eighty-two percent of Indian employers say AI is transforming business—twenty-two points above the global average. And twenty-eight percent means churn, not pure losses."
+        },
+        {
+          "id": "proof",
+          "layout": "bar_compare",
+          "backdrop": "assets/backdrops/scene_03_proof.jpg",
+          "title": "Net Role Shifts\nin India (to 2032)",
+          "chart_label": "Projected % Change vs Current Role Size",
+          "bars": [
+            {
+              "label": "AI & ML Specialists",
+              "value_text": "+60%",
+              "pct": 0.96,
+              "color": "emerald"
+            },
+            {
+              "label": "Sales & Relationship Mgrs",
+              "value_text": "+15%",
+              "pct": 0.34,
+              "color": "cyan"
+            },
+            {
+              "label": "HR Professionals",
+              "value_text": "+8%",
+              "pct": 0.22,
+              "color": "violet"
+            },
+            {
+              "label": "Administrative Assistants",
+              "value_text": "-25%",
+              "pct": 0.44,
+              "color": "amber"
+            },
+            {
+              "label": "Data Entry Clerks",
+              "value_text": "-35%",
+              "pct": 0.60,
+              "color": "coral"
+            }
+          ],
+          "source": "SOURCE: WEF 2027 · LARGE FORMAL EMPLOYERS",
+          "vo": "Yes, routine roles shrink—data entry drops thirty-five percent. But AI and ML roles jump sixty percent, sales rises fifteen, and HR grows eight."
+        },
+        {
+          "id": "shift",
+          "layout": "dual_panel",
+          "backdrop": "assets/backdrops/scene_04_shift.jpg",
+          "title": "The Real Twist\nfor India Inc.",
+          "panels": [
+            {
+              "tag": "Headcount Outlook",
+              "headline": "45% EXPECT\nBIGGER TEAMS",
+              "sub": "Lower than 49% globally — firms focus on transforming existing roles.",
+              "color": "cyan"
+            },
+            {
+              "tag": "Upskilling Plan to 2032",
+              "headline": "60% UPSKILL\nOR REDEPLOY",
+              "sub": "38% upskilled in current role + 22% redeployed internally.",
+              "color": "emerald"
+            }
+          ],
+          "source": "SOURCE: WEF FUTURE OF JOBS 2027 (PP. 153–154)",
+          "vo": "Here's the real twist. Only forty-five percent of Indian employers expect bigger teams—yet sixty percent plan to upskill or redeploy staff. Companies are upgrading current people, not just hiring fresh."
+        },
+        {
+          "id": "stack",
+          "layout": "skill_stack",
+          "backdrop": "assets/backdrops/scene_05_stack.jpg",
+          "kicker": "INDIA 2027 PLAYBOOK",
+          "title": "3-Part Skill Stack",
+          "items": [
+            {
+              "title": "AI Literacy",
+              "desc": "#1 core skill in India today (vs 53% global).",
+              "metric": "72%",
+              "color": "amber"
+            },
+            {
+              "title": "Auto, Data & Cyber",
+              "desc": "Top rising technical trio after AI literacy.",
+              "metric": "TOP 3",
+              "color": "cyan"
+            },
+            {
+              "title": "Agility & Resilience",
+              "desc": "Core skill in India today (vs 46% global).",
+              "metric": "69%",
+              "color": "emerald"
+            }
+          ],
+          "source": "SOURCE: WEF FUTURE OF JOBS 2027 · INDIA",
+          "vo": "So build India's three-part stack now. One: AI literacy—seventy-two percent call it core today. Two: automation, data, and cybersecurity. Three: agility and resilience—sixty-nine percent demand it, versus forty-six globally."
+        },
+        {
+          "id": "cta",
+          "layout": "cta_card",
+          "backdrop": "assets/backdrops/scene_06_cta.jpg",
+          "kicker": "DON'T BE THE 13%",
+          "headline": "13% RISK\nNO TRAINING",
+          "checklist": [
+            "AI Literacy (72% core today)",
+            "Automation, data & cyber",
+            "Agility & resilience (69%)"
+          ],
+          "primary_cta": "SAVE FOR 2027",
+          "secondary_cta": "Follow for Episode 03 →",
+          "vo": "Thirteen percent risk missing training—don't be one. Save this for twenty-twenty-seven, and follow for Episode Three."
+        }
+      ]
+    }
+  ]
+}

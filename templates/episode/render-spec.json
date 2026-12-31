@@ -1,0 +1,48 @@
+{
+  "brand": "AI SIGNAL STUDIO",
+  "episode_number": "XX",
+  "variants": [
+    {
+      "id": "global",
+      "badge": "GLOBAL",
+      "accent": "cyan",
+      "tts_voice": "en-US-AndrewNeural",
+      "tts_rate": "+4%",
+      "cover": {
+        "backdrop": "assets/backdrops/scene_01_hook.jpg",
+        "hero_metric": "99%",
+        "title": "REPLACE WITH\nEPISODE TITLE",
+        "subtitle": "Short supporting subtitle",
+        "pill": "AI SIGNAL STUDIO"
+      },
+      "scenes": [
+        {
+          "id": "hook",
+          "layout": "hero_strike",
+          "backdrop": "assets/backdrops/scene_01_hook.jpg",
+          "kicker": "MYTH BUST",
+          "eyebrow": "STOP DOING THIS",
+          "strike_text": "OLD ADVICE",
+          "sub_headline": "New signal goes here.",
+          "badge": "EPISODE XX",
+          "vo": "Hook spoken line goes here."
+        },
+        {
+          "id": "cta",
+          "layout": "cta_card",
+          "backdrop": "assets/backdrops/scene_06_cta.jpg",
+          "kicker": "NEXT STEP",
+          "headline": "ACTIONABLE\nTAKEAWAY",
+          "checklist": [
+            "Point one",
+            "Point two",
+            "Point three"
+          ],
+          "primary_cta": "SAVE THIS CHECKLIST",
+          "secondary_cta": "Follow for the next episode",
+          "vo": "Save this checklist and follow for the next episode."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "episode_number": "XX",
+  "slug": "ep-xx-short-slug",
+  "title": "Working Episode Title",
+  "pillar": "ai-updates | open-source-tools | ai-career-upskilling",
+  "status": "research",
+  "created_date": "YYYY-MM-DD",
+  "target_format": {
+    "aspect_ratio": "9:16",
+    "duration_seconds": 60,
+    "target_word_count": "145-155",
+    "platforms": [
+      "youtube-shorts",
+      "instagram-reels",
+      "facebook-reels"
+    ]
+  },
+  "audience": "Primary viewer persona",
+  "core_takeaway": "One-sentence thesis the viewer remembers after scrolling away",
+  "selected_hook_id": "H1",
+  "sources": [
+    {
+      "name": "Source Name",
+      "publisher": "Publisher",
+      "published_date": "YYYY-MM-DD",
+      "url": "https://example.com"
+    }
+  ]
+}

@@ -26,6 +26,7 @@ topics-brief.md
 *.webm
 *.avi
 !style-reference/*.mp4
+episodes/*/output/*/_build/
 
 # HyperFrames Build & Preview Caches
 .hyperframes/

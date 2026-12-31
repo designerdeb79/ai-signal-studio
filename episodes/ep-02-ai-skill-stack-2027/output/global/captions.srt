@@ -1,0 +1,167 @@
+1
+00:00:00,200 --> 00:00:01,089
+Stop trying to become
+
+2
+00:00:01,101 --> 00:00:03,181
+an AI engineer in 2027
+
+3
+00:00:03,932 --> 00:00:05,408
+Here's why Pure AI
+
+4
+00:00:05,420 --> 00:00:06,454
+job titles make up
+
+5
+00:00:06,466 --> 00:00:07,368
+less than one percent
+
+6
+00:00:07,380 --> 00:00:08,942
+of postings Ninety-three
+
+7
+00:00:08,954 --> 00:00:10,252
+percent of AI adoption
+
+8
+00:00:10,264 --> 00:00:11,202
+is happening inside
+
+9
+00:00:11,214 --> 00:00:12,632
+existing jobs adding AI
+
+10
+00:00:12,644 --> 00:00:14,709
+skills And the paycheck
+
+11
+00:00:14,721 --> 00:00:15,659
+gap is exploding
+
+12
+00:00:16,005 --> 00:00:18,013
+According to PwC jobs
+
+13
+00:00:18,025 --> 00:00:19,226
+needing AI skills grew
+
+14
+00:00:19,239 --> 00:00:20,224
+nearly eight times
+
+15
+00:00:20,236 --> 00:00:21,246
+faster than the market
+
+16
+00:00:21,654 --> 00:00:22,604
+and pay a sixty-two
+
+17
+00:00:22,616 --> 00:00:23,614
+percent average wage
+
+18
+00:00:23,626 --> 00:00:25,617
+premium Even entry-level
+
+19
+00:00:25,629 --> 00:00:27,574
+roles changed AI-exposed
+
+20
+00:00:27,586 --> 00:00:28,776
+junior jobs are seven
+
+21
+00:00:28,788 --> 00:00:29,786
+times more likely to
+
+22
+00:00:29,798 --> 00:00:30,808
+demand senior human
+
+23
+00:00:30,820 --> 00:00:31,949
+skills like judgment and
+
+24
+00:00:31,961 --> 00:00:33,488
+leadership Meanwhile
+
+25
+00:00:33,728 --> 00:00:34,726
+postings mentioning
+
+26
+00:00:34,750 --> 00:00:36,937
+basic ChatGPT actually
+
+27
+00:00:36,950 --> 00:00:38,817
+dropped So build this
+
+28
+00:00:38,829 --> 00:00:40,187
+three-part stack instead
+
+29
+00:00:40,534 --> 00:00:42,445
+One AI literacy now
+
+30
+00:00:42,457 --> 00:00:43,394
+employers' number-one
+
+31
+00:00:43,406 --> 00:00:45,197
+skill Two workflow
+
+32
+00:00:45,209 --> 00:00:46,531
+automation agentic AI
+
+33
+00:00:46,543 --> 00:00:47,301
+demand jumped over
+
+34
+00:00:47,313 --> 00:00:48,947
+two-eighty percent Three
+
+35
+00:00:49,320 --> 00:00:50,606
+human judgment because
+
+36
+00:00:50,618 --> 00:00:51,375
+seven of the top
+
+37
+00:00:51,387 --> 00:00:52,193
+ten skills aren't
+
+38
+00:00:52,205 --> 00:00:53,985
+technical Don't switch
+
+39
+00:00:53,997 --> 00:00:55,630
+careers Upgrade yours
+
+40
+00:00:55,918 --> 00:00:56,964
+save this checklist for
+
+41
+00:00:56,976 --> 00:00:58,262
+twenty-twenty-seven and
+
+42
+00:00:58,274 --> 00:00:59,704
+follow for Episode Three

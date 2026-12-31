@@ -1,0 +1,67 @@
+{
+  "episode_number": "02",
+  "slug": "ep-02-ai-skill-stack-2027",
+  "title": "Stop Chasing 'AI Jobs.' Build the Skill Stack That Pays.",
+  "pillar": "ai-career-upskilling",
+  "status": "rendered",
+  "created_date": "2026-12-31",
+  "target_format": {
+    "aspect_ratio": "9:16",
+    "duration_seconds": 60,
+    "target_word_count": "145-155",
+    "platforms": [
+      "youtube-shorts",
+      "instagram-reels",
+      "facebook-reels"
+    ]
+  },
+  "audience": "Early-to-mid-career professionals, developers, marketers, analysts, and students planning their 2027 upskilling",
+  "core_takeaway": "93% of AI hiring happens inside existing roles—not pure 'AI Engineer' titles—so pairing AI literacy, workflow automation, and human judgment beats chasing job titles.",
+  "selected_hook_id": "H1",
+  "variants": [
+    {
+      "id": "global",
+      "script": "script.md",
+      "selected_hook_id": "H1"
+    },
+    {
+      "id": "india",
+      "script": "script-india.md",
+      "selected_hook_id": "H1-IN"
+    }
+  ],
+  "captions_file": "captions.md",
+  "render_spec": "render-spec.json",
+  "sources": [
+    {
+      "name": "The Future of Jobs Report 2027",
+      "publisher": "World Economic Forum",
+      "published_date": "2026-12-03",
+      "url": "https://www.weforum.org/publications/the-future-of-jobs-report-2027"
+    },
+    {
+      "name": "2026 Global AI Jobs Barometer",
+      "publisher": "PwC",
+      "published_date": "2026-06-15",
+      "url": "https://www.pwc.com/gx/en/news-room/press-releases/2026/pwc-2026-ai-jobs-barometer.html"
+    },
+    {
+      "name": "Tracking the Agentic AI Explosion in Jobs",
+      "publisher": "Lightcast",
+      "published_date": "2026-08-07",
+      "url": "https://lightcast.io/resources/blog/tracking-the-agentic-ai-explosion-in-jobs"
+    },
+    {
+      "name": "In-Demand Skills 2026",
+      "publisher": "Upwork",
+      "published_date": "2026-02-04",
+      "url": "https://investors.upwork.com/news-releases/news-release-details/upworks-demand-skills-2026-demand-top-ai-skills-more-doubles-ai"
+    },
+    {
+      "name": "WEF Future of Jobs 2027 India Findings (PDF pp. 153-154)",
+      "publisher": "Masai School",
+      "published_date": "2026-12-19",
+      "url": "https://www.masaischool.com/blog/wef-future-of-jobs-2027-india-findings/"
+    }
+  ]
+}
