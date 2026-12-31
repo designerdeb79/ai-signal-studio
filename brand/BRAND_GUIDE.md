@@ -23,6 +23,6 @@
 4. **Vertical Timeline Rail (`reference-03` style):** Left-side glowing progress spine, step pills, hub-and-spoke diagrams, zoomed-out checklist recap.
 
 ## Audio & Caption Standard
-- **Voiceover:** Automated neural TTS via `scripts/generate_voiceover.py` (`edge-tts`, default `en-US-GuyNeural` at `+6%` rate) outputting MP3 + word-boundary JSON timings.
+- **Voiceover:** Automated neural TTS via `scripts/generate_voiceover.py` (`edge-tts`, default `en-IN-PrabhatNeural` at `+14%` rate) outputting MP3 + word-boundary JSON timings.
 - **UI SFX:** Synthesized crisp WAVs in `assets/sfx/` (`pop.wav`, `tick.wav`, `whoosh.wav`, `chime.wav`).
 - **Safe Zones (`1080×1920`):** Keep primary text and cards within `top: 150px .. 1480px`, `left/right >= 72px` so YouTube/IG/FB UI overlays never cover content.

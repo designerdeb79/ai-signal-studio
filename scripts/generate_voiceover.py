@@ -14,8 +14,8 @@ from pathlib import Path
 
 import edge_tts
 
-DEFAULT_VOICE = "en-US-GuyNeural"
-DEFAULT_RATE = "+6%"
+DEFAULT_VOICE = "en-IN-PrabhatNeural"
+DEFAULT_RATE = "+14%"
 
 
 async def synthesize(
