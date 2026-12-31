@@ -1,0 +1,84 @@
+name: Render Episode
+
+on:
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: "Episode folder name (e.g. ep01, ep02)"
+        required: true
+        default: "ep01"
+        type: string
+      regenerate_voiceover:
+        description: "Regenerate voiceover & captions from script.txt before rendering"
+        required: false
+        default: false
+        type: boolean
+      quality:
+        description: "HyperFrames render quality"
+        required: true
+        default: "looks"
+        type: choice
+        options:
+          - looks
+          - draft
+          - delivery
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Validate episode folder
+        run: |
+          if [ ! -f "${{ inputs.episode }}/index.html" ]; then
+            echo "Error: ${{ inputs.episode }}/index.html not found."
+            exit 1
+          fi
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Setup Python (for optional voiceover)
+        if: ${{ inputs.regenerate_voiceover }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install edge-tts
+        if: ${{ inputs.regenerate_voiceover }}
+        run: pip install --no-cache-dir edge-tts
+
+      - name: Regenerate voiceover and captions
+        if: ${{ inputs.regenerate_voiceover }}
+        run: |
+          python scripts/generate_voiceover.py \
+            --script-file "${{ inputs.episode }}/script.txt" \
+            --out "${{ inputs.episode }}/assets/audio/${{ inputs.episode }}-voice.mp3"
+          python scripts/build_captions.py \
+            --timings "${{ inputs.episode }}/assets/audio/${{ inputs.episode }}-voice.timings.json" \
+            --out "${{ inputs.episode }}/compositions/captions.html"
+
+      - name: Install FFmpeg and HyperFrames
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+          npm install -g hyperframes@0.10.60
+          hyperframes telemetry disable || true
+
+      - name: Check and render episode
+        working-directory: ${{ inputs.episode }}
+        run: |
+          mkdir -p ../export
+          hyperframes check
+          hyperframes render --no-browser-gpu --quality "${{ inputs.quality }}" --output "../export/${{ inputs.episode }}.mp4"
+
+      - name: Upload rendered MP4 artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ inputs.episode }}-mp4
+          path: export/${{ inputs.episode }}.mp4
+          retention-days: 14
