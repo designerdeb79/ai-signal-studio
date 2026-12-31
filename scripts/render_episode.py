@@ -23,6 +23,7 @@ import shutil
 import struct
 import subprocess
 import sys
+import time
 import wave
 from pathlib import Path
 from typing import Any
@@ -60,25 +61,36 @@ FONT_CANDIDATES = {
         "/usr/share/fonts/opentype/inter/InterDisplay-Black.otf",
         "/usr/share/fonts/opentype/inter/Inter-Black.otf",
         "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
+        "C:/Windows/Fonts/seguibl.ttf",
+        "C:/Windows/Fonts/segoeuib.ttf",
+        "C:/Windows/Fonts/arialbd.ttf",
     ],
     "extrabold": [
         "/usr/share/fonts/opentype/inter/InterDisplay-ExtraBold.otf",
         "/usr/share/fonts/opentype/inter/Inter-ExtraBold.otf",
         "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
+        "C:/Windows/Fonts/segoeuib.ttf",
+        "C:/Windows/Fonts/arialbd.ttf",
     ],
     "bold": [
         "/usr/share/fonts/opentype/inter/Inter-Bold.otf",
         "/usr/share/fonts/opentype/inter/InterDisplay-Bold.otf",
         "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
+        "C:/Windows/Fonts/segoeuib.ttf",
+        "C:/Windows/Fonts/arialbd.ttf",
     ],
     "semibold": [
         "/usr/share/fonts/opentype/inter/Inter-SemiBold.otf",
         "/usr/share/fonts/opentype/inter/InterDisplay-SemiBold.otf",
         "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+        "C:/Windows/Fonts/seguisb.ttf",
+        "C:/Windows/Fonts/segoeui.ttf",
     ],
     "medium": [
         "/usr/share/fonts/opentype/inter/Inter-Medium.otf",
         "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+        "C:/Windows/Fonts/segoeui.ttf",
+        "C:/Windows/Fonts/arial.ttf",
     ],
 }
 
@@ -894,34 +906,42 @@ def synthesize_scene_audio(
     used = "edge"
 
     if engine in ("auto", "edge"):
-        try:
-            words = asyncio.run(_edge_tts_scene(text, voice, rate, tmp_audio))
-            if tmp_audio.exists() and tmp_audio.stat().st_size > 1000:
-                subprocess.run(
-                    [
-                        "ffmpeg",
-                        "-y",
-                        "-loglevel",
-                        "error",
-                        "-i",
-                        str(tmp_audio),
-                        "-ar",
-                        str(SAMPLE_RATE),
-                        "-ac",
-                        "2",
-                        "-c:a",
-                        "pcm_s16le",
-                        str(wav_path),
-                    ],
-                    check=True,
-                )
-                tmp_audio.unlink(missing_ok=True)
-            else:
+        last_exc: Exception | None = None
+        for attempt in range(1, 6):
+            try:
+                words = asyncio.run(_edge_tts_scene(text, voice, rate, tmp_audio))
+                if tmp_audio.exists() and tmp_audio.stat().st_size > 1000:
+                    subprocess.run(
+                        [
+                            "ffmpeg",
+                            "-y",
+                            "-loglevel",
+                            "error",
+                            "-i",
+                            str(tmp_audio),
+                            "-ar",
+                            str(SAMPLE_RATE),
+                            "-ac",
+                            "2",
+                            "-c:a",
+                            "pcm_s16le",
+                            str(wav_path),
+                        ],
+                        check=True,
+                    )
+                    tmp_audio.unlink(missing_ok=True)
+                    last_exc = None
+                    time.sleep(1.0)
+                    break
                 raise RuntimeError("empty edge-tts output")
-        except Exception as exc:
+            except Exception as exc:
+                last_exc = exc
+                if attempt < 5:
+                    time.sleep(2.5 * attempt)
+        if last_exc is not None:
             if engine == "edge":
-                raise
-            print(f"  [warn] edge-tts failed ({exc}); falling back to espeak-ng")
+                raise last_exc
+            print(f"  [warn] edge-tts failed ({last_exc}); falling back to espeak-ng")
             used = "espeak"
 
     if used == "espeak" or engine == "espeak":

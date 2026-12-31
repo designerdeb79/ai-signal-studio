@@ -1,0 +1,884 @@
+{
+  "voice": "en-IN-PrabhatNeural",
+  "rate": "+16%",
+  "duration": 73.054,
+  "word_count": 146,
+  "words": [
+    {
+      "word": "Stop",
+      "start": 0.093,
+      "duration": 0.312,
+      "end": 0.405
+    },
+    {
+      "word": "panicking",
+      "start": 0.416,
+      "duration": 0.485,
+      "end": 0.901
+    },
+    {
+      "word": "over",
+      "start": 0.955,
+      "duration": 0.259,
+      "end": 1.214
+    },
+    {
+      "word": "India's",
+      "start": 1.289,
+      "duration": 0.431,
+      "end": 1.72
+    },
+    {
+      "word": "twenty-eight",
+      "start": 1.72,
+      "duration": 0.474,
+      "end": 2.194
+    },
+    {
+      "word": "percent",
+      "start": 2.194,
+      "duration": 0.463,
+      "end": 2.657
+    },
+    {
+      "word": "AI",
+      "start": 2.744,
+      "duration": 0.28,
+      "end": 3.024
+    },
+    {
+      "word": "jobs",
+      "start": 3.024,
+      "duration": 0.377,
+      "end": 3.401
+    },
+    {
+      "word": "headline",
+      "start": 3.401,
+      "duration": 0.528,
+      "end": 3.929
+    },
+    {
+      "word": "Here's",
+      "start": 4.677,
+      "duration": 0.334,
+      "end": 5.011
+    },
+    {
+      "word": "what",
+      "start": 5.075,
+      "duration": 0.28,
+      "end": 5.355
+    },
+    {
+      "word": "the",
+      "start": 5.356,
+      "duration": 0.151,
+      "end": 5.507
+    },
+    {
+      "word": "new",
+      "start": 5.506,
+      "duration": 0.226,
+      "end": 5.732
+    },
+    {
+      "word": "WEF",
+      "start": 5.733,
+      "duration": 0.56,
+      "end": 6.293
+    },
+    {
+      "word": "report",
+      "start": 6.293,
+      "duration": 0.42,
+      "end": 6.713
+    },
+    {
+      "word": "actually",
+      "start": 6.767,
+      "duration": 0.431,
+      "end": 7.198
+    },
+    {
+      "word": "says",
+      "start": 7.198,
+      "duration": 0.388,
+      "end": 7.586
+    },
+    {
+      "word": "Eighty-two",
+      "start": 8.341,
+      "duration": 0.345,
+      "end": 8.686
+    },
+    {
+      "word": "percent",
+      "start": 8.718,
+      "duration": 0.431,
+      "end": 9.149
+    },
+    {
+      "word": "of",
+      "start": 9.203,
+      "duration": 0.194,
+      "end": 9.397
+    },
+    {
+      "word": "Indian",
+      "start": 9.44,
+      "duration": 0.356,
+      "end": 9.796
+    },
+    {
+      "word": "employers",
+      "start": 9.86,
+      "duration": 0.582,
+      "end": 10.442
+    },
+    {
+      "word": "say",
+      "start": 10.582,
+      "duration": 0.237,
+      "end": 10.819
+    },
+    {
+      "word": "AI",
+      "start": 10.905,
+      "duration": 0.453,
+      "end": 11.358
+    },
+    {
+      "word": "is",
+      "start": 11.487,
+      "duration": 0.162,
+      "end": 11.649
+    },
+    {
+      "word": "transforming",
+      "start": 11.67,
+      "duration": 0.722,
+      "end": 12.392
+    },
+    {
+      "word": "business",
+      "start": 12.392,
+      "duration": 0.453,
+      "end": 12.845
+    },
+    {
+      "word": "twenty-two",
+      "start": 13.114,
+      "duration": 0.356,
+      "end": 13.47
+    },
+    {
+      "word": "points",
+      "start": 13.491,
+      "duration": 0.356,
+      "end": 13.847
+    },
+    {
+      "word": "above",
+      "start": 13.89,
+      "duration": 0.312,
+      "end": 14.202
+    },
+    {
+      "word": "the",
+      "start": 14.203,
+      "duration": 0.108,
+      "end": 14.311
+    },
+    {
+      "word": "global",
+      "start": 14.31,
+      "duration": 0.388,
+      "end": 14.698
+    },
+    {
+      "word": "average",
+      "start": 14.741,
+      "duration": 0.431,
+      "end": 15.172
+    },
+    {
+      "word": "And",
+      "start": 15.981,
+      "duration": 0.226,
+      "end": 16.207
+    },
+    {
+      "word": "twenty-eight",
+      "start": 16.261,
+      "duration": 0.517,
+      "end": 16.778
+    },
+    {
+      "word": "percent",
+      "start": 16.789,
+      "duration": 0.431,
+      "end": 17.22
+    },
+    {
+      "word": "means",
+      "start": 17.263,
+      "duration": 0.356,
+      "end": 17.619
+    },
+    {
+      "word": "churn",
+      "start": 17.619,
+      "duration": 0.42,
+      "end": 18.039
+    },
+    {
+      "word": "not",
+      "start": 18.244,
+      "duration": 0.259,
+      "end": 18.503
+    },
+    {
+      "word": "pure",
+      "start": 18.502,
+      "duration": 0.312,
+      "end": 18.814
+    },
+    {
+      "word": "losses",
+      "start": 18.815,
+      "duration": 0.517,
+      "end": 19.332
+    },
+    {
+      "word": "Yes",
+      "start": 20.086,
+      "duration": 0.302,
+      "end": 20.388
+    },
+    {
+      "word": "routine",
+      "start": 20.539,
+      "duration": 0.453,
+      "end": 20.992
+    },
+    {
+      "word": "roles",
+      "start": 20.991,
+      "duration": 0.334,
+      "end": 21.325
+    },
+    {
+      "word": "shrink",
+      "start": 21.325,
+      "duration": 0.399,
+      "end": 21.724
+    },
+    {
+      "word": "Data",
+      "start": 22.511,
+      "duration": 0.345,
+      "end": 22.856
+    },
+    {
+      "word": "entry",
+      "start": 22.931,
+      "duration": 0.323,
+      "end": 23.254
+    },
+    {
+      "word": "drops",
+      "start": 23.254,
+      "duration": 0.377,
+      "end": 23.631
+    },
+    {
+      "word": "thirty-five",
+      "start": 23.653,
+      "duration": 0.571,
+      "end": 24.224
+    },
+    {
+      "word": "percent",
+      "start": 24.224,
+      "duration": 0.485,
+      "end": 24.709
+    },
+    {
+      "word": "But",
+      "start": 25.485,
+      "duration": 0.183,
+      "end": 25.668
+    },
+    {
+      "word": "AI",
+      "start": 25.744,
+      "duration": 0.334,
+      "end": 26.078
+    },
+    {
+      "word": "and",
+      "start": 26.121,
+      "duration": 0.248,
+      "end": 26.369
+    },
+    {
+      "word": "ML",
+      "start": 26.433,
+      "duration": 0.291,
+      "end": 26.724
+    },
+    {
+      "word": "roles",
+      "start": 26.724,
+      "duration": 0.334,
+      "end": 27.058
+    },
+    {
+      "word": "jump",
+      "start": 27.09,
+      "duration": 0.312,
+      "end": 27.402
+    },
+    {
+      "word": "sixty",
+      "start": 27.403,
+      "duration": 0.356,
+      "end": 27.759
+    },
+    {
+      "word": "percent",
+      "start": 27.802,
+      "duration": 0.431,
+      "end": 28.233
+    },
+    {
+      "word": "sales",
+      "start": 28.567,
+      "duration": 0.399,
+      "end": 28.966
+    },
+    {
+      "word": "rises",
+      "start": 29.009,
+      "duration": 0.431,
+      "end": 29.44
+    },
+    {
+      "word": "fifteen",
+      "start": 29.461,
+      "duration": 0.485,
+      "end": 29.946
+    },
+    {
+      "word": "and",
+      "start": 30.162,
+      "duration": 0.194,
+      "end": 30.356
+    },
+    {
+      "word": "HR",
+      "start": 30.431,
+      "duration": 0.388,
+      "end": 30.819
+    },
+    {
+      "word": "grows",
+      "start": 30.819,
+      "duration": 0.323,
+      "end": 31.142
+    },
+    {
+      "word": "eight",
+      "start": 31.218,
+      "duration": 0.259,
+      "end": 31.477
+    },
+    {
+      "word": "Here's",
+      "start": 32.252,
+      "duration": 0.323,
+      "end": 32.575
+    },
+    {
+      "word": "the",
+      "start": 32.575,
+      "duration": 0.129,
+      "end": 32.704
+    },
+    {
+      "word": "real",
+      "start": 32.705,
+      "duration": 0.334,
+      "end": 33.039
+    },
+    {
+      "word": "twist",
+      "start": 33.039,
+      "duration": 0.345,
+      "end": 33.384
+    },
+    {
+      "word": "Only",
+      "start": 34.16,
+      "duration": 0.302,
+      "end": 34.462
+    },
+    {
+      "word": "forty-five",
+      "start": 34.461,
+      "duration": 0.614,
+      "end": 35.075
+    },
+    {
+      "word": "percent",
+      "start": 35.075,
+      "duration": 0.453,
+      "end": 35.528
+    },
+    {
+      "word": "of",
+      "start": 35.593,
+      "duration": 0.194,
+      "end": 35.787
+    },
+    {
+      "word": "Indian",
+      "start": 35.83,
+      "duration": 0.356,
+      "end": 36.186
+    },
+    {
+      "word": "employers",
+      "start": 36.25,
+      "duration": 0.528,
+      "end": 36.778
+    },
+    {
+      "word": "expect",
+      "start": 36.843,
+      "duration": 0.399,
+      "end": 37.242
+    },
+    {
+      "word": "bigger",
+      "start": 37.274,
+      "duration": 0.312,
+      "end": 37.586
+    },
+    {
+      "word": "teams",
+      "start": 37.586,
+      "duration": 0.377,
+      "end": 37.963
+    },
+    {
+      "word": "yet",
+      "start": 38.276,
+      "duration": 0.237,
+      "end": 38.513
+    },
+    {
+      "word": "sixty",
+      "start": 38.513,
+      "duration": 0.366,
+      "end": 38.879
+    },
+    {
+      "word": "percent",
+      "start": 38.922,
+      "duration": 0.377,
+      "end": 39.299
+    },
+    {
+      "word": "plan",
+      "start": 39.3,
+      "duration": 0.366,
+      "end": 39.666
+    },
+    {
+      "word": "to",
+      "start": 39.666,
+      "duration": 0.108,
+      "end": 39.774
+    },
+    {
+      "word": "upskill",
+      "start": 39.795,
+      "duration": 0.442,
+      "end": 40.237
+    },
+    {
+      "word": "or",
+      "start": 40.312,
+      "duration": 0.162,
+      "end": 40.474
+    },
+    {
+      "word": "redeploy",
+      "start": 40.474,
+      "duration": 0.528,
+      "end": 41.002
+    },
+    {
+      "word": "staff",
+      "start": 41.002,
+      "duration": 0.399,
+      "end": 41.401
+    },
+    {
+      "word": "Companies",
+      "start": 42.134,
+      "duration": 0.506,
+      "end": 42.64
+    },
+    {
+      "word": "are",
+      "start": 42.694,
+      "duration": 0.194,
+      "end": 42.888
+    },
+    {
+      "word": "upgrading",
+      "start": 42.942,
+      "duration": 0.496,
+      "end": 43.438
+    },
+    {
+      "word": "current",
+      "start": 43.448,
+      "duration": 0.302,
+      "end": 43.75
+    },
+    {
+      "word": "people",
+      "start": 43.75,
+      "duration": 0.442,
+      "end": 44.192
+    },
+    {
+      "word": "not",
+      "start": 44.375,
+      "duration": 0.291,
+      "end": 44.666
+    },
+    {
+      "word": "just",
+      "start": 44.677,
+      "duration": 0.334,
+      "end": 45.011
+    },
+    {
+      "word": "hiring",
+      "start": 45.011,
+      "duration": 0.345,
+      "end": 45.356
+    },
+    {
+      "word": "fresh",
+      "start": 45.356,
+      "duration": 0.388,
+      "end": 45.744
+    },
+    {
+      "word": "So",
+      "start": 46.519,
+      "duration": 0.194,
+      "end": 46.713
+    },
+    {
+      "word": "build",
+      "start": 46.735,
+      "duration": 0.291,
+      "end": 47.026
+    },
+    {
+      "word": "India's",
+      "start": 47.09,
+      "duration": 0.431,
+      "end": 47.521
+    },
+    {
+      "word": "three-part",
+      "start": 47.522,
+      "duration": 0.506,
+      "end": 48.028
+    },
+    {
+      "word": "stack",
+      "start": 48.028,
+      "duration": 0.345,
+      "end": 48.373
+    },
+    {
+      "word": "now",
+      "start": 48.373,
+      "duration": 0.312,
+      "end": 48.685
+    },
+    {
+      "word": "One",
+      "start": 49.397,
+      "duration": 0.28,
+      "end": 49.677
+    },
+    {
+      "word": "AI",
+      "start": 49.86,
+      "duration": 0.312,
+      "end": 50.172
+    },
+    {
+      "word": "literacy",
+      "start": 50.183,
+      "duration": 0.56,
+      "end": 50.743
+    },
+    {
+      "word": "seventy-two",
+      "start": 51.035,
+      "duration": 0.496,
+      "end": 51.531
+    },
+    {
+      "word": "percent",
+      "start": 51.573,
+      "duration": 0.399,
+      "end": 51.972
+    },
+    {
+      "word": "call",
+      "start": 51.983,
+      "duration": 0.28,
+      "end": 52.263
+    },
+    {
+      "word": "it",
+      "start": 52.263,
+      "duration": 0.119,
+      "end": 52.382
+    },
+    {
+      "word": "core",
+      "start": 52.392,
+      "duration": 0.259,
+      "end": 52.651
+    },
+    {
+      "word": "today",
+      "start": 52.651,
+      "duration": 0.334,
+      "end": 52.985
+    },
+    {
+      "word": "Two",
+      "start": 53.75,
+      "duration": 0.162,
+      "end": 53.912
+    },
+    {
+      "word": "automation",
+      "start": 54.052,
+      "duration": 0.625,
+      "end": 54.677
+    },
+    {
+      "word": "data",
+      "start": 54.795,
+      "duration": 0.42,
+      "end": 55.215
+    },
+    {
+      "word": "and",
+      "start": 55.453,
+      "duration": 0.172,
+      "end": 55.625
+    },
+    {
+      "word": "cybersecurity",
+      "start": 55.625,
+      "duration": 0.927,
+      "end": 56.552
+    },
+    {
+      "word": "Three",
+      "start": 57.306,
+      "duration": 0.28,
+      "end": 57.586
+    },
+    {
+      "word": "agility",
+      "start": 57.726,
+      "duration": 0.55,
+      "end": 58.276
+    },
+    {
+      "word": "and",
+      "start": 58.319,
+      "duration": 0.259,
+      "end": 58.578
+    },
+    {
+      "word": "resilience",
+      "start": 58.578,
+      "duration": 0.603,
+      "end": 59.181
+    },
+    {
+      "word": "sixty-nine",
+      "start": 59.504,
+      "duration": 0.593,
+      "end": 60.097
+    },
+    {
+      "word": "percent",
+      "start": 60.097,
+      "duration": 0.409,
+      "end": 60.506
+    },
+    {
+      "word": "demand",
+      "start": 60.56,
+      "duration": 0.409,
+      "end": 60.969
+    },
+    {
+      "word": "it",
+      "start": 60.97,
+      "duration": 0.162,
+      "end": 61.132
+    },
+    {
+      "word": "versus",
+      "start": 61.39,
+      "duration": 0.474,
+      "end": 61.864
+    },
+    {
+      "word": "forty-six",
+      "start": 61.875,
+      "duration": 0.539,
+      "end": 62.414
+    },
+    {
+      "word": "globally",
+      "start": 62.457,
+      "duration": 0.463,
+      "end": 62.92
+    },
+    {
+      "word": "Thirteen",
+      "start": 63.696,
+      "duration": 0.442,
+      "end": 64.138
+    },
+    {
+      "word": "percent",
+      "start": 64.138,
+      "duration": 0.431,
+      "end": 64.569
+    },
+    {
+      "word": "risk",
+      "start": 64.623,
+      "duration": 0.302,
+      "end": 64.925
+    },
+    {
+      "word": "missing",
+      "start": 64.978,
+      "duration": 0.377,
+      "end": 65.355
+    },
+    {
+      "word": "training",
+      "start": 65.356,
+      "duration": 0.463,
+      "end": 65.819
+    },
+    {
+      "word": "don't",
+      "start": 66.002,
+      "duration": 0.312,
+      "end": 66.314
+    },
+    {
+      "word": "be",
+      "start": 66.315,
+      "duration": 0.183,
+      "end": 66.498
+    },
+    {
+      "word": "one",
+      "start": 66.498,
+      "duration": 0.302,
+      "end": 66.8
+    },
+    {
+      "word": "Save",
+      "start": 67.543,
+      "duration": 0.323,
+      "end": 67.866
+    },
+    {
+      "word": "this",
+      "start": 67.866,
+      "duration": 0.259,
+      "end": 68.125
+    },
+    {
+      "word": "for",
+      "start": 68.125,
+      "duration": 0.226,
+      "end": 68.351
+    },
+    {
+      "word": "twenty-twenty-seven",
+      "start": 68.351,
+      "duration": 1.002,
+      "end": 69.353
+    },
+    {
+      "word": "and",
+      "start": 69.709,
+      "duration": 0.172,
+      "end": 69.881
+    },
+    {
+      "word": "follow",
+      "start": 69.881,
+      "duration": 0.366,
+      "end": 70.247
+    },
+    {
+      "word": "@",
+      "start": 70.302,
+      "duration": 0.237,
+      "end": 70.539
+    },
+    {
+      "word": "theaisignalstudio",
+      "start": 70.55,
+      "duration": 1.024,
+      "end": 71.574
+    },
+    {
+      "word": "for",
+      "start": 71.584,
+      "duration": 0.237,
+      "end": 71.821
+    },
+    {
+      "word": "Episode",
+      "start": 71.897,
+      "duration": 0.431,
+      "end": 72.328
+    },
+    {
+      "word": "Three",
+      "start": 72.381,
+      "duration": 0.323,
+      "end": 72.704
+    }
+  ]
+}
