@@ -1,0 +1,566 @@
+{
+  "voice": "en-IN-PrabhatNeural",
+  "rate": "+14%",
+  "duration": 45.503,
+  "word_count": 93,
+  "words": [
+    {
+      "word": "Want",
+      "start": 0.094,
+      "duration": 0.285,
+      "end": 0.379
+    },
+    {
+      "word": "free",
+      "start": 0.379,
+      "duration": 0.23,
+      "end": 0.609
+    },
+    {
+      "word": "open-source",
+      "start": 0.686,
+      "duration": 0.625,
+      "end": 1.311
+    },
+    {
+      "word": "models",
+      "start": 1.311,
+      "duration": 0.471,
+      "end": 1.782
+    },
+    {
+      "word": "inside",
+      "start": 1.848,
+      "duration": 0.45,
+      "end": 2.298
+    },
+    {
+      "word": "Google",
+      "start": 2.298,
+      "duration": 0.351,
+      "end": 2.649
+    },
+    {
+      "word": "Antigravity",
+      "start": 2.704,
+      "duration": 0.702,
+      "end": 3.406
+    },
+    {
+      "word": "Here's",
+      "start": 4.189,
+      "duration": 0.329,
+      "end": 4.518
+    },
+    {
+      "word": "the",
+      "start": 4.518,
+      "duration": 0.143,
+      "end": 4.661
+    },
+    {
+      "word": "three-step",
+      "start": 4.66,
+      "duration": 0.548,
+      "end": 5.208
+    },
+    {
+      "word": "BYOM",
+      "start": 5.219,
+      "duration": 0.318,
+      "end": 5.537
+    },
+    {
+      "word": "setup",
+      "start": 5.537,
+      "duration": 0.439,
+      "end": 5.976
+    },
+    {
+      "word": "Step",
+      "start": 6.754,
+      "duration": 0.329,
+      "end": 7.083
+    },
+    {
+      "word": "one",
+      "start": 7.083,
+      "duration": 0.318,
+      "end": 7.401
+    },
+    {
+      "word": "connect",
+      "start": 7.577,
+      "duration": 0.351,
+      "end": 7.928
+    },
+    {
+      "word": "a",
+      "start": 7.993,
+      "duration": 0.099,
+      "end": 8.092
+    },
+    {
+      "word": "BYOM",
+      "start": 8.103,
+      "duration": 0.296,
+      "end": 8.399
+    },
+    {
+      "word": "provider",
+      "start": 8.399,
+      "duration": 0.548,
+      "end": 8.947
+    },
+    {
+      "word": "Tools",
+      "start": 9.737,
+      "duration": 0.307,
+      "end": 10.044
+    },
+    {
+      "word": "like",
+      "start": 10.044,
+      "duration": 0.274,
+      "end": 10.318
+    },
+    {
+      "word": "AGY-BYOM",
+      "start": 10.384,
+      "duration": 0.778,
+      "end": 11.162
+    },
+    {
+      "word": "or",
+      "start": 11.217,
+      "duration": 0.186,
+      "end": 11.403
+    },
+    {
+      "word": "an",
+      "start": 11.469,
+      "duration": 0.164,
+      "end": 11.633
+    },
+    {
+      "word": "OpenAI-compatible",
+      "start": 11.711,
+      "duration": 0.976,
+      "end": 12.687
+    },
+    {
+      "word": "bridge",
+      "start": 12.686,
+      "duration": 0.318,
+      "end": 13.004
+    },
+    {
+      "word": "link",
+      "start": 13.037,
+      "duration": 0.241,
+      "end": 13.278
+    },
+    {
+      "word": "external",
+      "start": 13.333,
+      "duration": 0.548,
+      "end": 13.881
+    },
+    {
+      "word": "models",
+      "start": 13.882,
+      "duration": 0.461,
+      "end": 14.343
+    },
+    {
+      "word": "straight",
+      "start": 14.386,
+      "duration": 0.373,
+      "end": 14.759
+    },
+    {
+      "word": "into",
+      "start": 14.814,
+      "duration": 0.252,
+      "end": 15.066
+    },
+    {
+      "word": "your",
+      "start": 15.066,
+      "duration": 0.252,
+      "end": 15.318
+    },
+    {
+      "word": "workspace",
+      "start": 15.318,
+      "duration": 0.68,
+      "end": 15.998
+    },
+    {
+      "word": "Step",
+      "start": 16.765,
+      "duration": 0.307,
+      "end": 17.072
+    },
+    {
+      "word": "two",
+      "start": 17.105,
+      "duration": 0.197,
+      "end": 17.302
+    },
+    {
+      "word": "pick",
+      "start": 17.478,
+      "duration": 0.175,
+      "end": 17.653
+    },
+    {
+      "word": "your",
+      "start": 17.664,
+      "duration": 0.252,
+      "end": 17.916
+    },
+    {
+      "word": "free",
+      "start": 17.917,
+      "duration": 0.263,
+      "end": 18.18
+    },
+    {
+      "word": "models",
+      "start": 18.18,
+      "duration": 0.493,
+      "end": 18.673
+    },
+    {
+      "word": "Run",
+      "start": 19.43,
+      "duration": 0.252,
+      "end": 19.682
+    },
+    {
+      "word": "Llama",
+      "start": 19.682,
+      "duration": 0.351,
+      "end": 20.033
+    },
+    {
+      "word": "or",
+      "start": 20.11,
+      "duration": 0.186,
+      "end": 20.296
+    },
+    {
+      "word": "Qwen",
+      "start": 20.296,
+      "duration": 0.318,
+      "end": 20.614
+    },
+    {
+      "word": "locally",
+      "start": 20.614,
+      "duration": 0.439,
+      "end": 21.053
+    },
+    {
+      "word": "with",
+      "start": 21.053,
+      "duration": 0.197,
+      "end": 21.25
+    },
+    {
+      "word": "Ollama",
+      "start": 21.327,
+      "duration": 0.45,
+      "end": 21.777
+    },
+    {
+      "word": "or",
+      "start": 22.116,
+      "duration": 0.153,
+      "end": 22.269
+    },
+    {
+      "word": "plug",
+      "start": 22.27,
+      "duration": 0.351,
+      "end": 22.621
+    },
+    {
+      "word": "in",
+      "start": 22.697,
+      "duration": 0.132,
+      "end": 22.829
+    },
+    {
+      "word": "free-tier",
+      "start": 22.84,
+      "duration": 0.515,
+      "end": 23.355
+    },
+    {
+      "word": "endpoints",
+      "start": 23.443,
+      "duration": 0.537,
+      "end": 23.98
+    },
+    {
+      "word": "like",
+      "start": 24.024,
+      "duration": 0.285,
+      "end": 24.309
+    },
+    {
+      "word": "NVIDIA",
+      "start": 24.375,
+      "duration": 0.515,
+      "end": 24.89
+    },
+    {
+      "word": "NIM",
+      "start": 24.967,
+      "duration": 0.428,
+      "end": 25.395
+    },
+    {
+      "word": "and",
+      "start": 25.45,
+      "duration": 0.23,
+      "end": 25.68
+    },
+    {
+      "word": "OpenRouter",
+      "start": 25.746,
+      "duration": 0.603,
+      "end": 26.349
+    },
+    {
+      "word": "Step",
+      "start": 27.127,
+      "duration": 0.307,
+      "end": 27.434
+    },
+    {
+      "word": "three",
+      "start": 27.478,
+      "duration": 0.329,
+      "end": 27.807
+    },
+    {
+      "word": "switch",
+      "start": 28.015,
+      "duration": 0.362,
+      "end": 28.377
+    },
+    {
+      "word": "models",
+      "start": 28.377,
+      "duration": 0.471,
+      "end": 28.848
+    },
+    {
+      "word": "in",
+      "start": 28.914,
+      "duration": 0.164,
+      "end": 29.078
+    },
+    {
+      "word": "seconds",
+      "start": 29.101,
+      "duration": 0.504,
+      "end": 29.605
+    },
+    {
+      "word": "Open",
+      "start": 30.362,
+      "duration": 0.296,
+      "end": 30.658
+    },
+    {
+      "word": "Antigravity's",
+      "start": 30.735,
+      "duration": 0.833,
+      "end": 31.568
+    },
+    {
+      "word": "model",
+      "start": 31.568,
+      "duration": 0.395,
+      "end": 31.963
+    },
+    {
+      "word": "selector",
+      "start": 31.963,
+      "duration": 0.548,
+      "end": 32.511
+    },
+    {
+      "word": "pick",
+      "start": 32.818,
+      "duration": 0.11,
+      "end": 32.928
+    },
+    {
+      "word": "your",
+      "start": 32.95,
+      "duration": 0.23,
+      "end": 33.18
+    },
+    {
+      "word": "custom",
+      "start": 33.18,
+      "duration": 0.417,
+      "end": 33.597
+    },
+    {
+      "word": "endpoint",
+      "start": 33.673,
+      "duration": 0.504,
+      "end": 34.177
+    },
+    {
+      "word": "and",
+      "start": 34.408,
+      "duration": 0.197,
+      "end": 34.605
+    },
+    {
+      "word": "run",
+      "start": 34.605,
+      "duration": 0.241,
+      "end": 34.846
+    },
+    {
+      "word": "tasks",
+      "start": 34.846,
+      "duration": 0.439,
+      "end": 35.285
+    },
+    {
+      "word": "with",
+      "start": 35.34,
+      "duration": 0.241,
+      "end": 35.581
+    },
+    {
+      "word": "zero",
+      "start": 35.625,
+      "duration": 0.318,
+      "end": 35.943
+    },
+    {
+      "word": "lock-in",
+      "start": 35.943,
+      "duration": 0.406,
+      "end": 36.349
+    },
+    {
+      "word": "Full",
+      "start": 37.105,
+      "duration": 0.219,
+      "end": 37.324
+    },
+    {
+      "word": "control",
+      "start": 37.336,
+      "duration": 0.537,
+      "end": 37.873
+    },
+    {
+      "word": "zero",
+      "start": 38.081,
+      "duration": 0.329,
+      "end": 38.41
+    },
+    {
+      "word": "wasted",
+      "start": 38.432,
+      "duration": 0.417,
+      "end": 38.849
+    },
+    {
+      "word": "quota",
+      "start": 38.849,
+      "duration": 0.439,
+      "end": 39.288
+    },
+    {
+      "word": "Comment",
+      "start": 40.033,
+      "duration": 0.329,
+      "end": 40.362
+    },
+    {
+      "word": "MODELS",
+      "start": 40.395,
+      "duration": 0.471,
+      "end": 40.866
+    },
+    {
+      "word": "for",
+      "start": 40.866,
+      "duration": 0.197,
+      "end": 41.063
+    },
+    {
+      "word": "the",
+      "start": 41.064,
+      "duration": 0.11,
+      "end": 41.174
+    },
+    {
+      "word": "setup",
+      "start": 41.173,
+      "duration": 0.362,
+      "end": 41.535
+    },
+    {
+      "word": "links",
+      "start": 41.535,
+      "duration": 0.406,
+      "end": 41.941
+    },
+    {
+      "word": "and",
+      "start": 42.215,
+      "duration": 0.175,
+      "end": 42.39
+    },
+    {
+      "word": "follow",
+      "start": 42.39,
+      "duration": 0.373,
+      "end": 42.763
+    },
+    {
+      "word": "@",
+      "start": 42.818,
+      "duration": 0.241,
+      "end": 43.059
+    },
+    {
+      "word": "theaisignalstudio",
+      "start": 43.081,
+      "duration": 1.042,
+      "end": 44.123
+    },
+    {
+      "word": "for",
+      "start": 44.123,
+      "duration": 0.241,
+      "end": 44.364
+    },
+    {
+      "word": "Episode",
+      "start": 44.441,
+      "duration": 0.428,
+      "end": 44.869
+    },
+    {
+      "word": "Four",
+      "start": 44.868,
+      "duration": 0.285,
+      "end": 45.153
+    }
+  ]
+}

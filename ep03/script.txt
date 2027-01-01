@@ -1,0 +1,6 @@
+Want free open-source models inside Google Antigravity? Here's the three-step BYOM setup.
+Step one: connect a BYOM provider. Tools like AGY-BYOM or an OpenAI-compatible bridge link external models straight into your workspace.
+Step two: pick your free models. Run Llama or Qwen locally with Ollama, or plug in free-tier endpoints like NVIDIA NIM and OpenRouter.
+Step three: switch models in seconds. Open Antigravity's model selector, pick your custom endpoint, and run tasks with zero lock-in.
+Full control, zero wasted quota.
+Comment MODELS for the setup links, and follow @theaisignalstudio for Episode Four.

@@ -28,32 +28,38 @@ async def synthesize(
     out_mp3.parent.mkdir(parents=True, exist_ok=True)
     out_timings.parent.mkdir(parents=True, exist_ok=True)
 
-    communicate = edge_tts.Communicate(
-        text=text,
-        voice=voice,
-        rate=rate,
-        boundary="WordBoundary",
-    )
-
-    words: list[dict] = []
-    audio_chunks = bytearray()
-
-    async for chunk in communicate.stream():
-        ctype = chunk.get("type")
-        if ctype == "audio":
-            audio_chunks.extend(chunk["data"])
-        elif ctype == "WordBoundary":
-            # offset & duration in 100-nanosecond ticks -> seconds
-            start_s = round(chunk["offset"] / 10_000_000, 3)
-            dur_s = round(chunk["duration"] / 10_000_000, 3)
-            words.append(
-                {
-                    "word": chunk["text"],
-                    "start": start_s,
-                    "duration": dur_s,
-                    "end": round(start_s + dur_s, 3),
-                }
+    for attempt in range(1, 6):
+        words = []
+        audio_chunks = bytearray()
+        try:
+            communicate = edge_tts.Communicate(
+                text=text,
+                voice=voice,
+                rate=rate,
+                boundary="WordBoundary",
             )
+            async for chunk in communicate.stream():
+                ctype = chunk.get("type")
+                if ctype == "audio":
+                    audio_chunks.extend(chunk["data"])
+                elif ctype == "WordBoundary":
+                    start_s = round(chunk["offset"] / 10_000_000, 3)
+                    dur_s = round(chunk["duration"] / 10_000_000, 3)
+                    words.append(
+                        {
+                            "word": chunk["text"],
+                            "start": start_s,
+                            "duration": dur_s,
+                            "end": round(start_s + dur_s, 3),
+                        }
+                    )
+            if audio_chunks:
+                break
+            raise RuntimeError("Empty audio received from edge-tts")
+        except Exception:
+            if attempt == 5:
+                raise
+            await asyncio.sleep(2.0 * attempt)
 
     out_mp3.write_bytes(bytes(audio_chunks))
     total_duration = round(words[-1]["end"] + 0.35, 3) if words else 0.0
