@@ -750,6 +750,562 @@ LAYOUT_RENDERERS = {
 }
 
 
+def _ease_out_cubic(t: float) -> float:
+    t = max(0.0, min(1.0, t))
+    return 1.0 - (1.0 - t) ** 3
+
+
+class AnimLayer:
+    """Pre-rendered RGBA element with cropped bounding box for fast 30fps compositing."""
+
+    def __init__(
+        self,
+        canvas: Image.Image,
+        start: float = 0.0,
+        dur: float = 0.34,
+        dx: int = 0,
+        dy: int = 0,
+        wipe_x: bool = False,
+        pulse: bool = False,
+    ) -> None:
+        bbox = canvas.getbbox()
+        self.empty = bbox is None
+        if bbox is not None:
+            self.x0, self.y0, self.x1, self.y1 = bbox
+            self.crop = canvas.crop(bbox)
+            self.w = self.x1 - self.x0
+            self.h = self.y1 - self.y0
+        else:
+            self.x0 = self.y0 = self.x1 = self.y1 = self.w = self.h = 0
+            self.crop = canvas
+        self.start = start
+        self.dur = max(0.05, dur)
+        self.dx = dx
+        self.dy = dy
+        self.wipe_x = wipe_x
+        self.pulse = pulse
+
+    def composite(self, dst: Image.Image, t: float) -> None:
+        if self.empty or t < self.start:
+            return
+        raw_p = (t - self.start) / self.dur
+        p = _ease_out_cubic(raw_p)
+        if p <= 0.01:
+            return
+
+        src = self.crop
+        ox = self.x0 + int(round(self.dx * (1.0 - p)))
+        oy = self.y0 + int(round(self.dy * (1.0 - p)))
+
+        if self.wipe_x and p < 0.999:
+            cw = max(1, int(round(self.w * p)))
+            src = src.crop((0, 0, cw, self.h))
+
+        if self.pulse and raw_p > 1.0:
+            scale = 1.0 + 0.025 * math.sin(2.0 * math.pi * 1.15 * (t - self.start - self.dur))
+            nw = max(1, int(round(src.width * scale)))
+            nh = max(1, int(round(src.height * scale)))
+            ox -= (nw - src.width) // 2
+            oy -= (nh - src.height) // 2
+            src = src.resize((nw, nh), Image.Resampling.BILINEAR)
+
+        if p < 0.999 and not self.wipe_x:
+            r, g, b, a = src.split()
+            a = a.point(lambda v, m=p: int(v * m))
+            src = Image.merge("RGBA", (r, g, b, a))
+
+        dst.alpha_composite(src, dest=(ox, oy))
+
+
+def _blank_canvas() -> Image.Image:
+    return Image.new("RGBA", (WIDTH, HEIGHT), (0, 0, 0, 0))
+
+
+def _build_hero_strike_layers(spec: dict[str, Any], accent: tuple[int, ...], dur: float) -> list[AnimLayer]:
+    layers: list[AnimLayer] = []
+    cx = WIDTH / 2
+
+    if spec.get("kicker"):
+        c = _blank_canvas()
+        draw_pill(
+            c, cx, 340, spec["kicker"].upper(), get_font("extrabold", 26),
+            fg=COLORS["coral"] + (255,), bg=COLORS["coral"] + (38,),
+            outline=COLORS["coral"] + (155,), pad_x=28, pad_y=12,
+        )
+        layers.append(AnimLayer(c, start=0.04, dur=0.30, dy=-26))
+
+    # Card + eyebrow + headline
+    c_card = _blank_canvas()
+    draw_rounded_card(
+        c_card, (74, 442, WIDTH - 74, 1085), radius=42,
+        fill=COLORS["surface_strong"], outline=COLORS["coral"] + (120,),
+        outline_width=3, glow_color=COLORS["coral"],
+    )
+    d = ImageDraw.Draw(c_card)
+    y = 510
+    if spec.get("eyebrow"):
+        f_eye, lines = fit_font(d, spec["eyebrow"].upper(), "extrabold", 820, 34, 24, 1)
+        y = draw_centered_lines(d, cx, y, lines, f_eye, COLORS["muted"]) + 28
+    layers.append(AnimLayer(c_card, start=0.06, dur=0.32, dy=42))
+
+    strike_text = spec.get("strike_text", "")
+    sy0 = sy1 = y
+    f_st = get_font("black", 82)
+    s_lines: list[str] = []
+    if strike_text:
+        c_st = _blank_canvas()
+        dst = ImageDraw.Draw(c_st)
+        f_st, s_lines = fit_font(dst, strike_text, "black", 740, 82, 48, 2)
+        sy0 = y
+        y = draw_centered_lines(dst, cx, y, s_lines, f_st, (248, 250, 252), line_gap=1.08)
+        sy1 = y
+        layers.append(AnimLayer(c_st, start=0.16, dur=0.32, dy=34))
+
+        # Sweeping red strike-through ribbon
+        max_lw = max((dst.textlength(ln, font=f_st) for ln in s_lines), default=400)
+        half_w = min(380, max_lw / 2 + 24)
+        c_line = _blank_canvas()
+        sd = ImageDraw.Draw(c_line)
+        sd.line([(cx - half_w, sy1 - 22), (cx + half_w, sy0 + 26)], fill=COLORS["coral"] + (235,), width=14)
+        layers.append(AnimLayer(c_line, start=0.44, dur=0.38, wipe_x=True))
+        y += 38
+
+    if spec.get("sub_headline"):
+        c_sub = _blank_canvas()
+        ds = ImageDraw.Draw(c_sub)
+        f_sub, sub_lines = fit_font(ds, spec["sub_headline"], "bold", 820, 48, 30, 2)
+        draw_centered_lines(ds, cx, y, sub_lines, f_sub, COLORS["cyan"], line_gap=1.18)
+        layers.append(AnimLayer(c_sub, start=0.70, dur=0.34, dy=28))
+
+    if spec.get("badge"):
+        c_b = _blank_canvas()
+        draw_pill(
+            c_b, cx, 1132, spec["badge"], get_font("bold", 28),
+            fg=COLORS["white"], bg=accent[:3] + (48,),
+            outline=accent[:3] + (165,), pad_x=32, pad_y=14,
+        )
+        layers.append(AnimLayer(c_b, start=0.92, dur=0.32, dy=26))
+
+    return layers
+
+
+def _build_split_compare_layers(spec: dict[str, Any], accent: tuple[int, ...], dur: float) -> list[AnimLayer]:
+    layers: list[AnimLayer] = []
+    cx = WIDTH / 2
+
+    if spec.get("title"):
+        c_t = _blank_canvas()
+        dt = ImageDraw.Draw(c_t)
+        f_t, t_lines = fit_font(dt, spec["title"], "extrabold", 900, 56, 36, 2)
+        draw_centered_lines(dt, cx, 290, t_lines, f_t, COLORS["text"], line_gap=1.12)
+        layers.append(AnimLayer(c_t, start=0.04, dur=0.32, dy=36))
+
+    cards = spec.get("items", [])
+    y_top, card_h, gap = 455, 335, 42
+    for idx, item in enumerate(cards[:2]):
+        item_accent = color_of(item.get("color", "cyan"))
+        y0 = y_top + idx * (card_h + gap)
+        y1 = y0 + card_h
+        c_card = _blank_canvas()
+        draw_rounded_card(
+            c_card, (74, y0, WIDTH - 74, y1), radius=36,
+            fill=COLORS["surface_strong"],
+            outline=item_accent + (135 if idx == 1 or item.get("highlight") else 75,),
+            outline_width=3 if item.get("highlight") else 2,
+            glow_color=item_accent if item.get("highlight") else None,
+        )
+        bd = ImageDraw.Draw(c_card)
+        bd.rounded_rectangle((74, y0 + 28, 86, y1 - 28), radius=6, fill=item_accent + (255,))
+        stat = item.get("stat", "")
+        label = item.get("label", "")
+        detail = item.get("detail", "")
+        pct = float(item.get("pct", 0.5))
+
+        f_stat, _ = fit_font(bd, stat, "black", 390, 128, 68, 1)
+        bd.text((126, y0 + 42), stat, font=f_stat, fill=item_accent)
+        f_lbl, lbl_lines = fit_font(bd, label, "extrabold", 430, 42, 28, 2)
+        ly = y0 + 62
+        for line in lbl_lines:
+            bd.text((525, ly), line, font=f_lbl, fill=COLORS["text"])
+            ly += f_lbl.getmetrics()[0] + f_lbl.getmetrics()[1] + 6
+        if detail:
+            f_det, det_lines = fit_font(bd, detail, "medium", 430, 28, 22, 2)
+            for line in det_lines:
+                bd.text((525, ly + 8), line, font=f_det, fill=COLORS["muted"])
+                ly += f_det.getmetrics()[0] + f_det.getmetrics()[1] + 4
+        bx0, bx1, by0, by1 = 126, WIDTH - 126, y1 - 62, y1 - 36
+        bd.rounded_rectangle((bx0, by0, bx1, by1), radius=13, fill=(255, 255, 255, 30))
+
+        t_card = 0.14 if idx == 0 else min(dur * 0.42, 0.90)
+        layers.append(AnimLayer(c_card, start=t_card, dur=0.36, dx=-70 if idx == 0 else 70))
+
+        c_bar = _blank_canvas()
+        bbar = ImageDraw.Draw(c_bar)
+        fill_w = max(24, int((bx1 - bx0) * max(0.015, min(1.0, pct))))
+        bbar.rounded_rectangle((bx0, by0, bx0 + fill_w, by1), radius=13, fill=item_accent + (245,))
+        layers.append(AnimLayer(c_bar, start=t_card + 0.24, dur=0.52, wipe_x=True))
+
+    if spec.get("callout"):
+        c_call = _blank_canvas()
+        draw_pill(
+            c_call, cx, 1196, spec["callout"], get_font("bold", 26),
+            fg=COLORS["white"], bg=accent[:3] + (42,), outline=accent[:3] + (140,),
+            pad_x=28, pad_y=12,
+        )
+        layers.append(AnimLayer(c_call, start=min(dur * 0.65, 1.45), dur=0.32, dy=28))
+
+    return layers
+
+
+def _build_bar_compare_layers(spec: dict[str, Any], accent: tuple[int, ...], dur: float) -> list[AnimLayer]:
+    layers: list[AnimLayer] = []
+    cx = WIDTH / 2
+
+    if spec.get("title"):
+        c_t = _blank_canvas()
+        dt = ImageDraw.Draw(c_t)
+        f_t, t_lines = fit_font(dt, spec["title"], "extrabold", 900, 56, 36, 2)
+        draw_centered_lines(dt, cx, 286, t_lines, f_t, COLORS["text"], line_gap=1.12)
+        layers.append(AnimLayer(c_t, start=0.04, dur=0.32, dy=36))
+
+    y_card = 440
+    hero_stat = spec.get("hero_stat")
+    if hero_stat:
+        hc = color_of(hero_stat.get("color", "emerald"))
+        c_h = _blank_canvas()
+        draw_rounded_card(
+            c_h, (74, y_card, WIDTH - 74, y_card + 220), radius=36,
+            fill=COLORS["surface_strong"], outline=hc + (145,), outline_width=3, glow_color=hc,
+        )
+        dh = ImageDraw.Draw(c_h)
+        f_big, _ = fit_font(dh, hero_stat["value"], "black", 420, 118, 64, 1)
+        dh.text((120, y_card + 44), hero_stat["value"], font=f_big, fill=hc)
+        f_hl, hl_lines = fit_font(dh, hero_stat["label"], "bold", 430, 38, 26, 2)
+        ly = y_card + 62
+        for line in hl_lines:
+            dh.text((515, ly), line, font=f_hl, fill=COLORS["text"])
+            ly += f_hl.getmetrics()[0] + f_hl.getmetrics()[1] + 6
+        if hero_stat.get("sub"):
+            dh.text((515, ly + 4), hero_stat["sub"], font=get_font("medium", 26), fill=COLORS["muted"])
+        layers.append(AnimLayer(c_h, start=0.14, dur=0.36, dy=40))
+        y_card += 256
+
+    bars = spec.get("bars", [])
+    box_h = min(110 + len(bars) * 116, 1235 - y_card)
+    c_box = _blank_canvas()
+    draw_rounded_card(c_box, (74, y_card, WIDTH - 74, y_card + box_h), radius=36)
+    db = ImageDraw.Draw(c_box)
+    by = y_card + 36
+    if spec.get("chart_label"):
+        db.text((120, by), spec["chart_label"].upper(), font=get_font("extrabold", 24), fill=COLORS["muted"])
+        by += 54
+    layers.append(AnimLayer(c_box, start=0.22, dur=0.34, dy=40))
+
+    avail_h = (y_card + box_h - 32) - by
+    step = avail_h / max(1, len(bars))
+    bar_x0, bar_x1 = 120, WIDTH - 120
+    for i, bar in enumerate(bars):
+        bc = color_of(bar.get("color", "cyan"))
+        label, value_txt = bar.get("label", ""), bar.get("value_text", "")
+        pct = max(0.03, min(1.0, float(bar.get("pct", 0.5))))
+        t_row = 0.34 + i * min(0.24, (dur * 0.45) / max(1, len(bars)))
+
+        c_row = _blank_canvas()
+        dr = ImageDraw.Draw(c_row)
+        f_l, f_v = get_font("bold", 30), get_font("black", 32)
+        dr.text((bar_x0, by), label, font=f_l, fill=COLORS["text"])
+        vw = dr.textlength(value_txt, font=f_v)
+        dr.text((bar_x1 - vw, by - 2), value_txt, font=f_v, fill=bc)
+        track_y0, track_y1 = by + 44, by + 74
+        dr.rounded_rectangle((bar_x0, track_y0, bar_x1, track_y1), radius=15, fill=(255, 255, 255, 28))
+        layers.append(AnimLayer(c_row, start=t_row, dur=0.28, dy=20))
+
+        c_fill = _blank_canvas()
+        df = ImageDraw.Draw(c_fill)
+        fw = max(28, int((bar_x1 - bar_x0) * pct))
+        df.rounded_rectangle((bar_x0, track_y0, bar_x0 + fw, track_y1), radius=15, fill=bc + (245,))
+        layers.append(AnimLayer(c_fill, start=t_row + 0.12, dur=0.46, wipe_x=True))
+        by += step
+
+    return layers
+
+
+def _build_dual_panel_layers(spec: dict[str, Any], accent: tuple[int, ...], dur: float) -> list[AnimLayer]:
+    layers: list[AnimLayer] = []
+    cx = WIDTH / 2
+
+    if spec.get("title"):
+        c_t = _blank_canvas()
+        dt = ImageDraw.Draw(c_t)
+        f_t, t_lines = fit_font(dt, spec["title"], "extrabold", 900, 56, 36, 2)
+        draw_centered_lines(dt, cx, 290, t_lines, f_t, COLORS["text"], line_gap=1.12)
+        layers.append(AnimLayer(c_t, start=0.04, dur=0.32, dy=36))
+
+    panels = spec.get("panels", [])
+    y_top, panel_h, gap = 428, 398, 30
+    for idx, panel in enumerate(panels[:2]):
+        pc = color_of(panel.get("color", "amber" if idx == 0 else "coral"))
+        y0 = y_top + idx * (panel_h + gap)
+        y1 = y0 + panel_h
+        c_p = _blank_canvas()
+        draw_rounded_card(
+            c_p, (74, y0, WIDTH - 74, y1), radius=38,
+            fill=COLORS["surface_strong"], outline=pc + (135,), outline_width=3, glow_color=pc,
+        )
+        draw_pill(
+            c_p, cx, y0 + 30, panel.get("tag", "").upper(), get_font("extrabold", 22),
+            fg=pc + (255,), bg=pc + (32,), outline=pc + (135,), pad_x=24, pad_y=8,
+        )
+        dp = ImageDraw.Draw(c_p)
+        f_big, big_lines = fit_font(dp, panel.get("headline", ""), "black", 790, 66, 42, 2)
+        hy = draw_centered_lines(dp, cx, y0 + 102, big_lines, f_big, pc, line_gap=1.08)
+        if panel.get("sub"):
+            f_sub, sub_lines = fit_font(dp, panel["sub"], "semibold", 780, 31, 22, 2)
+            draw_centered_lines(dp, cx, hy + 20, sub_lines, f_sub, COLORS["text"], line_gap=1.22)
+
+        t_start = 0.14 if idx == 0 else max(0.65, dur * 0.42)
+        layers.append(AnimLayer(c_p, start=t_start, dur=0.38, dy=56))
+
+    return layers
+
+
+def _build_skill_stack_layers(spec: dict[str, Any], accent: tuple[int, ...], dur: float) -> list[AnimLayer]:
+    layers: list[AnimLayer] = []
+    cx = WIDTH / 2
+
+    if spec.get("kicker"):
+        c_k = _blank_canvas()
+        draw_pill(
+            c_k, cx, 262, spec["kicker"].upper(), get_font("extrabold", 24),
+            fg=accent + (255,), bg=accent[:3] + (36,), outline=accent[:3] + (145,), pad_x=26, pad_y=10,
+        )
+        layers.append(AnimLayer(c_k, start=0.04, dur=0.28, dy=-22))
+
+    if spec.get("title"):
+        c_t = _blank_canvas()
+        dt = ImageDraw.Draw(c_t)
+        f_t, t_lines = fit_font(dt, spec["title"], "black", 900, 58, 38, 2)
+        draw_centered_lines(dt, cx, 336, t_lines, f_t, COLORS["text"], line_gap=1.08)
+        layers.append(AnimLayer(c_t, start=0.08, dur=0.32, dy=34))
+
+    items = spec.get("items", [])
+    y0, card_h, gap = 456, 228, 34
+    stagger_times = [0.22, max(0.85, dur * 0.30), max(1.60, dur * 0.56)]
+    for idx, item in enumerate(items[:3]):
+        ic = color_of(item.get("color", ["cyan", "violet", "emerald"][idx % 3]))
+        cy0 = y0 + idx * (card_h + gap)
+        cy1 = cy0 + card_h
+        c_c = _blank_canvas()
+        draw_rounded_card(
+            c_c, (74, cy0, WIDTH - 74, cy1), radius=34,
+            fill=COLORS["surface_strong"], outline=ic + (130,), outline_width=3, glow_color=ic,
+        )
+        dc = ImageDraw.Draw(c_c)
+        dc.rounded_rectangle((112, cy0 + 48, 232, cy0 + 180), radius=26, fill=ic + (42,), outline=ic + (170,), width=2)
+        num_txt = f"0{idx + 1}"
+        nf = get_font("black", 58)
+        nw = dc.textlength(num_txt, font=nf)
+        dc.text((172 - nw / 2, cy0 + 78), num_txt, font=nf, fill=ic)
+
+        f_name, name_lines = fit_font(dc, item.get("title", ""), "extrabold", 680, 44, 30, 1)
+        dc.text((266, cy0 + 46), name_lines[0], font=f_name, fill=COLORS["text"])
+        f_sub, sub_lines = fit_font(dc, item.get("desc", ""), "medium", 690, 29, 22, 2)
+        sy = cy0 + 106
+        for line in sub_lines:
+            dc.text((266, sy), line, font=f_sub, fill=COLORS["muted"])
+            sy += 36
+        if item.get("metric"):
+            mf = get_font("extrabold", 24)
+            mw = dc.textlength(item["metric"], font=mf)
+            rx1 = WIDTH - 108
+            rx0 = rx1 - mw - 30
+            dc.rounded_rectangle((rx0, cy0 + 44, rx1, cy0 + 88), radius=22, fill=ic + (38,), outline=ic + (130,), width=2)
+            dc.text((rx0 + 15, cy0 + 51), item["metric"], font=mf, fill=ic)
+
+        layers.append(AnimLayer(c_c, start=stagger_times[idx], dur=0.38, dx=-84))
+
+    return layers
+
+
+def _build_cta_card_layers(spec: dict[str, Any], accent: tuple[int, ...], dur: float) -> list[AnimLayer]:
+    layers: list[AnimLayer] = []
+    cx = WIDTH / 2
+
+    c_card = _blank_canvas()
+    draw_rounded_card(
+        c_card, (74, 380, WIDTH - 74, 1110), radius=44,
+        fill=COLORS["surface_strong"], outline=accent[:3] + (155,), outline_width=3, glow_color=accent,
+    )
+    if spec.get("kicker"):
+        draw_pill(
+            c_card, cx, 438, spec["kicker"].upper(), get_font("extrabold", 24),
+            fg=accent + (255,), bg=accent[:3] + (36,), outline=accent[:3] + (150,), pad_x=26, pad_y=10,
+        )
+    dc = ImageDraw.Draw(c_card)
+    f_h, h_lines = fit_font(dc, spec.get("headline", ""), "black", 800, 74, 46, 2)
+    hy = draw_centered_lines(dc, cx, 535, h_lines, f_h, COLORS["text"], line_gap=1.10)
+    layers.append(AnimLayer(c_card, start=0.06, dur=0.36, dy=46))
+
+    if spec.get("checklist"):
+        cy = hy + 42
+        for idx, item in enumerate(spec["checklist"][:3]):
+            c_item = _blank_canvas()
+            cd = ImageDraw.Draw(c_item)
+            f_c, c_lines = fit_font(cd, item, "semibold", 730, 34, 24, 1)
+            text_w = cd.textlength(c_lines[0], font=f_c)
+            start_x = cx - (text_w + 46) / 2
+            cd.ellipse((start_x, cy + 5, start_x + 30, cy + 35), fill=COLORS["emerald"] + (235,))
+            cd.text((start_x + 6, cy + 2), "✓", font=get_font("black", 24), fill=(5, 15, 20))
+            cd.text((start_x + 46, cy), c_lines[0], font=f_c, fill=COLORS["text"])
+            layers.append(AnimLayer(c_item, start=0.38 + idx * 0.24, dur=0.30, dx=-44))
+            cy += 60
+
+    c_btn = _blank_canvas()
+    draw_pill(
+        c_btn, cx, 960, spec.get("primary_cta", "SAVE FOR 2027"), get_font("black", 36),
+        fg=(6, 12, 24, 255), bg=accent + (255,), pad_x=48, pad_y=20,
+    )
+    layers.append(AnimLayer(c_btn, start=1.02, dur=0.34, dy=26, pulse=True))
+
+    if spec.get("secondary_cta"):
+        c_sec = _blank_canvas()
+        ds = ImageDraw.Draw(c_sec)
+        f_s = get_font("bold", 30)
+        sw = ds.textlength(spec["secondary_cta"], font=f_s)
+        ds.text((cx - sw / 2, 1148), spec["secondary_cta"], font=f_s, fill=COLORS["muted"])
+        layers.append(AnimLayer(c_sec, start=1.24, dur=0.32, dy=20))
+
+    return layers
+
+
+ANIM_BUILDERS = {
+    "hero_strike": _build_hero_strike_layers,
+    "split_compare": _build_split_compare_layers,
+    "bar_compare": _build_bar_compare_layers,
+    "dual_panel": _build_dual_panel_layers,
+    "skill_stack": _build_skill_stack_layers,
+    "cta_card": _build_cta_card_layers,
+}
+
+
+def render_animated_scene_clip(
+    episode_dir: Path,
+    spec_root: dict[str, Any],
+    variant: dict[str, Any],
+    scene: dict[str, Any],
+    scene_index: int,
+    total_scenes: int,
+    dur: float,
+    out_mp4: Path,
+) -> None:
+    """Render a true 30fps animated MP4 clip for a scene and pipe directly to FFmpeg."""
+    backdrop_rel = scene.get("backdrop")
+    backdrop_path = (episode_dir / backdrop_rel) if backdrop_rel else None
+    base_bg = prepare_backdrop(backdrop_path, darken=float(scene.get("darken", 0.24)))
+    accent = color_of(variant.get("accent", "cyan"))
+
+    # Pre-render static chrome (header + completed previous segments + source pill)
+    chrome_canvas = _blank_canvas()
+    draw_chrome(
+        img=chrome_canvas,
+        brand=spec_root.get("brand", "AI SIGNAL STUDIO"),
+        episode_label=f"EP {spec_root.get('episode_number', '00')}",
+        region_badge=variant.get("badge", variant["id"].upper()),
+        scene_index=max(-1, scene_index - 1),
+        total_scenes=total_scenes,
+        accent=accent,
+        source_note=scene.get("source"),
+    )
+    chrome_layer = AnimLayer(chrome_canvas, start=0.0, dur=0.05)
+
+    layout = scene.get("layout", "hero_strike")
+    builder = ANIM_BUILDERS.get(layout, _build_hero_strike_layers)
+    layers = builder(scene, accent, dur)
+
+    # Progress bar geometry matching draw_chrome
+    seg_y = 118
+    gap = 10
+    total_w = WIDTH - 156
+    seg_w = (total_w - gap * (total_scenes - 1)) / total_scenes
+    seg_x0 = 78 + scene_index * (seg_w + gap)
+
+    frames_n = max(1, int(round(dur * FPS)))
+    # Pre-scale backdrop slightly larger (1.036x) for smooth crop-based Ken Burns without per-frame resize
+    big_w = int(round(WIDTH * 1.036))
+    big_h = int(round(HEIGHT * 1.036))
+    big_bg = base_bg.resize((big_w, big_h), Image.Resampling.LANCZOS)
+
+    proc = subprocess.Popen(
+        [
+            "ffmpeg",
+            "-y",
+            "-loglevel",
+            "error",
+            "-f",
+            "rawvideo",
+            "-pix_fmt",
+            "rgb24",
+            "-s",
+            f"{WIDTH}x{HEIGHT}",
+            "-r",
+            str(FPS),
+            "-i",
+            "-",
+            "-c:v",
+            "libx264",
+            "-preset",
+            "veryfast",
+            "-crf",
+            "20",
+            "-pix_fmt",
+            "yuv420p",
+            "-an",
+            str(out_mp4),
+        ],
+        stdin=subprocess.PIPE,
+    )
+    assert proc.stdin is not None
+
+    try:
+        for fi in range(frames_n):
+            t = fi / FPS
+            prog = fi / max(1, frames_n - 1)
+            # Smooth Ken Burns crop pan across pre-upscaled backdrop
+            zoom_frac = 1.0 - prog * 0.92
+            cur_w = int(round(WIDTH + (big_w - WIDTH) * zoom_frac))
+            cur_h = int(round(HEIGHT + (big_h - HEIGHT) * zoom_frac))
+            cx0 = (big_w - cur_w) // 2
+            cy0 = (big_h - cur_h) // 2
+            frame = big_bg.crop((cx0, cy0, cx0 + cur_w, cy0 + cur_h)).resize(
+                (WIDTH, HEIGHT), Image.Resampling.BILINEAR
+            )
+
+            chrome_layer.composite(frame, t)
+
+            # Smoothly filling active progress segment
+            pd = ImageDraw.Draw(frame)
+            fill_w = max(6, int(round(seg_w * min(1.0, prog))))
+            pd.rounded_rectangle((seg_x0, seg_y, seg_x0 + fill_w, seg_y + 6), radius=3, fill=accent + (245,))
+
+            for layer in layers:
+                layer.composite(frame, t)
+
+            # Subtle scene fade in/out (0.12s)
+            if t < 0.12:
+                alpha_m = max(0.0, t / 0.12)
+                frame = Image.blend(Image.new("RGBA", (WIDTH, HEIGHT), (4, 8, 16, 255)), frame, alpha_m)
+            elif dur - t < 0.12:
+                alpha_m = max(0.0, (dur - t) / 0.12)
+                frame = Image.blend(Image.new("RGBA", (WIDTH, HEIGHT), (4, 8, 16, 255)), frame, alpha_m)
+
+            proc.stdin.write(frame.convert("RGB").tobytes())
+    finally:
+        proc.stdin.close()
+        ret = proc.wait()
+        if ret != 0:
+            raise RuntimeError(f"ffmpeg exited with code {ret} for {out_mp4}")
+
+
 def render_scene_frame(
     episode_dir: Path,
     spec_root: dict[str, Any],
@@ -1264,9 +1820,11 @@ def render_variant(
             "-i",
             str(bed_wav),
             "-filter_complex",
-            "[0:a]loudnorm=I=-15:TP=-1.5:LRA=9[v];[1:a]volume=0.85[b];[v][b]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[out]",
+            "[0:a]dynaudnorm=f=150:g=15:p=0.90:m=6.0[v];[1:a]volume=0.85[b];[v][b]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95,apad[out]",
             "-map",
             "[out]",
+            "-t",
+            f"{total_duration:.3f}",
             "-ar",
             str(SAMPLE_RATE),
             "-ac",
@@ -1284,45 +1842,20 @@ def render_variant(
     write_captions(all_words, srt_path, ass_path, accent)
     print("  [ok] Generated captions.srt & captions.ass")
 
-    # 5. Per-scene subtle Ken Burns clips (1.00 -> 1.035)
+    # 5. Per-scene 30fps animated motion-graphics clips
     clip_paths: list[Path] = []
-    for idx, (fp, dur) in enumerate(zip(frame_paths, scene_durs)):
-        frames_n = max(1, int(round(dur * FPS)))
+    for idx, (scene, dur) in enumerate(zip(scenes, scene_durs)):
         clip = work_dir / f"clip_{idx + 1:02d}.mp4"
-        zoom_step = 0.032 / max(1, frames_n)
-        vf = (
-            f"zoompan=z='min(zoom+{zoom_step:.6f},1.032)':"
-            f"x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':"
-            f"d={frames_n}:s={WIDTH}x{HEIGHT}:fps={FPS},"
-            f"fade=t=in:st=0:d=0.14,fade=t=out:st={max(0.0, dur - 0.14):.3f}:d=0.14,"
-            "format=yuv420p"
-        )
-        subprocess.run(
-            [
-                "ffmpeg",
-                "-y",
-                "-loglevel",
-                "error",
-                "-loop",
-                "1",
-                "-i",
-                str(fp),
-                "-t",
-                f"{dur:.3f}",
-                "-vf",
-                vf,
-                "-r",
-                str(FPS),
-                "-c:v",
-                "libx264",
-                "-preset",
-                "veryfast",
-                "-crf",
-                "20",
-                "-an",
-                str(clip),
-            ],
-            check=True,
+        print(f"  [anim] rendering scene {idx + 1:02d} ({scene['id']}, {dur:.2f}s @ {FPS}fps)...")
+        render_animated_scene_clip(
+            episode_dir=episode_dir,
+            spec_root=spec_root,
+            variant=variant,
+            scene=scene,
+            scene_index=idx,
+            total_scenes=len(scenes),
+            dur=dur,
+            out_mp4=clip,
         )
         clip_paths.append(clip)
 

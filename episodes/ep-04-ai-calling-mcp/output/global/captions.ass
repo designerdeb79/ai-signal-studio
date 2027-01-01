@@ -1,0 +1,136 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Inter Display,58,&H00F8FAFC,&H00F8FAFC,&H00070C18,&HB4070C18,-1,0,0,0,100,100,0,0,1,5,2,2,88,88,360,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.19,0:00:00.48,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}Need{\c&H00F8FAFC\fscx100\fscy100} to call ten
+Dialogue: 0,0:00:00.48,0:00:00.58,Cap,,0,0,0,,Need {\c&H00F8BD38\fscx106\fscy106}to{\c&H00F8FAFC\fscx100\fscy100} call ten
+Dialogue: 0,0:00:00.58,0:00:00.86,Cap,,0,0,0,,Need to {\c&H00F8BD38\fscx106\fscy106}call{\c&H00F8FAFC\fscx100\fscy100} ten
+Dialogue: 0,0:00:00.86,0:00:01.06,Cap,,0,0,0,,Need to call {\c&H00F8BD38\fscx106\fscy106}ten{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:01.06,0:00:01.42,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}thousand{\c&H00F8FAFC\fscx100\fscy100} leads Just tell
+Dialogue: 0,0:00:01.42,0:00:02.46,Cap,,0,0,0,,thousand {\c&H00F8BD38\fscx106\fscy106}leads{\c&H00F8FAFC\fscx100\fscy100} Just tell
+Dialogue: 0,0:00:02.46,0:00:02.79,Cap,,0,0,0,,thousand leads {\c&H00F8BD38\fscx106\fscy106}Just{\c&H00F8FAFC\fscx100\fscy100} tell
+Dialogue: 0,0:00:02.79,0:00:03.01,Cap,,0,0,0,,thousand leads Just {\c&H00F8BD38\fscx106\fscy106}tell{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:03.01,0:00:04.81,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}ChatGPT{\c&H00F8FAFC\fscx100\fscy100} ChatGPT doesn't
+Dialogue: 0,0:00:04.81,0:00:05.41,Cap,,0,0,0,,ChatGPT {\c&H00F8BD38\fscx106\fscy106}ChatGPT{\c&H00F8FAFC\fscx100\fscy100} doesn't
+Dialogue: 0,0:00:05.41,0:00:05.73,Cap,,0,0,0,,ChatGPT ChatGPT {\c&H00F8BD38\fscx106\fscy106}doesn't{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:05.78,0:00:06.07,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}dial{\c&H00F8FAFC\fscx100\fscy100} numbers alone you
+Dialogue: 0,0:00:06.07,0:00:06.53,Cap,,0,0,0,,dial {\c&H00F8BD38\fscx106\fscy106}numbers{\c&H00F8FAFC\fscx100\fscy100} alone you
+Dialogue: 0,0:00:06.53,0:00:07.10,Cap,,0,0,0,,dial numbers {\c&H00F8BD38\fscx106\fscy106}alone{\c&H00F8FAFC\fscx100\fscy100} you
+Dialogue: 0,0:00:07.10,0:00:07.28,Cap,,0,0,0,,dial numbers alone {\c&H00F8BD38\fscx106\fscy106}you{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:07.23,0:00:07.61,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}connect{\c&H00F8FAFC\fscx100\fscy100} it to an
+Dialogue: 0,0:00:07.61,0:00:07.75,Cap,,0,0,0,,connect {\c&H00F8BD38\fscx106\fscy106}it{\c&H00F8FAFC\fscx100\fscy100} to an
+Dialogue: 0,0:00:07.75,0:00:07.88,Cap,,0,0,0,,connect it {\c&H00F8BD38\fscx106\fscy106}to{\c&H00F8FAFC\fscx100\fscy100} an
+Dialogue: 0,0:00:07.88,0:00:08.06,Cap,,0,0,0,,connect it to {\c&H00F8BD38\fscx106\fscy106}an{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:08.10,0:00:08.34,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}AI{\c&H00F8FAFC\fscx100\fscy100} voice agent like
+Dialogue: 0,0:00:08.34,0:00:08.70,Cap,,0,0,0,,AI {\c&H00F8BD38\fscx106\fscy106}voice{\c&H00F8FAFC\fscx100\fscy100} agent like
+Dialogue: 0,0:00:08.70,0:00:09.02,Cap,,0,0,0,,AI voice {\c&H00F8BD38\fscx106\fscy106}agent{\c&H00F8FAFC\fscx100\fscy100} like
+Dialogue: 0,0:00:09.02,0:00:09.24,Cap,,0,0,0,,AI voice agent {\c&H00F8BD38\fscx106\fscy106}like{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:09.24,0:00:09.75,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}Vapi{\c&H00F8FAFC\fscx100\fscy100} Retell or Twilio
+Dialogue: 0,0:00:09.75,0:00:10.38,Cap,,0,0,0,,Vapi {\c&H00F8BD38\fscx106\fscy106}Retell{\c&H00F8FAFC\fscx100\fscy100} or Twilio
+Dialogue: 0,0:00:10.38,0:00:10.54,Cap,,0,0,0,,Vapi Retell {\c&H00F8BD38\fscx106\fscy106}or{\c&H00F8FAFC\fscx100\fscy100} Twilio
+Dialogue: 0,0:00:10.54,0:00:10.88,Cap,,0,0,0,,Vapi Retell or {\c&H00F8BD38\fscx106\fscy106}Twilio{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:10.88,0:00:11.25,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}using{\c&H00F8FAFC\fscx100\fscy100} a custom MCP
+Dialogue: 0,0:00:11.25,0:00:11.31,Cap,,0,0,0,,using {\c&H00F8BD38\fscx106\fscy106}a{\c&H00F8FAFC\fscx100\fscy100} custom MCP
+Dialogue: 0,0:00:11.31,0:00:11.75,Cap,,0,0,0,,using a {\c&H00F8BD38\fscx106\fscy106}custom{\c&H00F8FAFC\fscx100\fscy100} MCP
+Dialogue: 0,0:00:11.75,0:00:12.14,Cap,,0,0,0,,using a custom {\c&H00F8BD38\fscx106\fscy106}MCP{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:12.14,0:00:13.63,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}server{\c&H00F8FAFC\fscx100\fscy100} Setup takes three
+Dialogue: 0,0:00:13.63,0:00:14.00,Cap,,0,0,0,,server {\c&H00F8BD38\fscx106\fscy106}Setup{\c&H00F8FAFC\fscx100\fscy100} takes three
+Dialogue: 0,0:00:14.00,0:00:14.29,Cap,,0,0,0,,server Setup {\c&H00F8BD38\fscx106\fscy106}takes{\c&H00F8FAFC\fscx100\fscy100} three
+Dialogue: 0,0:00:14.29,0:00:14.53,Cap,,0,0,0,,server Setup takes {\c&H00F8BD38\fscx106\fscy106}three{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:14.53,0:00:15.59,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}steps{\c&H00F8FAFC\fscx100\fscy100} One open Plugins
+Dialogue: 0,0:00:15.59,0:00:16.03,Cap,,0,0,0,,steps {\c&H00F8BD38\fscx106\fscy106}One{\c&H00F8FAFC\fscx100\fscy100} open Plugins
+Dialogue: 0,0:00:16.03,0:00:16.29,Cap,,0,0,0,,steps One {\c&H00F8BD38\fscx106\fscy106}open{\c&H00F8FAFC\fscx100\fscy100} Plugins
+Dialogue: 0,0:00:16.29,0:00:16.69,Cap,,0,0,0,,steps One open {\c&H00F8BD38\fscx106\fscy106}Plugins{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:16.75,0:00:16.89,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}in{\c&H00F8FAFC\fscx100\fscy100} ChatGPT and click
+Dialogue: 0,0:00:16.89,0:00:17.78,Cap,,0,0,0,,in {\c&H00F8BD38\fscx106\fscy106}ChatGPT{\c&H00F8FAFC\fscx100\fscy100} and click
+Dialogue: 0,0:00:17.78,0:00:18.00,Cap,,0,0,0,,in ChatGPT {\c&H00F8BD38\fscx106\fscy106}and{\c&H00F8FAFC\fscx100\fscy100} click
+Dialogue: 0,0:00:18.00,0:00:18.23,Cap,,0,0,0,,in ChatGPT and {\c&H00F8BD38\fscx106\fscy106}click{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:18.29,0:00:18.45,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}Add{\c&H00F8FAFC\fscx100\fscy100} custom MCP server
+Dialogue: 0,0:00:18.45,0:00:18.87,Cap,,0,0,0,,Add {\c&H00F8BD38\fscx106\fscy106}custom{\c&H00F8FAFC\fscx100\fscy100} MCP server
+Dialogue: 0,0:00:18.87,0:00:19.28,Cap,,0,0,0,,Add custom {\c&H00F8BD38\fscx106\fscy106}MCP{\c&H00F8FAFC\fscx100\fscy100} server
+Dialogue: 0,0:00:19.28,0:00:19.67,Cap,,0,0,0,,Add custom MCP {\c&H00F8BD38\fscx106\fscy106}server{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:20.38,0:00:20.63,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}Two{\c&H00F8FAFC\fscx100\fscy100} paste your voice
+Dialogue: 0,0:00:20.63,0:00:20.91,Cap,,0,0,0,,Two {\c&H00F8BD38\fscx106\fscy106}paste{\c&H00F8FAFC\fscx100\fscy100} your voice
+Dialogue: 0,0:00:20.91,0:00:21.14,Cap,,0,0,0,,Two paste {\c&H00F8BD38\fscx106\fscy106}your{\c&H00F8FAFC\fscx100\fscy100} voice
+Dialogue: 0,0:00:21.14,0:00:21.45,Cap,,0,0,0,,Two paste your {\c&H00F8BD38\fscx106\fscy106}voice{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:21.49,0:00:22.02,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}server's{\c&H00F8FAFC\fscx100\fscy100} HTTPS URL Three
+Dialogue: 0,0:00:22.02,0:00:22.76,Cap,,0,0,0,,server's {\c&H00F8BD38\fscx106\fscy106}HTTPS{\c&H00F8FAFC\fscx100\fscy100} URL Three
+Dialogue: 0,0:00:22.76,0:00:23.86,Cap,,0,0,0,,server's HTTPS {\c&H00F8BD38\fscx106\fscy106}URL{\c&H00F8FAFC\fscx100\fscy100} Three
+Dialogue: 0,0:00:23.86,0:00:24.13,Cap,,0,0,0,,server's HTTPS URL {\c&H00F8BD38\fscx106\fscy106}Three{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:24.20,0:00:24.60,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}upload{\c&H00F8FAFC\fscx100\fscy100} your opted-in
+Dialogue: 0,0:00:24.60,0:00:24.89,Cap,,0,0,0,,upload {\c&H00F8BD38\fscx106\fscy106}your{\c&H00F8FAFC\fscx100\fscy100} opted-in
+Dialogue: 0,0:00:24.89,0:00:25.37,Cap,,0,0,0,,upload your {\c&H00F8BD38\fscx106\fscy106}opted-in{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:25.37,0:00:25.63,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}lead{\c&H00F8FAFC\fscx100\fscy100} sheet Now give
+Dialogue: 0,0:00:25.63,0:00:27.08,Cap,,0,0,0,,lead {\c&H00F8BD38\fscx106\fscy106}sheet{\c&H00F8FAFC\fscx100\fscy100} Now give
+Dialogue: 0,0:00:27.08,0:00:27.28,Cap,,0,0,0,,lead sheet {\c&H00F8BD38\fscx106\fscy106}Now{\c&H00F8FAFC\fscx100\fscy100} give
+Dialogue: 0,0:00:27.28,0:00:27.49,Cap,,0,0,0,,lead sheet Now {\c&H00F8BD38\fscx106\fscy106}give{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:27.49,0:00:27.74,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}one{\c&H00F8FAFC\fscx100\fscy100} prompt The AI
+Dialogue: 0,0:00:27.74,0:00:28.80,Cap,,0,0,0,,one {\c&H00F8BD38\fscx106\fscy106}prompt{\c&H00F8FAFC\fscx100\fscy100} The AI
+Dialogue: 0,0:00:28.80,0:00:29.02,Cap,,0,0,0,,one prompt {\c&H00F8BD38\fscx106\fscy106}The{\c&H00F8FAFC\fscx100\fscy100} AI
+Dialogue: 0,0:00:29.02,0:00:29.28,Cap,,0,0,0,,one prompt The {\c&H00F8BD38\fscx106\fscy106}AI{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:29.28,0:00:29.70,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}calls{\c&H00F8FAFC\fscx100\fscy100} each lead logs
+Dialogue: 0,0:00:29.70,0:00:29.91,Cap,,0,0,0,,calls {\c&H00F8BD38\fscx106\fscy106}each{\c&H00F8FAFC\fscx100\fscy100} lead logs
+Dialogue: 0,0:00:29.91,0:00:30.39,Cap,,0,0,0,,calls each {\c&H00F8BD38\fscx106\fscy106}lead{\c&H00F8FAFC\fscx100\fscy100} logs
+Dialogue: 0,0:00:30.39,0:00:30.73,Cap,,0,0,0,,calls each lead {\c&H00F8BD38\fscx106\fscy106}logs{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:30.73,0:00:31.03,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}who's{\c&H00F8FAFC\fscx100\fscy100} interested and
+Dialogue: 0,0:00:31.03,0:00:31.90,Cap,,0,0,0,,who's {\c&H00F8BD38\fscx106\fscy106}interested{\c&H00F8FAFC\fscx100\fscy100} and
+Dialogue: 0,0:00:31.90,0:00:32.08,Cap,,0,0,0,,who's interested {\c&H00F8BD38\fscx106\fscy106}and{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:32.13,0:00:32.73,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}automatically{\c&H00F8FAFC\fscx100\fscy100} sends
+Dialogue: 0,0:00:32.73,0:00:33.05,Cap,,0,0,0,,automatically {\c&H00F8BD38\fscx106\fscy106}sends{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:33.08,0:00:33.57,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}details{\c&H00F8FAFC\fscx100\fscy100} on WhatsApp for
+Dialogue: 0,0:00:33.57,0:00:33.72,Cap,,0,0,0,,details {\c&H00F8BD38\fscx106\fscy106}on{\c&H00F8FAFC\fscx100\fscy100} WhatsApp for
+Dialogue: 0,0:00:33.72,0:00:34.34,Cap,,0,0,0,,details on {\c&H00F8BD38\fscx106\fscy106}WhatsApp{\c&H00F8FAFC\fscx100\fscy100} for
+Dialogue: 0,0:00:34.34,0:00:34.56,Cap,,0,0,0,,details on WhatsApp {\c&H00F8BD38\fscx106\fscy106}for{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:34.56,0:00:34.90,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}real{\c&H00F8FAFC\fscx100\fscy100} estate coaching
+Dialogue: 0,0:00:34.90,0:00:35.55,Cap,,0,0,0,,real {\c&H00F8BD38\fscx106\fscy106}estate{\c&H00F8FAFC\fscx100\fscy100} coaching
+Dialogue: 0,0:00:35.55,0:00:35.93,Cap,,0,0,0,,real estate {\c&H00F8BD38\fscx106\fscy106}coaching{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:36.07,0:00:36.66,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}clinics{\c&H00F8FAFC\fscx100\fscy100} or gyms One
+Dialogue: 0,0:00:36.66,0:00:36.82,Cap,,0,0,0,,clinics {\c&H00F8BD38\fscx106\fscy106}or{\c&H00F8FAFC\fscx100\fscy100} gyms One
+Dialogue: 0,0:00:36.82,0:00:38.28,Cap,,0,0,0,,clinics or {\c&H00F8BD38\fscx106\fscy106}gyms{\c&H00F8FAFC\fscx100\fscy100} One
+Dialogue: 0,0:00:38.28,0:00:38.51,Cap,,0,0,0,,clinics or gyms {\c&H00F8BD38\fscx106\fscy106}One{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:38.51,0:00:38.98,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}rule{\c&H00F8FAFC\fscx100\fscy100} never blast cold
+Dialogue: 0,0:00:38.98,0:00:39.32,Cap,,0,0,0,,rule {\c&H00F8BD38\fscx106\fscy106}never{\c&H00F8FAFC\fscx100\fscy100} blast cold
+Dialogue: 0,0:00:39.32,0:00:39.67,Cap,,0,0,0,,rule never {\c&H00F8BD38\fscx106\fscy106}blast{\c&H00F8FAFC\fscx100\fscy100} cold
+Dialogue: 0,0:00:39.67,0:00:39.95,Cap,,0,0,0,,rule never blast {\c&H00F8BD38\fscx106\fscy106}cold{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:39.95,0:00:41.03,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}lists{\c&H00F8FAFC\fscx100\fscy100} Only call leads
+Dialogue: 0,0:00:41.03,0:00:41.27,Cap,,0,0,0,,lists {\c&H00F8BD38\fscx106\fscy106}Only{\c&H00F8FAFC\fscx100\fscy100} call leads
+Dialogue: 0,0:00:41.27,0:00:41.54,Cap,,0,0,0,,lists Only {\c&H00F8BD38\fscx106\fscy106}call{\c&H00F8FAFC\fscx100\fscy100} leads
+Dialogue: 0,0:00:41.54,0:00:41.87,Cap,,0,0,0,,lists Only call {\c&H00F8BD38\fscx106\fscy106}leads{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:41.87,0:00:42.03,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}who{\c&H00F8FAFC\fscx100\fscy100} opted in scrub
+Dialogue: 0,0:00:42.03,0:00:42.34,Cap,,0,0,0,,who {\c&H00F8BD38\fscx106\fscy106}opted{\c&H00F8FAFC\fscx100\fscy100} in scrub
+Dialogue: 0,0:00:42.34,0:00:42.72,Cap,,0,0,0,,who opted {\c&H00F8BD38\fscx106\fscy106}in{\c&H00F8FAFC\fscx100\fscy100} scrub
+Dialogue: 0,0:00:42.72,0:00:43.03,Cap,,0,0,0,,who opted in {\c&H00F8BD38\fscx106\fscy106}scrub{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:43.05,0:00:43.77,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}DND{\c&H00F8FAFC\fscx100\fscy100} and declare
+Dialogue: 0,0:00:43.77,0:00:43.91,Cap,,0,0,0,,DND {\c&H00F8BD38\fscx106\fscy106}and{\c&H00F8FAFC\fscx100\fscy100} declare
+Dialogue: 0,0:00:43.91,0:00:44.28,Cap,,0,0,0,,DND and {\c&H00F8BD38\fscx106\fscy106}declare{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:44.36,0:00:44.87,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}automated{\c&H00F8FAFC\fscx100\fscy100} calls on DLT
+Dialogue: 0,0:00:44.87,0:00:45.26,Cap,,0,0,0,,automated {\c&H00F8BD38\fscx106\fscy106}calls{\c&H00F8FAFC\fscx100\fscy100} on DLT
+Dialogue: 0,0:00:45.26,0:00:45.44,Cap,,0,0,0,,automated calls {\c&H00F8BD38\fscx106\fscy106}on{\c&H00F8FAFC\fscx100\fscy100} DLT
+Dialogue: 0,0:00:45.44,0:00:45.85,Cap,,0,0,0,,automated calls on {\c&H00F8BD38\fscx106\fscy106}DLT{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:46.95,0:00:47.26,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}Want{\c&H00F8FAFC\fscx100\fscy100} the three-step
+Dialogue: 0,0:00:47.26,0:00:47.37,Cap,,0,0,0,,Want {\c&H00F8BD38\fscx106\fscy106}the{\c&H00F8FAFC\fscx100\fscy100} three-step
+Dialogue: 0,0:00:47.37,0:00:47.79,Cap,,0,0,0,,Want the {\c&H00F8BD38\fscx106\fscy106}three-step{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:47.79,0:00:48.13,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}setup{\c&H00F8FAFC\fscx100\fscy100} guide and prompt
+Dialogue: 0,0:00:48.13,0:00:48.49,Cap,,0,0,0,,setup {\c&H00F8BD38\fscx106\fscy106}guide{\c&H00F8FAFC\fscx100\fscy100} and prompt
+Dialogue: 0,0:00:48.49,0:00:48.65,Cap,,0,0,0,,setup guide {\c&H00F8BD38\fscx106\fscy106}and{\c&H00F8FAFC\fscx100\fscy100} prompt
+Dialogue: 0,0:00:48.65,0:00:48.94,Cap,,0,0,0,,setup guide and {\c&H00F8BD38\fscx106\fscy106}prompt{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:48.98,0:00:50.12,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}template{\c&H00F8FAFC\fscx100\fscy100} Comment CALL
+Dialogue: 0,0:00:50.12,0:00:50.48,Cap,,0,0,0,,template {\c&H00F8BD38\fscx106\fscy106}Comment{\c&H00F8FAFC\fscx100\fscy100} CALL
+Dialogue: 0,0:00:50.48,0:00:50.77,Cap,,0,0,0,,template Comment {\c&H00F8BD38\fscx106\fscy106}CALL{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:50.81,0:00:51.39,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}below{\c&H00F8FAFC\fscx100\fscy100} and follow AI
+Dialogue: 0,0:00:51.39,0:00:51.54,Cap,,0,0,0,,below {\c&H00F8BD38\fscx106\fscy106}and{\c&H00F8FAFC\fscx100\fscy100} follow AI
+Dialogue: 0,0:00:51.54,0:00:51.91,Cap,,0,0,0,,below and {\c&H00F8BD38\fscx106\fscy106}follow{\c&H00F8FAFC\fscx100\fscy100} AI
+Dialogue: 0,0:00:51.91,0:00:52.17,Cap,,0,0,0,,below and follow {\c&H00F8BD38\fscx106\fscy106}AI{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:52.17,0:00:52.56,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}Signal{\c&H00F8FAFC\fscx100\fscy100} Studio for
+Dialogue: 0,0:00:52.56,0:00:52.94,Cap,,0,0,0,,Signal {\c&H00F8BD38\fscx106\fscy106}Studio{\c&H00F8FAFC\fscx100\fscy100} for
+Dialogue: 0,0:00:52.94,0:00:53.16,Cap,,0,0,0,,Signal Studio {\c&H00F8BD38\fscx106\fscy106}for{\c&H00F8FAFC\fscx100\fscy100}
+Dialogue: 0,0:00:53.23,0:00:53.64,Cap,,0,0,0,,{\c&H00F8BD38\fscx106\fscy106}Episode{\c&H00F8FAFC\fscx100\fscy100} Five
+Dialogue: 0,0:00:53.64,0:00:53.95,Cap,,0,0,0,,Episode {\c&H00F8BD38\fscx106\fscy106}Five{\c&H00F8FAFC\fscx100\fscy100}

@@ -1,0 +1,148 @@
+{
+  "brand": "AI SIGNAL STUDIO",
+  "episode_number": "04",
+  "variants": [
+    {
+      "id": "global",
+      "badge": "AI AUTOMATION",
+      "accent": "cyan",
+      "tts_voice": "en-IN-PrabhatNeural",
+      "tts_rate": "+28%",
+      "cover": {
+        "backdrop": "assets/backdrops/scene_01_hook.jpg",
+        "hero_metric": "10,000",
+        "title": "LEADS CALLED BY\nCHATGPT + MCP",
+        "subtitle": "3-Step Voice AI + WhatsApp Setup",
+        "pill": "COMMENT \"CALL\" FOR GUIDE"
+      },
+      "scenes": [
+        {
+          "id": "hook",
+          "layout": "hero_strike",
+          "backdrop": "assets/backdrops/scene_01_hook.jpg",
+          "kicker": "10,000 LEADS · 1 PROMPT",
+          "eyebrow": "STOP DOING",
+          "strike_text": "MANUAL\nCOLD DIALING",
+          "sub_headline": "Let ChatGPT + Voice MCP qualify leads.",
+          "badge": "EP 04 · VOICE AI + MCP",
+          "vo": "Need to call ten thousand leads? Just tell ChatGPT."
+        },
+        {
+          "id": "connect",
+          "layout": "split_compare",
+          "backdrop": "assets/backdrops/scene_02_connect.jpg",
+          "title": "How ChatGPT Places\nReal Phone Calls",
+          "items": [
+            {
+              "stat": "BRAIN",
+              "label": "ChatGPT\nOrchestrator",
+              "detail": "Reads your lead list & decides who to call.",
+              "pct": 0.78,
+              "color": "cyan",
+              "highlight": true
+            },
+            {
+              "stat": "VOICE",
+              "label": "Voice AI\nMCP Server",
+              "detail": "Vapi, Retell, or Twilio handles the phone leg.",
+              "pct": 0.92,
+              "color": "emerald",
+              "highlight": true
+            }
+          ],
+          "callout": "ChatGPT + Custom MCP Server",
+          "source": "OPENAI CUSTOM MCP · TWILIO / VAPI / RETELL",
+          "vo": "ChatGPT doesn't dial numbers alone—you connect it to an AI voice agent like Vapi, Retell, or Twilio using a custom MCP server."
+        },
+        {
+          "id": "setup",
+          "layout": "skill_stack",
+          "backdrop": "assets/backdrops/scene_03_setup.jpg",
+          "kicker": "3-STEP SETUP",
+          "title": "Connect in Minutes",
+          "items": [
+            {
+              "title": "Add Custom MCP",
+              "desc": "Open ChatGPT → Plugins → + → Add custom MCP server.",
+              "metric": "STEP 1",
+              "color": "cyan"
+            },
+            {
+              "title": "Paste Server URL",
+              "desc": "Enter your voice MCP's public HTTPS endpoint & auth.",
+              "metric": "STEP 2",
+              "color": "violet"
+            },
+            {
+              "title": "Upload Lead Sheet",
+              "desc": "Drop your opted-in CSV and run one campaign prompt.",
+              "metric": "STEP 3",
+              "color": "emerald"
+            }
+          ],
+          "source": "SOURCE: OPENAI HELP CENTER · DEC 2026",
+          "vo": "Setup takes three steps. One: open Plugins in ChatGPT and click Add custom MCP server. Two: paste your voice server's HTTPS URL. Three: upload your opted-in lead sheet."
+        },
+        {
+          "id": "flow",
+          "layout": "dual_panel",
+          "backdrop": "assets/backdrops/scene_04_flow.jpg",
+          "title": "What Happens After\nOne Prompt",
+          "panels": [
+            {
+              "tag": "Automated Calling",
+              "headline": "CALLS & LOGS\nINTERESTED LEADS",
+              "sub": "Qualifies real estate, coaching, clinic & gym inquiries in real time.",
+              "color": "cyan"
+            },
+            {
+              "tag": "Instant Follow-Up",
+              "headline": "SENDS WHATSAPP\nDETAILS AUTO",
+              "sub": "Interested leads get brochures & booking links automatically.",
+              "color": "emerald"
+            }
+          ],
+          "source": "WORKFLOW: VOICE AI → CRM LOG → WHATSAPP",
+          "vo": "Now give one prompt. The AI calls each lead, logs who's interested, and automatically sends details on WhatsApp—for real estate, coaching, clinics, or gyms."
+        },
+        {
+          "id": "rules",
+          "layout": "dual_panel",
+          "backdrop": "assets/backdrops/scene_05_rules.jpg",
+          "title": "One Non-Negotiable\nCompliance Rule",
+          "panels": [
+            {
+              "tag": "Consent & DND",
+              "headline": "OPTED-IN LEADS\nONLY · NO SPAM",
+              "sub": "Never blast cold lists. Scrub DND & call only during permitted hours.",
+              "color": "amber"
+            },
+            {
+              "tag": "India TRAI A2P Rule",
+              "headline": "DECLARE ON DLT\nUSE 140 / 1600",
+              "sub": "Automated AI calls count as A2P calls and must be declared.",
+              "color": "coral"
+            }
+          ],
+          "source": "SOURCE: TRAI TCCCPR 3RD AMENDMENT · SEP 2026",
+          "vo": "One rule: never blast cold lists. Only call leads who opted in, scrub DND, and declare automated calls on DLT."
+        },
+        {
+          "id": "cta",
+          "layout": "cta_card",
+          "backdrop": "assets/backdrops/scene_06_cta.jpg",
+          "kicker": "AI SIGNAL STUDIO · EP 04",
+          "headline": "COMMENT\n\"CALL\"",
+          "checklist": [
+            "3-step ChatGPT MCP setup",
+            "Copy-paste campaign prompt",
+            "Opt-in & DLT compliance list"
+          ],
+          "primary_cta": "COMMENT \"CALL\" BELOW",
+          "secondary_cta": "Follow AI Signal Studio → Ep. 05",
+          "vo": "Want the three-step setup guide and prompt template? Comment \"CALL\" below, and follow AI Signal Studio for Episode Five."
+        }
+      ]
+    }
+  ]
+}

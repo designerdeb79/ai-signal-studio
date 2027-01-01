@@ -1,0 +1,135 @@
+1
+00:00:00,189 --> 00:00:01,058
+Need to call ten
+
+2
+00:00:01,058 --> 00:00:03,010
+thousand leads Just tell
+
+3
+00:00:03,010 --> 00:00:05,727
+ChatGPT ChatGPT doesn't
+
+4
+00:00:05,776 --> 00:00:07,202
+dial numbers alone you
+
+5
+00:00:07,231 --> 00:00:08,032
+connect it to an
+
+6
+00:00:08,100 --> 00:00:09,243
+AI voice agent like
+
+7
+00:00:09,243 --> 00:00:10,883
+Vapi Retell or Twilio
+
+8
+00:00:10,883 --> 00:00:12,143
+using a custom MCP
+
+9
+00:00:12,143 --> 00:00:14,528
+server Setup takes three
+
+10
+00:00:14,528 --> 00:00:16,694
+steps One open Plugins
+
+11
+00:00:16,753 --> 00:00:18,228
+in ChatGPT and click
+
+12
+00:00:18,286 --> 00:00:19,673
+Add custom MCP server
+
+13
+00:00:20,376 --> 00:00:21,450
+Two paste your voice
+
+14
+00:00:21,489 --> 00:00:24,126
+server's HTTPS URL Three
+
+15
+00:00:24,204 --> 00:00:25,366
+upload your opted-in
+
+16
+00:00:25,366 --> 00:00:27,491
+lead sheet Now give
+
+17
+00:00:27,491 --> 00:00:29,277
+one prompt The AI
+
+18
+00:00:29,277 --> 00:00:30,732
+calls each lead logs
+
+19
+00:00:30,732 --> 00:00:32,070
+who's interested and
+
+20
+00:00:32,129 --> 00:00:33,047
+automatically sends
+
+21
+00:00:33,076 --> 00:00:34,560
+details on WhatsApp for
+
+22
+00:00:34,560 --> 00:00:35,928
+real estate coaching
+
+23
+00:00:36,074 --> 00:00:38,511
+clinics or gyms One
+
+24
+00:00:38,511 --> 00:00:39,947
+rule never blast cold
+
+25
+00:00:39,947 --> 00:00:41,870
+lists Only call leads
+
+26
+00:00:41,870 --> 00:00:43,032
+who opted in scrub
+
+27
+00:00:43,051 --> 00:00:44,282
+DND and declare
+
+28
+00:00:44,360 --> 00:00:45,854
+automated calls on DLT
+
+29
+00:00:46,953 --> 00:00:47,793
+Want the three-step
+
+30
+00:00:47,793 --> 00:00:48,935
+setup guide and prompt
+
+31
+00:00:48,984 --> 00:00:50,770
+template Comment CALL
+
+32
+00:00:50,809 --> 00:00:52,167
+below and follow AI
+
+33
+00:00:52,167 --> 00:00:53,163
+Signal Studio for
+
+34
+00:00:53,231 --> 00:00:53,954
+Episode Five
