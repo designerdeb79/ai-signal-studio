@@ -1,0 +1,13 @@
+{
+  "episode_number": "04",
+  "enabled": true,
+  "platforms": ["fb", "ig"],
+  "keywords": ["call", "mcp", "guide"],
+  "target_media_ids": [],
+  "public_replies": [
+    "Sent the 3-step MCP setup link to your DMs! Check Requests if you don't see it.",
+    "Just DM'd you the Episode 04 setup guide & prompt template.",
+    "Check your inbox — sent the ChatGPT + Voice MCP setup link!"
+  ],
+  "dm_text": "Hey! Here's the Episode 04 3-Step ChatGPT + Voice MCP Setup Guide:\n\n1. Open ChatGPT -> Plugins -> + -> Add custom MCP server\n2. Paste your Voice AI MCP HTTPS URL (Vapi, Retell, or Twilio)\n3. Upload an opted-in CSV (scrubbed for DND & declared on DLT)\n\nFull guide, sources & prompt template:\nhttps://github.com/designerdeb79/ai-signal-studio/blob/main/episodes/ep-04-ai-calling-mcp/research-brief.md\n\nFollow @theaisignalstudio so future guides land straight in your main inbox!"
+}

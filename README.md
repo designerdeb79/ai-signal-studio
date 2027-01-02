@@ -23,6 +23,7 @@ ai-signal-studio/
 │   ├── build_captions.py      # Build timed captions HTML
 │   ├── render_episode.py      # Reusable 9:16 renderer (Pillow + edge-tts + ASS + FFmpeg)
 │   ├── meta_publish.py        # Meta Graph API v27.0 publisher (FB Reels & IG Reels)
+│   ├── meta_comment_dm.py     # Zero-cost FB & IG Comment-to-DM webhook server (stdlib)
 │   └── youtube_upload.py      # YouTube Data API v3 uploader
 ├── .github/workflows/
 │   ├── render-episode.yml     # Render HyperFrames episodes from any device
@@ -97,3 +98,16 @@ python3 scripts/meta_publish.py \
 ```
 
 Or trigger **Actions → Publish Meta Reels** (`.github/workflows/publish-meta.yml`) from any device (`dry_run` defaults to `true`, `fb_state` defaults to `DRAFT`).
+
+## Zero-Cost Comment-to-DM Webhook (`scripts/meta_comment_dm.py`)
+
+Automatically sends a Private Reply DM with your episode's setup link (and rotates a public comment reply) whenever a viewer comments a keyword on Facebook or Instagram—with **zero third-party SaaS fees**.
+
+1. Configure keywords, rotated replies, and `dm_text` in `episodes/<slug>/dm-automation.json` (template at `templates/episode/dm-automation.json`).
+2. Run locally (`PORT=8080 python3 scripts/meta_comment_dm.py`) or deploy to any free HTTPS host (e.g., Google Cloud Run free tier).
+3. In **Meta for Developers → Your App → Webhooks**:
+   - **Callback URL:** `https://<your-host>/webhook`
+   - **Verify Token:** matches `META_VERIFY_TOKEN`
+   - Subscribe to **Instagram → `comments`** and **Page → `feed`**.
+4. Required env vars: `META_PAGE_ACCESS_TOKEN`, `META_VERIFY_TOKEN`, and `META_APP_SECRET` (optional `FB_PAGE_ID`, `IG_USER_ID`).
+

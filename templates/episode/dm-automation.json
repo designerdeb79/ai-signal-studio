@@ -1,0 +1,13 @@
+{
+  "episode_number": "XX",
+  "enabled": true,
+  "platforms": ["fb", "ig"],
+  "keywords": ["keyword1", "keyword2"],
+  "target_media_ids": [],
+  "public_replies": [
+    "Sent the setup link to your DMs! Check Requests if you don't see it.",
+    "Just DM'd you the Episode XX guide!",
+    "Check your inbox — sent the link!"
+  ],
+  "dm_text": "Hey! Here's the Episode XX guide:\n\nhttps://github.com/designerdeb79/ai-signal-studio\n\nFollow @theaisignalstudio so future links land straight in your main inbox!"
+}
