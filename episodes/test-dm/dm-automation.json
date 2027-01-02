@@ -1,0 +1,11 @@
+{
+  "episode_number": "TEST",
+  "enabled": true,
+  "platforms": ["fb", "ig"],
+  "keywords": ["testdm"],
+  "target_media_ids": [],
+  "public_replies": [
+    "Test reply OK! Check your DMs (or Requests) for the test link."
+  ],
+  "dm_text": "Test DM from AI Signal Studio! Your Comment-to-DM webhook is working.\n\nRepo: https://github.com/designerdeb79/ai-signal-studio"
+}
